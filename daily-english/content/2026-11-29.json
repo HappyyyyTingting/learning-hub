@@ -1,0 +1,400 @@
+{
+  "date": "2026-11-29",
+  "task": "english",
+  "level": "IELTS (B2-C1)",
+  "prompt_version": "v3",
+  "mode": "lesson",
+  "theme": "cities and urban life",
+  "title": "Growing Cities: Congestion, Sprawl and Regeneration",
+  "words": [
+    {
+      "term": "congestion",
+      "ipa_us": "/kənˈdʒestʃən/",
+      "ipa_uk": "/kənˈdʒestʃən/",
+      "exam_frequency": "high",
+      "exam_focus_zh": "听力和阅读中描述城市交通问题的核心名词，常与 ease、reduce、traffic 搭配；写作中替换“too many cars”这类笼统说法。",
+      "senses": [
+        {
+          "pos": "n.",
+          "definition_zh": "（交通）拥堵，堵塞",
+          "definition_en": "the state of being so full of traffic that movement is very slow"
+        },
+        {
+          "pos": "n.",
+          "definition_zh": "（某处人或物过多的）拥挤，阻塞",
+          "definition_en": "the state of being blocked or overcrowded"
+        }
+      ],
+      "synonyms": [
+        {
+          "term": "gridlock",
+          "pos": "n.",
+          "definition_zh": "交通全面瘫痪",
+          "nuance_zh": "语气更强，指车辆完全无法移动；congestion 可指任何程度的拥堵。",
+          "collocation": "be stuck in gridlock（陷在交通瘫痪中）"
+        },
+        {
+          "term": "bottleneck",
+          "pos": "n.",
+          "definition_zh": "交通瓶颈，拥堵路段",
+          "nuance_zh": "指造成拥堵的具体路段或节点；congestion 指整体的拥堵状况。",
+          "collocation": "a bottleneck at the bridge（桥上的交通瓶颈）"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "traffic congestion",
+          "meaning_zh": "交通拥堵"
+        },
+        {
+          "phrase": "ease congestion",
+          "meaning_zh": "缓解拥堵"
+        }
+      ],
+      "word_forms": [
+        {
+          "form": "congested",
+          "pos": "adj.",
+          "meaning_zh": "拥堵的；（鼻子）堵塞的"
+        }
+      ],
+      "examples": [
+        {
+          "sentence": "Traffic congestion in the city centre has worsened since the new shopping complex opened.",
+          "translation_zh": "自新购物中心开业以来，市中心的交通拥堵更加严重了。",
+          "note_zh": "traffic congestion 是听力与阅读的高频固定搭配，注意不要写成 crowded traffic。"
+        },
+        {
+          "sentence": "One cost-effective way to ease congestion is to invest in reliable public transport.",
+          "translation_zh": "缓解拥堵的一个高性价比办法是投资可靠的公共交通。",
+          "note_zh": "写作建议类句型：ease congestion 可替换 reduce traffic problems，更显学术。"
+        }
+      ]
+    },
+    {
+      "term": "sprawl",
+      "ipa_us": "/sprɔːl/",
+      "ipa_uk": "/sprɔːl/",
+      "exam_frequency": "medium",
+      "exam_focus_zh": "阅读中描述城市化进程的关键词，常见搭配 urban sprawl；也作动词表示城市或建筑杂乱蔓延，常出现在环境与城市类文章。",
+      "senses": [
+        {
+          "pos": "n.",
+          "definition_zh": "（城市的）无序扩张区域",
+          "definition_en": "a large area of a city that has spread out without planned development"
+        },
+        {
+          "pos": "v.",
+          "definition_zh": "（城市、建筑）杂乱地蔓延扩展",
+          "definition_en": "to spread out over a wide area in an untidy or uncontrolled way"
+        },
+        {
+          "pos": "v.",
+          "definition_zh": "摊开四肢坐或躺",
+          "definition_en": "to sit or lie with your arms and legs spread out"
+        }
+      ],
+      "synonyms": [
+        {
+          "term": "expansion",
+          "pos": "n.",
+          "definition_zh": "扩张，扩展",
+          "nuance_zh": "中性词，需说明扩张对象；sprawl 暗示缺乏规划、向四周无序铺开，带负面色彩。",
+          "collocation": "urban expansion（城市扩张）"
+        },
+        {
+          "term": "spread",
+          "pos": "v.",
+          "definition_zh": "蔓延，扩展",
+          "nuance_zh": "更中性通用；sprawl 强调杂乱、无规划地大面积铺开。",
+          "collocation": "spread outwards from the centre（从中心向外扩展）"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "urban sprawl",
+          "meaning_zh": "城市无序扩张"
+        },
+        {
+          "phrase": "sprawl across sth",
+          "meaning_zh": "蔓延至某处"
+        }
+      ],
+      "word_forms": [
+        {
+          "form": "sprawling",
+          "pos": "adj.",
+          "meaning_zh": "蔓延的，杂乱扩展的"
+        }
+      ],
+      "examples": [
+        {
+          "sentence": "Rapid urban sprawl has swallowed up farmland on the edge of the city.",
+          "translation_zh": "快速的城市无序扩张吞掉了城市边缘的农田。",
+          "note_zh": "urban sprawl 是阅读中描述城市化的固定搭配，常与 farmland、green belt 对比出现。"
+        },
+        {
+          "sentence": "Suburbs sprawl across the valley, linked to the centre only by a single road.",
+          "translation_zh": "郊区杂乱地铺满整个山谷，仅靠一条路与市中心相连。",
+          "note_zh": "动词用法 sprawl across 表示“蔓延至”，注意主语通常是城区、建筑群。"
+        }
+      ]
+    },
+    {
+      "term": "amenity",
+      "ipa_us": "/əˈmenəti/",
+      "ipa_uk": "/əˈmiːnəti/",
+      "exam_frequency": "medium",
+      "exam_focus_zh": "听力和阅读中谈居住环境时的高频名词，几乎总用复数 amenities；写作中用来具体说明“生活便利”而不只说 convenient。",
+      "senses": [
+        {
+          "pos": "n.",
+          "definition_zh": "生活便利设施（常用复数）",
+          "definition_en": "a feature or facility in a place that makes it pleasant or convenient to live there"
+        },
+        {
+          "pos": "n.",
+          "definition_zh": "（环境的）舒适性，宜人性",
+          "definition_en": "the quality of being pleasant and comfortable"
+        }
+      ],
+      "synonyms": [
+        {
+          "term": "facility",
+          "pos": "n.",
+          "definition_zh": "设施，设备",
+          "nuance_zh": "facility 可指具体场馆或设备；amenity 多指提升日常生活质量的配套设施，常用复数。",
+          "collocation": "sports facilities（体育设施）"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "local amenities",
+          "meaning_zh": "本地生活设施"
+        },
+        {
+          "phrase": "basic amenities",
+          "meaning_zh": "基本生活设施"
+        }
+      ],
+      "word_forms": [
+        {
+          "form": "amenities",
+          "pos": "n.",
+          "meaning_zh": "便利设施（复数形式最常用）"
+        }
+      ],
+      "examples": [
+        {
+          "sentence": "The survey asked residents whether local amenities such as schools and clinics had improved.",
+          "translation_zh": "调查询问居民，学校、诊所等本地生活设施是否有所改善。",
+          "note_zh": "听力填空中常以复数 amenities 出现，注意拼写和复数 s。"
+        },
+        {
+          "sentence": "Few high-rise flats offer the amenities of a traditional neighbourhood.",
+          "translation_zh": "很少有高层公寓能提供传统社区那样的生活便利。",
+          "note_zh": "写作对比类句子，amenities 比 facilities 更强调“生活便利程度”。"
+        }
+      ]
+    },
+    {
+      "term": "regenerate",
+      "ipa_us": "/rɪˈdʒenəreɪt/",
+      "ipa_uk": "/rɪˈdʒenəreɪt/",
+      "exam_frequency": "high",
+      "exam_focus_zh": "阅读和写作中谈城市更新、经济振兴的动词，名词形式 regeneration 在阅读标题和写作题目中都很常见。",
+      "senses": [
+        {
+          "pos": "v.",
+          "definition_zh": "使（地区、经济）复兴，重建",
+          "definition_en": "to make an area or an economy active and successful again"
+        },
+        {
+          "pos": "v.",
+          "definition_zh": "（使）再生，恢复",
+          "definition_en": "to grow again, or to make something grow again after damage"
+        }
+      ],
+      "synonyms": [
+        {
+          "term": "revive",
+          "pos": "v.",
+          "definition_zh": "使复兴，使重新活跃",
+          "nuance_zh": "revive 侧重“重新活跃起来”，可用于经济、传统、兴趣；regenerate 更强调实体重建与长期更新。",
+          "collocation": "revive the local economy（振兴本地经济）"
+        },
+        {
+          "term": "restore",
+          "pos": "v.",
+          "definition_zh": "修复，使恢复原状",
+          "nuance_zh": "restore 强调回到原来状态；regenerate 强调赋予新的活力，常指整体区域而非单栋建筑。",
+          "collocation": "restore an old building（修复老建筑）"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "regenerate the local economy",
+          "meaning_zh": "振兴本地经济"
+        },
+        {
+          "phrase": "regenerate a derelict area",
+          "meaning_zh": "重建废弃地区"
+        }
+      ],
+      "word_forms": [
+        {
+          "form": "regeneration",
+          "pos": "n.",
+          "meaning_zh": "复兴，重建；（组织）再生"
+        },
+        {
+          "form": "regenerative",
+          "pos": "adj.",
+          "meaning_zh": "有再生能力的"
+        }
+      ],
+      "examples": [
+        {
+          "sentence": "The derelict docklands were regenerated into a cultural quarter with museums and cafés.",
+          "translation_zh": "废弃的码头区被改造成拥有博物馆和咖啡馆的文化街区。",
+          "note_zh": "阅读常见被动结构 be regenerated into，注意介词 into 表“转变成”。"
+        },
+        {
+          "sentence": "Planners hope the new transport link will regenerate the struggling local economy.",
+          "translation_zh": "规划者希望新的交通连接能振兴陷入困境的本地经济。",
+          "note_zh": "写作中 regenerate the economy 比 improve the economy 更精确、更有画面感。"
+        }
+      ]
+    },
+    {
+      "term": "pedestrian",
+      "ipa_us": "/pəˈdestriən/",
+      "ipa_uk": "/pəˈdestriən/",
+      "exam_frequency": "high",
+      "exam_focus_zh": "听力地图题和城市描述中的高频名词（人行横道、步行区）；形容词义“平淡无奇的”常用于阅读态度题和书评类文章。",
+      "senses": [
+        {
+          "pos": "n.",
+          "definition_zh": "行人",
+          "definition_en": "a person who is walking, especially in a street"
+        },
+        {
+          "pos": "adj.",
+          "definition_zh": "平淡无奇的，缺乏想象力的",
+          "definition_en": "ordinary and rather boring; lacking imagination"
+        }
+      ],
+      "synonyms": [
+        {
+          "term": "dull",
+          "pos": "adj.",
+          "definition_zh": "乏味的，无趣的",
+          "nuance_zh": "dull 口语和书面皆可，语气直接；pedestrian 更书面，多用于评价作品、设计或风格缺乏新意。",
+          "collocation": "a dull performance（乏味的表演）"
+        },
+        {
+          "term": "unimaginative",
+          "pos": "adj.",
+          "definition_zh": "缺乏想象力的",
+          "nuance_zh": "unimaginative 强调没有创意；pedestrian 语气稍轻，暗含“安全但无惊喜”。",
+          "collocation": "an unimaginative design（缺乏想象力的设计）"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "pedestrian crossing",
+          "meaning_zh": "人行横道"
+        },
+        {
+          "phrase": "a pedestrian zone",
+          "meaning_zh": "步行区"
+        }
+      ],
+      "word_forms": [],
+      "examples": [
+        {
+          "sentence": "The council plans to widen the pavement and add a pedestrian crossing near the school.",
+          "translation_zh": "议会计划加宽人行道，并在学校附近增设一处人行横道。",
+          "note_zh": "听力地图题高频：pedestrian crossing 是定位标志，常与 junction、roundabout 并列出现。"
+        },
+        {
+          "sentence": "Critics dismissed the proposal as pedestrian and lacking any real vision.",
+          "translation_zh": "评论者认为该方案平淡无奇、缺乏真正的远见，不予理会。",
+          "note_zh": "形容词义“平淡的”是阅读态度题的常见考点，看到 pedestrian 不要只想到“行人”。"
+        }
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "speaker": "A",
+      "text": "Have you seen the plans for the old railway yard near the river?"
+    },
+    {
+      "speaker": "B",
+      "text": "Only briefly. Is something finally happening there?"
+    },
+    {
+      "speaker": "A",
+      "text": "Apparently the council wants to regenerate the whole site — flats, a park, a few shops."
+    },
+    {
+      "speaker": "B",
+      "text": "That area needs it. It's been empty for years, and the amenities round there are pretty limited."
+    },
+    {
+      "speaker": "A",
+      "text": "True. But some residents are worried about congestion. The roads are narrow and there's already a bottleneck at the bridge."
+    },
+    {
+      "speaker": "B",
+      "text": "I can see that. If they add three hundred flats, traffic will double. They'd need a decent bus route, or at least a proper pedestrian crossing and cycle lanes."
+    },
+    {
+      "speaker": "A",
+      "text": "The plan does include a pedestrian zone along the waterfront. The worry is more about sprawl — people say it'll pull investment away from the town centre."
+    },
+    {
+      "speaker": "B",
+      "text": "That's a fair point. Regeneration usually works better when it's spread across several small sites rather than one huge development."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "In the sentence \"Critics found the design rather pedestrian\", what does \"pedestrian\" mean?",
+      "options": [
+        "intended for people walking",
+        "dull and unoriginal",
+        "dangerous for walkers",
+        "expensive to build"
+      ],
+      "answer_index": 1,
+      "explanation_zh": "pedestrian 除“行人”外，作形容词时表示“平淡无奇的、缺乏想象力的”，多用于评价设计、风格或作品，是阅读态度题的常见考点。"
+    },
+    {
+      "question": "\"Suburbs sprawl across the valley\" most nearly means that the suburbs:",
+      "options": [
+        "are carefully planned in advance",
+        "spread out over a wide area in an untidy way",
+        "are shrinking year by year",
+        "are packed tightly around the city centre"
+      ],
+      "answer_index": 1,
+      "explanation_zh": "sprawl 强调无规划、杂乱地向四周大面积铺开，常带负面色彩；carefully planned、packed tightly 都与该词含义相反。"
+    }
+  ],
+  "review": [
+    {
+      "term": "authentic",
+      "first_seen": "2026-11-22",
+      "question": "Rewrite the sentence using today's review word: \"The museum displays furniture that genuinely comes from the eighteenth century.\"",
+      "answer": "The museum displays authentic eighteenth-century furniture. (authentic = genuine, not a copy)"
+    },
+    {
+      "term": "immerse",
+      "first_seen": "2026-11-22",
+      "question": "Complete the sentence with the correct form of the review word: \"Learners who ___ themselves in the local language usually make faster progress.\"",
+      "answer": "immerse (past simple: immersed). \"Immerse oneself in sth\" = to become completely involved in an activity or environment."
+    }
+  ]
+}
