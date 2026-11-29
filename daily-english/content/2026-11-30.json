@@ -1,0 +1,117 @@
+{
+  "mode": "review",
+  "date": "2026-11-30",
+  "task": "english",
+  "level": "IELTS (B2-C1)",
+  "prompt_version": "v3",
+  "review_of": "2026-11-29",
+  "theme": "cities and urban life",
+  "title": "Review: Congestion, Sprawl and the Future of Urban Life",
+  "review_words": [
+    {
+      "term": "congestion",
+      "meaning_zh": "（交通）拥堵；拥挤，堵塞",
+      "key_point_zh": "听力与阅读里描述交通问题的核心名词，常与 traffic 连用，动词搭配 ease / reduce congestion；语气比 gridlock 轻，后者指车辆完全无法移动。",
+      "example": "Commuters complain that congestion around the station peaks between eight and nine every morning.",
+      "translation_zh": "通勤者抱怨说，车站周边每天早上八九点之间拥堵最严重。",
+      "note_zh": "congestion 不可数，不说 a congestion；peak 在此作动词，表示“达到高峰”。"
+    },
+    {
+      "term": "sprawl",
+      "meaning_zh": "（城市）无序扩张；杂乱蔓延",
+      "key_point_zh": "城市化类阅读的高频词，名词搭配 urban sprawl，暗示缺乏规划、向四周铺开，带负面色彩；中性的“扩张”用 expansion。",
+      "example": "The council is under pressure to limit sprawl by building more flats in the city centre.",
+      "translation_zh": "市议会面临压力，需要通过在城市中心新建更多公寓来限制无序扩张。",
+      "note_zh": "此处 sprawl 作不可数名词，不加冠词；urban sprawl 是写作中替换 city expansion 的加分搭配。"
+    },
+    {
+      "term": "amenity",
+      "meaning_zh": "生活便利设施（常用复数）；舒适性",
+      "key_point_zh": "听力阅读谈居住环境时几乎总用复数 amenities，搭配 local / basic amenities；写作中用它把“生活便利”写具体，别只写 convenient。",
+      "example": "Young families often choose a suburb for its schools and other local amenities rather than for the housing itself.",
+      "translation_zh": "年轻家庭选择郊区，往往是因为那里的学校和其他本地配套设施，而不是因为住房本身。",
+      "note_zh": "amenities 指提升生活质量的配套设施，与表示场馆或设备的可数名词 facility 不完全对等。"
+    },
+    {
+      "term": "regenerate",
+      "meaning_zh": "使（地区、经济）复兴，重建",
+      "key_point_zh": "城市更新类阅读与写作的核心动词，名词 regeneration 常见于标题；强调赋予新活力的整体区域改造，单栋建筑修复用 restore。",
+      "example": "The old harbour was regenerated into a riverside district with galleries, offices and cycle paths.",
+      "translation_zh": "旧港区被改造成一个滨水区，里面有画廊、写字楼和自行车道。",
+      "note_zh": "常用被动结构 be regenerated into sth；同义替换 revive 偏“重新活跃”，regenerate 更强调实体重建。"
+    },
+    {
+      "term": "pedestrian",
+      "meaning_zh": "行人；平淡无奇的",
+      "key_point_zh": "听力地图题考名词义（pedestrian crossing / zone）；阅读态度题考形容词义“平淡无奇的”，近义 dull、unimaginative，语气体面却带批评。",
+      "example": "The new plan gives pedestrians priority by closing two streets to private cars at weekends.",
+      "translation_zh": "新方案在周末禁止私家车通行两条街道，让行人优先。",
+      "note_zh": "搭配 give priority to sb 或 give sb priority；pedestrian 作名词可数，复数为 pedestrians。"
+    }
+  ],
+  "dialogue": [
+    {
+      "speaker": "A",
+      "text": "Did you make it to the public meeting about the old industrial site last night?"
+    },
+    {
+      "speaker": "B",
+      "text": "I did. The hall was packed, and almost everyone's first worry was congestion — they reckon a few hundred extra cars will bring the ring road to a standstill."
+    },
+    {
+      "speaker": "A",
+      "text": "That's fair. But surely the bigger issue is sprawl. If we don't build on brownfield land like that, new housing will just push further out into the fields."
+    },
+    {
+      "speaker": "B",
+      "text": "The planners said much the same. Their argument is that a compact, walkable district with decent amenities — a clinic, a primary school, a couple of supermarkets — will actually cut car journeys."
+    },
+    {
+      "speaker": "A",
+      "text": "I liked the idea of regenerating the waterfront rather than knocking everything down. Though I'm not convinced about the pedestrian zone they promised."
+    },
+    {
+      "speaker": "B",
+      "text": "Why not? Pedestrian zones usually work well as long as there's a car park within a short walk."
+    },
+    {
+      "speaker": "A",
+      "text": "True, but the shops on the high street are already struggling. Anyway, there's another consultation next month."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "In the sentence 'Drivers faced gridlock for three hours', which word is closest in meaning to 'gridlock'?",
+      "options": [
+        "congestion",
+        "sprawl",
+        "amenities",
+        "regeneration"
+      ],
+      "answer_index": 0,
+      "explanation_zh": "gridlock 语气更强，指车辆完全无法移动；congestion 泛指任何程度的交通拥堵，两者同属交通拥堵语义场，可在此语境中替换。"
+    },
+    {
+      "question": "Which preposition correctly completes the phrase: 'Residents were promised better access ___ local amenities.'",
+      "options": [
+        "to",
+        "for",
+        "with",
+        "at"
+      ],
+      "answer_index": 0,
+      "explanation_zh": "access 后固定接介词 to，即 access to sth；amenities 常与 access to、lack of 等搭配，如 access to local amenities。"
+    },
+    {
+      "question": "After years of decline, the docklands were ___ into a thriving cultural quarter.",
+      "options": [
+        "regenerated",
+        "restored",
+        "sprawled",
+        "eased"
+      ],
+      "answer_index": 0,
+      "explanation_zh": "regenerate 强调整个区域被赋予新活力的重建，符合“衰败港区变成文化区”的语境；restore 指恢复到原来状态；sprawl 为不及物动词，指无序蔓延；ease 用于缓解拥堵或疼痛，均不合。"
+    }
+  ]
+}
