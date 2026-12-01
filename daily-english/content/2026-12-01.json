@@ -1,0 +1,423 @@
+{
+  "date": "2026-12-01",
+  "task": "english",
+  "level": "IELTS (B2-C1)",
+  "prompt_version": "v3",
+  "mode": "lesson",
+  "theme": "education",
+  "title": "Education: Enrolling, Paying and Staying the Course",
+  "words": [
+    {
+      "term": "literacy",
+      "ipa_us": "/ˈlɪtərəsi/",
+      "ipa_uk": "/ˈlɪtərəsi/",
+      "exam_frequency": "high",
+      "exam_focus_zh": "阅读中常与 numeracy、proficiency 并列或构成同义替换；写作教育类话题里 digital literacy、financial literacy 是高频搭配，不要只理解成“识字”。",
+      "senses": [
+        {
+          "pos": "n.",
+          "definition_zh": "读写能力",
+          "definition_en": "the ability to read and write"
+        },
+        {
+          "pos": "n.",
+          "definition_zh": "（某一领域的）知识水平与运用能力",
+          "definition_en": "knowledge of or competence in a particular subject or field"
+        }
+      ],
+      "synonyms": [
+        {
+          "term": "proficiency",
+          "pos": "n.",
+          "definition_zh": "熟练程度，精通",
+          "nuance_zh": "强调技能达到的水平，可用于任何技能；literacy 更常用于基础读写或某类“素养”。",
+          "collocation": "language proficiency（语言熟练程度）"
+        },
+        {
+          "term": "competence",
+          "pos": "n.",
+          "definition_zh": "胜任能力",
+          "nuance_zh": "正式、宽泛，指完成某事的能力；literacy 强调具备基本知识并能实际运用。",
+          "collocation": "digital competence（数字能力）"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "literacy rate",
+          "meaning_zh": "识字率"
+        },
+        {
+          "phrase": "digital literacy",
+          "meaning_zh": "数字素养"
+        }
+      ],
+      "word_forms": [
+        {
+          "form": "literate",
+          "pos": "adj.",
+          "meaning_zh": "有读写能力的；通晓某领域的"
+        },
+        {
+          "form": "illiterate",
+          "pos": "adj.",
+          "meaning_zh": "不识字的，文盲的"
+        }
+      ],
+      "examples": [
+        {
+          "sentence": "Employers now expect a level of digital literacy that was rare twenty years ago.",
+          "translation_zh": "如今雇主所要求的数字素养水平在二十年前还很罕见。",
+          "note_zh": "写作中可用 a level of digital literacy 作宾语，比说 computer skills 更学术。"
+        },
+        {
+          "sentence": "Regions with low adult literacy rates tend to attract fewer knowledge-based industries.",
+          "translation_zh": "成人识字率低的地区往往吸引到的知识型产业较少。",
+          "note_zh": "阅读数据题中 literacy rate 常与地区比较同时出现，注意定位数字。"
+        }
+      ]
+    },
+    {
+      "term": "enrol",
+      "ipa_us": "/ɪnˈroʊl/",
+      "ipa_uk": "/ɪnˈrəʊl/",
+      "exam_frequency": "medium",
+      "exam_focus_zh": "听力课程报名场景常出现，注意英式拼写 enrol、美式 enroll，以及名词 enrolment 的拼写（听力填空题常见失分点）。",
+      "senses": [
+        {
+          "pos": "v.",
+          "definition_zh": "注册入学；报名参加（课程、学校、机构）",
+          "definition_en": "to officially join a course, school or organisation"
+        },
+        {
+          "pos": "v.",
+          "definition_zh": "使（某人）加入",
+          "definition_en": "to arrange for someone to join a course or organisation"
+        }
+      ],
+      "synonyms": [
+        {
+          "term": "register",
+          "pos": "v.",
+          "definition_zh": "登记，注册",
+          "nuance_zh": "更通用，可指登记信息、注册账号、投票登记；enrol 强调正式加入课程或机构并成为其成员。",
+          "collocation": "register for an exam（报名考试）"
+        },
+        {
+          "term": "sign up",
+          "pos": "phrase",
+          "definition_zh": "报名参加",
+          "nuance_zh": "口语化，多用于非正式场合；enrol 更正式，常见于学校通知和学术文本。",
+          "collocation": "sign up for a course（报名课程）"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "enrol on a course",
+          "meaning_zh": "报读一门课程（英式常用 on）"
+        },
+        {
+          "phrase": "enrolment figures",
+          "meaning_zh": "注册人数，招生人数"
+        }
+      ],
+      "word_forms": [
+        {
+          "form": "enrolment",
+          "pos": "n.",
+          "meaning_zh": "注册，入学；注册人数（美式 enrollment）"
+        },
+        {
+          "form": "enrolled",
+          "pos": "adj.",
+          "meaning_zh": "已注册的，在读的"
+        }
+      ],
+      "examples": [
+        {
+          "sentence": "Students who enrol on the part-time route typically take four years to complete the degree.",
+          "translation_zh": "报读非全日制方向的学生通常需要四年完成学位。",
+          "note_zh": "听力中 part-time route 与学制年限常一起出现，注意记数字。"
+        },
+        {
+          "sentence": "Enrolment figures for evening classes have fallen sharply since the fees were raised.",
+          "translation_zh": "自学费上调以来，晚间课程的报名人数大幅下降。",
+          "note_zh": "enrolment 是听力填空常见拼写考点，注意双写 l 与 -ment 结尾。"
+        }
+      ]
+    },
+    {
+      "term": "tuition",
+      "ipa_us": "/tuˈɪʃn/",
+      "ipa_uk": "/tjuːˈɪʃn/",
+      "exam_frequency": "high",
+      "exam_focus_zh": "听力费用、住宿场景常考 tuition fees；英式英语中 tuition 还可指“教学、辅导”，不要一律译成“学费”，这是常见理解偏差。",
+      "senses": [
+        {
+          "pos": "n.",
+          "definition_zh": "学费（尤美式，常用复数 tuition fees）",
+          "definition_en": "money paid for teaching, especially at a college or university"
+        },
+        {
+          "pos": "n.",
+          "definition_zh": "教学，讲授（英式，不可数）",
+          "definition_en": "the work of teaching, especially to a small group or one person"
+        }
+      ],
+      "synonyms": [
+        {
+          "term": "fees",
+          "pos": "n.",
+          "definition_zh": "费用（学费等）",
+          "nuance_zh": "复数泛指各类收费，比 tuition 更宽泛；tuition 特指与教学相关的费用。",
+          "collocation": "tuition fees（学费）"
+        },
+        {
+          "term": "instruction",
+          "pos": "n.",
+          "definition_zh": "教学，指导",
+          "nuance_zh": "强调传授知识的过程，语体正式；英式 tuition 更常指一对一或小班辅导。",
+          "collocation": "private instruction（私人授课）"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "tuition fees",
+          "meaning_zh": "学费"
+        },
+        {
+          "phrase": "private tuition",
+          "meaning_zh": "私人补习，课外辅导"
+        }
+      ],
+      "word_forms": [
+        {
+          "form": "tutor",
+          "pos": "n.",
+          "meaning_zh": "导师，私人教师"
+        },
+        {
+          "form": "tutoring",
+          "pos": "n.",
+          "meaning_zh": "辅导，补习"
+        }
+      ],
+      "examples": [
+        {
+          "sentence": "Rising tuition fees have prompted many students to live at home while studying.",
+          "translation_zh": "学费上涨促使许多学生在读书期间住在家里。",
+          "note_zh": "写作中可用来论证教育成本对家庭决策的影响。"
+        },
+        {
+          "sentence": "She paid for private tuition in maths to improve her chances of a place.",
+          "translation_zh": "她花钱请人补习数学，以提高被录取的机会。",
+          "note_zh": "此处 tuition 指“教学”而非“学费”，是英式常见用法。"
+        }
+      ]
+    },
+    {
+      "term": "dropout",
+      "ipa_us": "/ˈdrɑːpaʊt/",
+      "ipa_uk": "/ˈdrɒpaʊt/",
+      "exam_frequency": "medium",
+      "exam_focus_zh": "阅读教育类文章常以 dropout rate 出现，涉及原因分析与数据比较；注意名词 dropout 与动词短语 drop out 的区分。",
+      "senses": [
+        {
+          "pos": "n.",
+          "definition_zh": "辍学者，中途退出者",
+          "definition_en": "a person who leaves school or a course before finishing it"
+        },
+        {
+          "pos": "n.",
+          "definition_zh": "辍学（率），中途退出的情况",
+          "definition_en": "the act of leaving school or a course before finishing, often in the phrase dropout rate"
+        }
+      ],
+      "synonyms": [
+        {
+          "term": "early school leaver",
+          "pos": "phrase",
+          "definition_zh": "提前离校者",
+          "nuance_zh": "教育统计中的正式说法，语气中性；dropout 更口语，有时带负面色彩。",
+          "collocation": "the share of early school leavers（提前离校者的比例）"
+        },
+        {
+          "term": "attrition",
+          "pos": "n.",
+          "definition_zh": "（人员）逐渐流失",
+          "nuance_zh": "强调人数逐步减少的过程，多用于大学或职场；dropout 指个体辍学行为。",
+          "collocation": "student attrition（学生流失）"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "dropout rate",
+          "meaning_zh": "辍学率"
+        },
+        {
+          "phrase": "reduce the dropout rate",
+          "meaning_zh": "降低辍学率"
+        }
+      ],
+      "word_forms": [
+        {
+          "form": "drop out",
+          "pos": "phrase",
+          "meaning_zh": "辍学，退出（动词短语）"
+        },
+        {
+          "form": "drop-out",
+          "pos": "n.",
+          "meaning_zh": "辍学者（英式带连字符拼写）"
+        }
+      ],
+      "examples": [
+        {
+          "sentence": "In rural areas, the dropout rate among boys rises sharply after the age of fourteen.",
+          "translation_zh": "在农村地区，男孩的辍学率在十四岁之后急剧上升。",
+          "note_zh": "描述数据变化用 rise sharply，是 Task 1 与阅读图表题的常用表达。"
+        },
+        {
+          "sentence": "Financial pressure is often cited as a major cause of dropout, though family background matters too.",
+          "translation_zh": "经济压力常被认为是辍学的主要原因，不过家庭背景也有影响。",
+          "note_zh": "cause of dropout 中 dropout 作抽象概念，不加冠词。"
+        }
+      ]
+    },
+    {
+      "term": "plagiarism",
+      "ipa_us": "/ˈpleɪdʒərɪzəm/",
+      "ipa_uk": "/ˈpleɪdʒərɪzəm/",
+      "exam_frequency": "medium",
+      "exam_focus_zh": "学术场景高频词，听力讲座与阅读教育类文章都会出现；写作讨论学术诚信时作名词使用，注意与动词 cheat 区分词性。",
+      "senses": [
+        {
+          "pos": "n.",
+          "definition_zh": "抄袭，剽窃（把他人的作品或观点当作自己的）",
+          "definition_en": "the practice of using someone else's work or ideas as if they were your own"
+        }
+      ],
+      "synonyms": [
+        {
+          "term": "academic misconduct",
+          "pos": "phrase",
+          "definition_zh": "学术不端",
+          "nuance_zh": "上位概念，涵盖抄袭、作弊、数据造假等；plagiarism 特指抄袭。",
+          "collocation": "be accused of academic misconduct（被指控学术不端）"
+        },
+        {
+          "term": "copying",
+          "pos": "n.",
+          "definition_zh": "照抄，复制",
+          "nuance_zh": "口语化且范围宽，可指任何复制行为；plagiarism 强调未注明来源的学术挪用。",
+          "collocation": "blatant copying（明显的照抄）"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "plagiarism detection software",
+          "meaning_zh": "查重软件"
+        },
+        {
+          "phrase": "accuse somebody of plagiarism",
+          "meaning_zh": "指控某人抄袭"
+        }
+      ],
+      "word_forms": [
+        {
+          "form": "plagiarise",
+          "pos": "v.",
+          "meaning_zh": "抄袭（美式拼写 plagiarize）"
+        },
+        {
+          "form": "plagiarist",
+          "pos": "n.",
+          "meaning_zh": "抄袭者"
+        }
+      ],
+      "examples": [
+        {
+          "sentence": "Universities increasingly rely on detection software to identify cases of plagiarism.",
+          "translation_zh": "大学越来越依赖检测软件来识别抄袭案例。",
+          "note_zh": "cases of plagiarism 是阅读和写作中都可直接套用的搭配。"
+        },
+        {
+          "sentence": "Some students plagiarise simply because they have never been taught how to cite sources properly.",
+          "translation_zh": "有些学生抄袭，只是因为从来没人教过他们如何正确引用来源。",
+          "note_zh": "cite sources（引用来源）是学术诚信话题的配套表达。"
+        }
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "speaker": "A",
+      "text": "Hi Maya. Did you end up enrolling on that part-time journalism course?"
+    },
+    {
+      "speaker": "B",
+      "text": "I did — I enrolled last week. The tuition fees are steep, though, so I'm working weekends."
+    },
+    {
+      "speaker": "A",
+      "text": "Still worth it. These days journalism schools are big on digital literacy."
+    },
+    {
+      "speaker": "B",
+      "text": "That's what sold me. The first module is about verifying sources online."
+    },
+    {
+      "speaker": "A",
+      "text": "Good. I hear they're strict about plagiarism as well."
+    },
+    {
+      "speaker": "B",
+      "text": "Very. Everything goes through detection software before it's marked. Apparently the dropout rate is low, though — most people who enrol finish."
+    },
+    {
+      "speaker": "A",
+      "text": "That's encouraging. Let me know how the first assignment goes."
+    },
+    {
+      "speaker": "B",
+      "text": "I will."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Which word best completes the sentence? 'Most universities now run essays through detection software to catch cases of ___.'",
+      "options": [
+        "plagiarism",
+        "tuition",
+        "enrolment",
+        "literacy"
+      ],
+      "answer_index": 0,
+      "explanation_zh": "detection software 与 cases of 搭配指向“抄袭”，只有 plagiarism 符合。tuition 是学费或教学，enrolment 是注册（人数），literacy 是读写能力。"
+    },
+    {
+      "question": "In British English, 'private tuition' most nearly means:",
+      "options": [
+        "the fees charged by a private school",
+        "one-to-one or small-group teaching outside school",
+        "a place in a hall of residence",
+        "a grant awarded for postgraduate study"
+      ],
+      "answer_index": 1,
+      "explanation_zh": "英式英语中 tuition 可指“教学、辅导”，private tuition 即课外私人补习；表示“学费”时英式更常说 tuition fees。"
+    }
+  ],
+  "review": [
+    {
+      "term": "alleviate",
+      "first_seen": "2026-11-24",
+      "question": "Rewrite the sentence using a synonym of 'alleviate': 'The new metro line should alleviate traffic congestion in the city centre.'",
+      "answer": "The new metro line should ease (or relieve) traffic congestion in the city centre."
+    },
+    {
+      "term": "infrastructure",
+      "first_seen": "2026-11-17",
+      "question": "What does 'infrastructure' refer to? Give one common collocation.",
+      "answer": "It refers to the basic physical systems a society needs to function, such as roads, railways, power supplies and water networks. Common collocations: transport infrastructure, infrastructure investment."
+    }
+  ]
+}
