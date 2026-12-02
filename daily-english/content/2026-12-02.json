@@ -1,0 +1,125 @@
+{
+  "mode": "review",
+  "date": "2026-12-02",
+  "task": "english",
+  "level": "IELTS (B2-C1)",
+  "prompt_version": "v3",
+  "review_of": "2026-12-01",
+  "theme": "education",
+  "title": "Review: Education — Access, Cost and Academic Integrity",
+  "review_words": [
+    {
+      "term": "literacy",
+      "meaning_zh": "读写能力；（某领域）素养",
+      "key_point_zh": "阅读中常与 numeracy、proficiency 并列或互为同义替换；写作教育类话题里 digital literacy、financial literacy 是高频搭配，不要只理解成“识字”。",
+      "example": "Adults who lack basic literacy skills often find it far harder to retrain when local industries decline.",
+      "translation_zh": "缺乏基本读写能力的成年人，在当地产业衰退时往往更难接受再培训。",
+      "note_zh": "lack basic literacy skills 中 literacy 作定语修饰 skills，本身不可数，不加 -s。"
+    },
+    {
+      "term": "enrol",
+      "meaning_zh": "注册入学；报名参加课程",
+      "key_point_zh": "听力课程报名场景高频词；注意英式拼写 enrol 与名词 enrolment 双写 l，这是填空题常见失分点；比 register 更强调正式加入课程或机构。",
+      "example": "Prospective students can enrol online, but they must still attend an induction session on campus.",
+      "translation_zh": "有意向的学生可以在线报名，但仍须参加校园的入学说明会。",
+      "note_zh": "enrol 常作不及物动词，后接 on a course 或 in a programme；此处 online 表示方式。"
+    },
+    {
+      "term": "tuition",
+      "meaning_zh": "学费；（英式）教学、辅导",
+      "key_point_zh": "听力费用场景常考 tuition fees；英式英语中 tuition 还可指小班或一对一“辅导”，不要一律译成“学费”，这是常见理解偏差。",
+      "example": "Many families begin saving years in advance because tuition fees are charged per year rather than per term.",
+      "translation_zh": "许多家庭提前数年就开始存钱，因为学费是按年而非按学期收取的。",
+      "note_zh": "tuition fees 通常用复数；动词搭配 charge / pay tuition fees 是费用场景的常考组合。"
+    },
+    {
+      "term": "dropout",
+      "meaning_zh": "辍学者；辍学（率）",
+      "key_point_zh": "阅读教育类文章常以 dropout rate 出现，配合原因分析与数据比较；注意名词 dropout 连写，动词短语则分写为 drop out of school。",
+      "example": "The college introduced evening tutorials in an attempt to lower its dropout rate among first-year students.",
+      "translation_zh": "这所学院开设了晚间辅导课，试图降低一年级学生的辍学率。",
+      "note_zh": "dropout rate 中 dropout 作定语修饰 rate；类似表达还有 reduce / halve the dropout rate。"
+    },
+    {
+      "term": "plagiarism",
+      "meaning_zh": "抄袭，剽窃",
+      "key_point_zh": "学术诚信话题的不可数名词，与动词 cheat 词性不同；它只是 academic misconduct 的一种，阅读中注意这种上下位关系。",
+      "example": "The handbook makes clear that plagiarism, even when unintentional, can lead to a reduced mark or a failed module.",
+      "translation_zh": "手册明确指出，抄袭即使是无意的，也可能导致扣分或模块不及格。",
+      "note_zh": "plagiarism 不可数；常用搭配为 accuse somebody of plagiarism、cases of plagiarism，不说 commit plagiarism。"
+    }
+  ],
+  "dialogue": [
+    {
+      "speaker": "A",
+      "text": "Did you manage to enrol on the research methods module in the end? The deadline was last Friday, wasn't it?"
+    },
+    {
+      "speaker": "B",
+      "text": "I did, but only after I checked the tuition fees. They've gone up again this year, and the part-time route costs almost the same as the full-time one."
+    },
+    {
+      "speaker": "A",
+      "text": "Mine too. I'm applying for a scholarship, otherwise I'd have to work full-time and study in the evenings, which I know I'd struggle with."
+    },
+    {
+      "speaker": "B",
+      "text": "That's exactly what worries me. Students who work long hours are the ones most likely to drop out, and the department says the dropout rate is highest in the first term."
+    },
+    {
+      "speaker": "A",
+      "text": "It makes sense — people fall behind in the first few weeks and then never catch up. Did you go to the academic integrity session on Wednesday?"
+    },
+    {
+      "speaker": "B",
+      "text": "I did. Half of it was about plagiarism, and they've made the citation workshops compulsory now, which I think is fair enough."
+    },
+    {
+      "speaker": "A",
+      "text": "Agreed. I'd rather spend an hour learning how to reference properly than be accused of plagiarism because I forgot a page number."
+    },
+    {
+      "speaker": "B",
+      "text": "Same here. What I'd really like is a workshop on digital literacy — a lot of people in our year can't tell a reliable source from a blog post."
+    },
+    {
+      "speaker": "A",
+      "text": "Good idea. Let's put it to the course tutor before the term ends."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "In the phrase \"digital literacy\", the word literacy is closest in meaning to:",
+      "options": [
+        "the ability to read and write, and nothing more",
+        "competence in a particular field or type of skill",
+        "the money paid for being taught",
+        "the act of leaving a course before it finishes"
+      ],
+      "answer_index": 1,
+      "explanation_zh": "literacy 除“读写能力”外，还指某一领域的知识与运用能力，digital literacy 即“数字素养”；选项三、四分别是 tuition 和 dropout 的意思。"
+    },
+    {
+      "question": "A student who uses another person's ideas without acknowledging the source may be accused ______ plagiarism.",
+      "options": [
+        "for",
+        "with",
+        "of",
+        "by"
+      ],
+      "answer_index": 2,
+      "explanation_zh": "固定搭配是 accuse somebody of (doing) something，表示“指控某人……”，此处介词只能用 of。"
+    },
+    {
+      "question": "The government's target is to halve the ______ rate in rural secondary schools by 2030, mainly by improving teaching quality and transport links.",
+      "options": [
+        "tuition",
+        "dropout",
+        "plagiarism",
+        "literacy"
+      ],
+      "answer_index": 1,
+      "explanation_zh": "句中谈学生中途离校的比例，用 dropout rate（辍学率）；tuition 指学费或教学，plagiarism 指抄袭，literacy rate 指识字率，均不合语境。"
+    }
+  ]
+}
