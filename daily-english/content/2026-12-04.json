@@ -1,0 +1,413 @@
+{
+  "date": "2026-12-04",
+  "task": "english",
+  "level": "IELTS (B2-C1)",
+  "prompt_version": "v3",
+  "mode": "lesson",
+  "theme": "environment",
+  "title": "Environmental Change: Five Words for Clearer Discussion",
+  "words": [
+    {
+      "term": "mitigate",
+      "ipa_us": "/ˈmɪtɪɡeɪt/",
+      "ipa_uk": "/ˈmɪtɪɡeɪt/",
+      "exam_frequency": "high",
+      "exam_focus_zh": "写作环境类高频动词，常考搭配 mitigate the effects/impact/risk，阅读中常与 lessen/reduce 同义替换。",
+      "senses": [
+        {
+          "pos": "v.",
+          "definition_zh": "减轻，缓和（不良影响或严重程度）",
+          "definition_en": "to make something bad less severe or harmful"
+        }
+      ],
+      "synonyms": [
+        {
+          "term": "lessen",
+          "pos": "v.",
+          "definition_zh": "减少，减轻",
+          "nuance_zh": "强调程度变轻，语气比 reduce 温和，常与 impact/risk 搭配。",
+          "collocation": "lessen the impact（减轻影响）"
+        },
+        {
+          "term": "reduce",
+          "pos": "v.",
+          "definition_zh": "降低，减少",
+          "nuance_zh": "最通用，可指数量或程度下降；比 mitigate 更常用。",
+          "collocation": "reduce emissions（减少排放）"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "mitigate the effects of climate change",
+          "meaning_zh": "减轻气候变化的影响"
+        },
+        {
+          "phrase": "mitigate risks",
+          "meaning_zh": "降低风险"
+        }
+      ],
+      "word_forms": [
+        {
+          "form": "mitigation",
+          "pos": "n.",
+          "meaning_zh": "缓解，减轻"
+        },
+        {
+          "form": "mitigating",
+          "pos": "adj.",
+          "meaning_zh": "减轻的（如 mitigating factors）"
+        }
+      ],
+      "examples": [
+        {
+          "sentence": "Coastal cities are investing in flood defences to mitigate the effects of rising sea levels.",
+          "translation_zh": "沿海城市正在投资防洪设施，以减轻海平面上升的影响。",
+          "note_zh": "写作环境类常用：mitigate the effects of ..."
+        },
+        {
+          "sentence": "Simple changes such as turning off unused lights can mitigate the impact of energy use at home.",
+          "translation_zh": "随手关掉不用的灯等简单改变，可以减轻家庭能源使用的影响。",
+          "note_zh": "mitigate 后常接 impact/effects/risk，不接具体数量。"
+        }
+      ]
+    },
+    {
+      "term": "deplete",
+      "ipa_us": "/dɪˈpliːt/",
+      "ipa_uk": "/dɪˈpliːt/",
+      "exam_frequency": "high",
+      "exam_focus_zh": "阅读和听力中常修饰 natural resources、fish stocks，注意被动语态和 depletion 名词形式。",
+      "senses": [
+        {
+          "pos": "v.",
+          "definition_zh": "大量消耗，使枯竭（尤指自然资源）",
+          "definition_en": "to reduce the amount of something, especially a natural resource, until little remains"
+        }
+      ],
+      "synonyms": [
+        {
+          "term": "exhaust",
+          "pos": "v.",
+          "definition_zh": "耗尽",
+          "nuance_zh": "强调用到几乎不剩，可指资源或精力；语体稍正式。",
+          "collocation": "exhaust natural resources（耗尽自然资源）"
+        },
+        {
+          "term": "use up",
+          "pos": "phrase",
+          "definition_zh": "用完，耗尽",
+          "nuance_zh": "口语和日常写作更常见，通常不用于正式环境报告。",
+          "collocation": "use up energy（用完能量）"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "deplete natural resources",
+          "meaning_zh": "消耗自然资源"
+        },
+        {
+          "phrase": "deplete fish stocks",
+          "meaning_zh": "耗尽鱼类资源"
+        }
+      ],
+      "word_forms": [
+        {
+          "form": "depletion",
+          "pos": "n.",
+          "meaning_zh": "消耗，枯竭"
+        },
+        {
+          "form": "depleted",
+          "pos": "adj.",
+          "meaning_zh": "被消耗的，枯竭的"
+        }
+      ],
+      "examples": [
+        {
+          "sentence": "Overfishing has depleted fish stocks in many parts of the world.",
+          "translation_zh": "过度捕捞已经使世界许多地方的鱼类资源枯竭。",
+          "note_zh": "被动语态常见，说明资源被消耗。"
+        },
+        {
+          "sentence": "Groundwater can be depleted faster than it is replaced, especially in dry regions.",
+          "translation_zh": "地下水被消耗的速度可能快于其补充速度，尤其是在干旱地区。",
+          "note_zh": "deplete 常与 resource/stock/water 等搭配。"
+        }
+      ]
+    },
+    {
+      "term": "deteriorate",
+      "ipa_us": "/dɪˈtɪriəreɪt/",
+      "ipa_uk": "/dɪˈtɪəriəreɪt/",
+      "exam_frequency": "high",
+      "exam_focus_zh": "听力/阅读描述变化趋势，常与 worsen/decline 同义替换；注意它是不及物动词。",
+      "senses": [
+        {
+          "pos": "v.",
+          "definition_zh": "恶化，变坏",
+          "definition_en": "to become worse"
+        }
+      ],
+      "synonyms": [
+        {
+          "term": "worsen",
+          "pos": "v.",
+          "definition_zh": "使恶化；变得更糟",
+          "nuance_zh": "可及物也可不及物，日常和学术都常用。",
+          "collocation": "worsen the situation（使情况恶化）"
+        },
+        {
+          "term": "decline",
+          "pos": "v.",
+          "definition_zh": "下降，衰退",
+          "nuance_zh": "强调数量或质量逐渐下降，不一定含“坏”的主观评价。",
+          "collocation": "decline steadily（稳步下降）"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "deteriorate rapidly",
+          "meaning_zh": "迅速恶化"
+        },
+        {
+          "phrase": "air quality deteriorates",
+          "meaning_zh": "空气质量恶化"
+        }
+      ],
+      "word_forms": [
+        {
+          "form": "deterioration",
+          "pos": "n.",
+          "meaning_zh": "恶化"
+        },
+        {
+          "form": "deteriorating",
+          "pos": "adj.",
+          "meaning_zh": "恶化的"
+        }
+      ],
+      "examples": [
+        {
+          "sentence": "Air quality in the city centre has deteriorated since traffic levels increased.",
+          "translation_zh": "自交通流量增加以来，市中心的空气质量已经恶化。",
+          "note_zh": "现在完成时描述变化结果。"
+        },
+        {
+          "sentence": "Without regular maintenance, public transport systems can deteriorate quickly.",
+          "translation_zh": "如果没有定期维护，公共交通系统可能迅速恶化。",
+          "note_zh": "deteriorate 是不及物动词，不能直接说 deteriorate something。"
+        }
+      ]
+    },
+    {
+      "term": "conserve",
+      "ipa_us": "/kənˈsɜːrv/",
+      "ipa_uk": "/kənˈsɜːv/",
+      "exam_frequency": "high",
+      "exam_focus_zh": "写作和听力常见搭配 conserve energy/water，阅读中可与 protect 同义替换。",
+      "senses": [
+        {
+          "pos": "v.",
+          "definition_zh": "保护，保存（自然资源等）",
+          "definition_en": "to protect something from harm or waste, especially natural resources"
+        },
+        {
+          "pos": "v.",
+          "definition_zh": "节约（能源、水等）",
+          "definition_en": "to use less of something such as energy or water"
+        }
+      ],
+      "synonyms": [
+        {
+          "term": "protect",
+          "pos": "v.",
+          "definition_zh": "保护",
+          "nuance_zh": "范围最广，可指人或物；conserve 更强调防止浪费或破坏。",
+          "collocation": "protect wildlife（保护野生动物）"
+        },
+        {
+          "term": "save",
+          "pos": "v.",
+          "definition_zh": "节省，保存",
+          "nuance_zh": "日常词，可指钱、时间、能源；语体不如 conserve 正式。",
+          "collocation": "save energy（节省能源）"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "conserve energy",
+          "meaning_zh": "节约能源"
+        },
+        {
+          "phrase": "conserve biodiversity",
+          "meaning_zh": "保护生物多样性"
+        }
+      ],
+      "word_forms": [
+        {
+          "form": "conservation",
+          "pos": "n.",
+          "meaning_zh": "保护，节约"
+        },
+        {
+          "form": "conservationist",
+          "pos": "n.",
+          "meaning_zh": "环保主义者"
+        }
+      ],
+      "examples": [
+        {
+          "sentence": "Households can conserve water by fixing leaking taps and taking shorter showers.",
+          "translation_zh": "家庭可以通过修理漏水的水龙头和缩短淋浴时间来节约用水。",
+          "note_zh": "conserving water 是听力/写作常见搭配。"
+        },
+        {
+          "sentence": "The park was established to conserve rare plants and animals.",
+          "translation_zh": "该公园的建立是为了保护珍稀动植物。",
+          "note_zh": "conserve 可接 biodiversity/wildlife/energy/water。"
+        }
+      ]
+    },
+    {
+      "term": "emission",
+      "ipa_us": "/ɪˈmɪʃən/",
+      "ipa_uk": "/ɪˈmɪʃən/",
+      "exam_frequency": "high",
+      "exam_focus_zh": "写作环境类高频名词，常考 carbon emissions、cut emissions，听力注意复数拼写。",
+      "senses": [
+        {
+          "pos": "n.",
+          "definition_zh": "排放物，废气",
+          "definition_en": "a gas or other substance that is sent into the air"
+        },
+        {
+          "pos": "n.",
+          "definition_zh": "排放",
+          "definition_en": "the act of sending something out into the air"
+        }
+      ],
+      "synonyms": [
+        {
+          "term": "discharge",
+          "pos": "n.",
+          "definition_zh": "排放（物）",
+          "nuance_zh": "常指液体、气体或废物排入环境，技术语境较多。",
+          "collocation": "industrial discharge（工业排放）"
+        },
+        {
+          "term": "release",
+          "pos": "n.",
+          "definition_zh": "释放，排放",
+          "nuance_zh": "强调从某处放出，可指气体、能量或信息。",
+          "collocation": "the release of carbon dioxide（二氧化碳的释放）"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "carbon emissions",
+          "meaning_zh": "碳排放"
+        },
+        {
+          "phrase": "cut/reduce emissions",
+          "meaning_zh": "减少排放"
+        }
+      ],
+      "word_forms": [
+        {
+          "form": "emit",
+          "pos": "v.",
+          "meaning_zh": "排放，发出"
+        },
+        {
+          "form": "emitter",
+          "pos": "n.",
+          "meaning_zh": "排放者，排放源"
+        }
+      ],
+      "examples": [
+        {
+          "sentence": "Governments are under pressure to cut carbon emissions from transport and industry.",
+          "translation_zh": "各国政府面临减少交通和工业碳排放的压力。",
+          "note_zh": "cut/reduce emissions 是写作高频动宾搭配。"
+        },
+        {
+          "sentence": "The report measured emissions from factories, farms and vehicles.",
+          "translation_zh": "该报告测量了工厂、农场和车辆产生的排放物。",
+          "note_zh": "emission 常用复数指各类排放物。"
+        }
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "speaker": "A",
+      "text": "I’ve been reading about a local project to restore the river near my flat. Apparently, the water quality had deteriorated badly over the past ten years."
+    },
+    {
+      "speaker": "B",
+      "text": "That sounds familiar. The same thing happened near my parents’ village. Once the factories opened, the fish stocks were depleted, and people stopped fishing there."
+    },
+    {
+      "speaker": "A",
+      "text": "What changed? Did the council do anything to mitigate the damage?"
+    },
+    {
+      "speaker": "B",
+      "text": "They introduced stricter rules on industrial waste and started measuring emissions from the factories every month."
+    },
+    {
+      "speaker": "A",
+      "text": "That seems like a sensible way to start. Did local people get involved too?"
+    },
+    {
+      "speaker": "B",
+      "text": "Yes, volunteers help conserve the wetland by planting reeds and clearing rubbish. It’s made quite a difference."
+    },
+    {
+      "speaker": "A",
+      "text": "It must be satisfying to see the river recover. Do you think other towns could copy the project?"
+    },
+    {
+      "speaker": "B",
+      "text": "Definitely, though it needs funding. Without long-term support, things could deteriorate again."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Which word is the best synonym for “mitigate” in the phrase “mitigate the effects of climate change”?",
+      "options": [
+        "lessen",
+        "measure",
+        "predict",
+        "ignore"
+      ],
+      "answer_index": 0,
+      "explanation_zh": "mitigate 表示“减轻、缓和不良影响”，与 lessen 最接近；measure 是“测量”，predict 是“预测”，ignore 是“忽视”。"
+    },
+    {
+      "question": "Choose the correct collocation.",
+      "options": [
+        "conserve emissions",
+        "cut emissions",
+        "deteriorate emissions",
+        "deplete emissions"
+      ],
+      "answer_index": 1,
+      "explanation_zh": "cut emissions 是“减少排放”的常用搭配；conserve 通常接 energy/water，deteriorate 是不及物动词，deplete 常接 resources/stocks。"
+    }
+  ],
+  "review": [
+    {
+      "term": "autonomy",
+      "first_seen": "2026-11-20",
+      "question": "In a work context, what does “autonomy” mean?",
+      "answer": "The freedom to make your own decisions about how to do your job."
+    },
+    {
+      "term": "retain",
+      "first_seen": "2026-11-20",
+      "question": "What does “retain” mean in “retain customers”?",
+      "answer": "To keep customers and prevent them from going to a competitor."
+    }
+  ]
+}
