@@ -1,0 +1,117 @@
+{
+  "mode": "review",
+  "date": "2026-12-05",
+  "task": "english",
+  "level": "IELTS (B2-C1)",
+  "prompt_version": "v3",
+  "review_of": "2026-12-04",
+  "theme": "environment",
+  "title": "Environment Review: Five Words for Greener Arguments",
+  "review_words": [
+    {
+      "term": "mitigate",
+      "meaning_zh": "减轻，缓和（不良影响）",
+      "key_point_zh": "写作环境类高频动词，常搭 mitigate the effects/impact/risk；阅读中常被 lessen/reduce 同义替换。",
+      "example": "Planting trees along motorways can help mitigate the impact of traffic noise on nearby residents.",
+      "translation_zh": "在高速公路旁植树有助于减轻交通噪音对附近居民的影响。",
+      "note_zh": "mitigate 是及物动词，后面直接跟名词宾语，不说 mitigate down。"
+    },
+    {
+      "term": "deplete",
+      "meaning_zh": "大量消耗，使枯竭（资源）",
+      "key_point_zh": "常修饰 natural resources、fish stocks，多为被动或完成时，名词形式 depletion 也常考。",
+      "example": "Heavy irrigation has depleted the region's groundwater far faster than rainfall can replace it.",
+      "translation_zh": "大量灌溉使该地区的地下水消耗速度远远快于降雨的补充速度。",
+      "note_zh": "搭配 deplete + 资源名词；强调“被耗尽”时用 be depleted，如 fish stocks are being depleted。"
+    },
+    {
+      "term": "deteriorate",
+      "meaning_zh": "恶化，变坏",
+      "key_point_zh": "不及物动词，后面不能接宾语；听力阅读中常与 worsen/decline 同义替换。",
+      "example": "Water quality in the lake deteriorated sharply after the factory opened upstream.",
+      "translation_zh": "上游工厂开工后，湖水水质急剧恶化。",
+      "note_zh": "表示程度用 deteriorate rapidly/sharply；不要写成 deteriorate the quality。"
+    },
+    {
+      "term": "conserve",
+      "meaning_zh": "保护；节约（资源、能源）",
+      "key_point_zh": "写作和听力常见搭配 conserve energy/water，阅读中可与 protect 同义替换，强调防止浪费或破坏。",
+      "example": "New building standards require offices to conserve energy through better insulation and lighting.",
+      "translation_zh": "新的建筑标准要求写字楼通过更好的隔热和照明来节约能源。",
+      "note_zh": "conserve 后直接跟资源名词；conserve biodiversity 也是阅读常见搭配。"
+    },
+    {
+      "term": "emission",
+      "meaning_zh": "排放物，废气；排放",
+      "key_point_zh": "写作环境类高频名词，常考 carbon emissions、cut emissions，听力填空注意复数拼写。",
+      "example": "The city aims to halve its transport emissions by 2035.",
+      "translation_zh": "该市的目标是到 2035 年将交通排放量减半。",
+      "note_zh": "指具体排放的废气量时多用复数 emissions；动词搭配 cut/reduce。"
+    }
+  ],
+  "dialogue": [
+    {
+      "speaker": "A",
+      "text": "Our environmental society has to submit a proposal for the city's green fund by Friday. Any ideas?"
+    },
+    {
+      "speaker": "B",
+      "text": "I'd focus on transport. If we could get more students to cycle, that would cut carbon emissions from short car journeys quite quickly."
+    },
+    {
+      "speaker": "A",
+      "text": "True, but the funders usually prefer projects that also help local wildlife. Could we link the two?"
+    },
+    {
+      "speaker": "B",
+      "text": "We could plant a hedge along the east cycle path. It would mitigate the impact of traffic noise and give birds somewhere to nest."
+    },
+    {
+      "speaker": "A",
+      "text": "Nice. Another option is a campaign in the halls of residence about conserving water — the showers there waste a huge amount."
+    },
+    {
+      "speaker": "B",
+      "text": "That's cheap to run and easy to measure. But we should mention the wider problem too: the local reservoir is being depleted faster than it refills."
+    },
+    {
+      "speaker": "A",
+      "text": "Good point. Let's write it up with two clear aims: reduce water use and protect the cycle route."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "In the phrase \"measures to mitigate the impact of flooding\", which word is closest in meaning to \"mitigate\"?",
+      "options": [
+        "lessen",
+        "measure",
+        "predict",
+        "ignore"
+      ],
+      "answer_index": 0,
+      "explanation_zh": "mitigate 表示“使不良影响变轻”，与 lessen 最接近；reduce 也可替换，但更通用。"
+    },
+    {
+      "question": "Which sentence uses mitigate correctly?",
+      "options": [
+        "Coastal planners must mitigate against rising sea levels.",
+        "Coastal planners must mitigate rising sea levels' risk down.",
+        "Coastal planners must mitigate the risks posed by rising sea levels.",
+        "Coastal planners must mitigate to rising sea levels."
+      ],
+      "answer_index": 2,
+      "explanation_zh": "mitigate 是及物动词，直接接宾语，常见搭配为 mitigate the risks/effects/impact；不需要 against、to 等介词。"
+    },
+    {
+      "question": "Years of intensive farming have ____ the soil's nutrients, leaving the land far less productive.",
+      "options": [
+        "conserved",
+        "depleted",
+        "mitigated",
+        "deteriorated"
+      ],
+      "answer_index": 1,
+      "explanation_zh": "这里指养分被大量消耗至所剩无几，用 deplete 最准确；deteriorate 是不及物动词，不能接宾语，conserve 与句意相反。"
+    }
+  ]
+}
