@@ -1,0 +1,383 @@
+{
+  "date": "2026-12-06",
+  "task": "english",
+  "level": "IELTS (B2-C1)",
+  "prompt_version": "v3",
+  "mode": "lesson",
+  "theme": "shopping and consumer culture",
+  "title": "What We Buy and Why: Vocabulary for Consumer Culture",
+  "words": [
+    {
+      "term": "disposable",
+      "ipa_us": "/dɪˈspoʊzəbl/",
+      "ipa_uk": "/dɪˈspəʊzəbl/",
+      "exam_frequency": "high",
+      "exam_focus_zh": "阅读经济类和环境类文章的高频形容词，两个义项都要会：disposable income（可支配收入）与 disposable packaging（一次性包装），常被同义替换为 single-use 或 available to spend。",
+      "senses": [
+        {
+          "pos": "adj.",
+          "definition_zh": "一次性的，用完即弃的",
+          "definition_en": "made to be thrown away after being used once"
+        },
+        {
+          "pos": "adj.",
+          "definition_zh": "（钱）可自由支配的",
+          "definition_en": "(of money) available to be spent as one chooses"
+        }
+      ],
+      "synonyms": [
+        {
+          "term": "single-use",
+          "pos": "adj.",
+          "definition_zh": "单次使用的",
+          "nuance_zh": "single-use 只用于“用一次就丢”的物品，多出现在环保批评语境；disposable 还可以修饰 income，表示“可支配的”。",
+          "collocation": "single-use plastics（一次性塑料制品）"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "disposable income",
+          "meaning_zh": "可支配收入"
+        },
+        {
+          "phrase": "disposable plates and cups",
+          "meaning_zh": "一次性盘子和杯子"
+        }
+      ],
+      "word_forms": [
+        {
+          "form": "dispose of",
+          "pos": "v.",
+          "meaning_zh": "处理掉，丢弃"
+        },
+        {
+          "form": "disposal",
+          "pos": "n.",
+          "meaning_zh": "处理，清除"
+        }
+      ],
+      "examples": [
+        {
+          "sentence": "Households on lower incomes spend a far larger share of their disposable income on food and energy than wealthier ones do.",
+          "translation_zh": "低收入家庭把可支配收入的更大比例花在食品和能源上。",
+          "note_zh": "写作经济类话题的实用句型，注意 disposable income 不能用 durable income 替换。"
+        },
+        {
+          "sentence": "Several cities have banned disposable cups from public events in an effort to cut plastic waste.",
+          "translation_zh": "几个城市已禁止公共活动使用一次性杯子，以减少塑料垃圾。",
+          "note_zh": "听力中常与 cups、plates、packaging 连用，要区分“一次性”和“可支配”两个义项。"
+        }
+      ]
+    },
+    {
+      "term": "incentive",
+      "ipa_us": "/ɪnˈsentɪv/",
+      "ipa_uk": "/ɪnˈsentɪv/",
+      "exam_frequency": "high",
+      "exam_focus_zh": "写作和阅读中表示“激励、诱因”的核心名词，常考搭配 provide an incentive for sb to do sth，听力中常指具体的奖金或优惠政策。",
+      "senses": [
+        {
+          "pos": "n.",
+          "definition_zh": "激励，促使某人做某事的原因",
+          "definition_en": "something that encourages a person to behave in a particular way"
+        },
+        {
+          "pos": "n.",
+          "definition_zh": "奖励措施，优惠条件",
+          "definition_en": "something, often money, offered to persuade people to do something"
+        }
+      ],
+      "synonyms": [
+        {
+          "term": "spur",
+          "pos": "n.",
+          "definition_zh": "刺激，推动力",
+          "nuance_zh": "spur 更强调“推动事情发生的外部刺激”，常作动词 spur sb to do sth；incentive 多作名词，常指金钱或政策上的诱因。",
+          "collocation": "spur economic growth（刺激经济增长）"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "provide an incentive for",
+          "meaning_zh": "为……提供动力/诱因"
+        },
+        {
+          "phrase": "financial incentives",
+          "meaning_zh": "经济奖励，财政激励"
+        }
+      ],
+      "word_forms": [
+        {
+          "form": "incentivise / incentivize",
+          "pos": "v.",
+          "meaning_zh": "激励，以奖励鼓励"
+        },
+        {
+          "form": "incentivised",
+          "pos": "adj.",
+          "meaning_zh": "受到激励的"
+        }
+      ],
+      "examples": [
+        {
+          "sentence": "Tax breaks for employers who fund staff training may provide a stronger incentive than simply raising wages.",
+          "translation_zh": "为资助员工培训的雇主提供税收减免，可能比单纯涨工资更有激励作用。",
+          "note_zh": "写作中讨论政策手段时可直接套用 provide an incentive for/to。"
+        },
+        {
+          "sentence": "The survey asked whether financial incentives had influenced students' choice of degree.",
+          "translation_zh": "该调查询问经济奖励是否影响了学生对学位课程的选择。",
+          "note_zh": "复数 incentives 常指具体奖金、补贴，听力中要与 motivation 区分：前者偏外部诱因。"
+        }
+      ]
+    },
+    {
+      "term": "durable",
+      "ipa_us": "/ˈdʊrəbl/",
+      "ipa_uk": "/ˈdjʊərəbl/",
+      "exam_frequency": "medium",
+      "exam_focus_zh": "阅读经济类文章中的 durable goods（耐用品）是固定说法；抽象义“持久的”常与 peace、solution、agreement 搭配，写作中可替换 long-lasting。",
+      "senses": [
+        {
+          "pos": "adj.",
+          "definition_zh": "耐用的，结实的",
+          "definition_en": "likely to last a long time without breaking"
+        },
+        {
+          "pos": "adj.",
+          "definition_zh": "持久的，稳固的",
+          "definition_en": "continuing to exist and remain strong for a long time"
+        }
+      ],
+      "synonyms": [
+        {
+          "term": "long-lasting",
+          "pos": "adj.",
+          "definition_zh": "持续时间长的",
+          "nuance_zh": "long-lasting 更通用，可形容感情、效果、影响；durable 更常用于物品的耐用性，或 peace、solution 这类抽象事物的稳固。",
+          "collocation": "a long-lasting effect（持久的影响）"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "durable goods",
+          "meaning_zh": "耐用品（如家电、家具）"
+        },
+        {
+          "phrase": "a durable solution",
+          "meaning_zh": "持久的解决方案"
+        }
+      ],
+      "word_forms": [
+        {
+          "form": "durability",
+          "pos": "n.",
+          "meaning_zh": "耐用性，持久性"
+        }
+      ],
+      "examples": [
+        {
+          "sentence": "Consumers are increasingly willing to pay more for durable goods that can be repaired rather than replaced.",
+          "translation_zh": "消费者越来越愿意花更多钱购买可以维修、而不是只能更换的耐用品。",
+          "note_zh": "durable goods 是经济类阅读的固定术语，阅读题可能将其解释为 products that last a long time。"
+        },
+        {
+          "sentence": "Lasting peace requires more than a ceasefire; it needs durable political and economic arrangements.",
+          "translation_zh": "持久和平不只是停火，还需要稳固的政治与经济安排。",
+          "note_zh": "抽象名词搭配题常考，durable 与 peace、solution、agreement 搭配最自然。"
+        }
+      ]
+    },
+    {
+      "term": "extravagant",
+      "ipa_us": "/ɪkˈstrævəɡənt/",
+      "ipa_uk": "/ɪkˈstrævəɡənt/",
+      "exam_frequency": "medium",
+      "exam_focus_zh": "描述消费与广告的常用形容词，阅读中常与 lavish 或 wasteful 同义替换；短语 extravagant claims 意为“夸张的说法”，是词义辨析考点。",
+      "senses": [
+        {
+          "pos": "adj.",
+          "definition_zh": "奢侈的，挥霍的",
+          "definition_en": "spending much more money than is necessary"
+        },
+        {
+          "pos": "adj.",
+          "definition_zh": "夸张的，不切实际的",
+          "definition_en": "(of statements or claims) going beyond what is reasonable"
+        }
+      ],
+      "synonyms": [
+        {
+          "term": "lavish",
+          "pos": "adj.",
+          "definition_zh": "奢华丰盛的，花钱大方的",
+          "nuance_zh": "lavish 偏“丰盛、慷慨”的描述，语气可中性或正面；extravagant 常含“浪费、过分”的批评色彩。",
+          "collocation": "lavish spending（铺张的支出）"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "an extravagant lifestyle",
+          "meaning_zh": "奢侈的生活方式"
+        },
+        {
+          "phrase": "extravagant claims",
+          "meaning_zh": "夸大的说法"
+        }
+      ],
+      "word_forms": [
+        {
+          "form": "extravagance",
+          "pos": "n.",
+          "meaning_zh": "奢侈，挥霍的消费"
+        }
+      ],
+      "examples": [
+        {
+          "sentence": "The wedding was criticised as extravagant, with the budget reportedly running into millions.",
+          "translation_zh": "这场婚礼被批评过于奢侈，据称预算高达数百万。",
+          "note_zh": "常用于社会类写作中描述过度消费，带批评意味。"
+        },
+        {
+          "sentence": "Advertisements often make extravagant claims about what a product can do.",
+          "translation_zh": "广告常对产品功效作出夸张的说法。",
+          "note_zh": "extravagant claims 是阅读中的熟词僻义考点，意为“夸大的说法”，不是“奢华的说法”。"
+        }
+      ]
+    },
+    {
+      "term": "counterfeit",
+      "ipa_us": "/ˈkaʊntərfɪt/",
+      "ipa_uk": "/ˈkaʊntərfɪt/",
+      "exam_frequency": "medium",
+      "exam_focus_zh": "法律与商业类阅读中的正式用词，多修饰 goods、notes、documents；与 fake 同义，但语体更正式，拼写也是听力填空的易错点。",
+      "senses": [
+        {
+          "pos": "adj.",
+          "definition_zh": "伪造的，假冒的",
+          "definition_en": "made to look like something genuine in order to deceive people"
+        },
+        {
+          "pos": "v.",
+          "definition_zh": "伪造（货币、文件等）",
+          "definition_en": "to make an exact copy of something such as money or documents in order to deceive"
+        }
+      ],
+      "synonyms": [
+        {
+          "term": "fake",
+          "pos": "adj.",
+          "definition_zh": "假的，冒充的",
+          "nuance_zh": "fake 更口语、适用范围更广，可以形容假笑、假名字；counterfeit 更正式，主要用于货币、商品、证件。",
+          "collocation": "fake designer goods（假冒名牌商品）"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "counterfeit goods",
+          "meaning_zh": "假冒商品"
+        },
+        {
+          "phrase": "counterfeit banknotes",
+          "meaning_zh": "假钞"
+        }
+      ],
+      "word_forms": [
+        {
+          "form": "counterfeiting",
+          "pos": "n.",
+          "meaning_zh": "伪造（行为）"
+        },
+        {
+          "form": "counterfeiter",
+          "pos": "n.",
+          "meaning_zh": "伪造者"
+        }
+      ],
+      "examples": [
+        {
+          "sentence": "Customs officers seized thousands of counterfeit handbags and watches at the border.",
+          "translation_zh": "海关官员在边境查获了数千件假冒手袋和手表。",
+          "note_zh": "counterfeit 常与 goods、products 连用，注意拼写中的 -feit 部分。"
+        },
+        {
+          "sentence": "The number of people caught counterfeiting banknotes has fallen since the new design was introduced.",
+          "translation_zh": "自新钞设计启用以来，因伪造纸币被抓获的人数有所下降。",
+          "note_zh": "动词用法直接接货币或文件作宾语，不用加介词。"
+        }
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "speaker": "A",
+      "text": "I've been reading about how much stuff we buy and then throw away. Apparently the average household bins an enormous amount of packaging every week."
+    },
+    {
+      "speaker": "B",
+      "text": "I'm not surprised. So much of what's on the shelves is disposable by design — cups, cutlery, phone cases. It's usually cheaper to replace than to repair."
+    },
+    {
+      "speaker": "A",
+      "text": "And that's exactly the problem. Durable products cost more upfront, so for most shoppers price is the only real incentive."
+    },
+    {
+      "speaker": "B",
+      "text": "Though I noticed a few shops now give you a discount if you bring your own container. That's a sensible incentive, isn't it?"
+    },
+    {
+      "speaker": "A",
+      "text": "Definitely, and it seems to be working. My sister used to buy extravagant birthday presents, but now she gives vouchers or buys things second-hand."
+    },
+    {
+      "speaker": "B",
+      "text": "I'm not convinced second-hand is always a bargain, though. Last year I ordered what I thought was a designer bag online and it turned out to be counterfeit."
+    },
+    {
+      "speaker": "A",
+      "text": "That's so annoying. Did you manage to get your money back?"
+    },
+    {
+      "speaker": "B",
+      "text": "Eventually, yes — but only because I paid by card and could prove the seller had described it as genuine."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Choose the word that best completes the sentence: \"Rising rents have reduced the ______ income of young families in the city.\"",
+      "options": [
+        "disposable",
+        "durable",
+        "counterfeit",
+        "extravagant"
+      ],
+      "answer_index": 0,
+      "explanation_zh": "disposable income 是固定搭配，意为“可支配收入”。durable 是“耐用的”，counterfeit 是“假冒的”，extravagant 是“奢侈的”，都不能与 income 搭配表达这个意思。"
+    },
+    {
+      "question": "Which word could replace \"counterfeit\" in the phrase \"counterfeit banknotes\" without changing the meaning?",
+      "options": [
+        "fake",
+        "disposable",
+        "durable",
+        "extravagant"
+      ],
+      "answer_index": 0,
+      "explanation_zh": "fake 在表示“假的、仿冒的”时与 counterfeit 基本同义，只是语体更口语化。disposable 指一次性的，durable 指耐用的，extravagant 指奢侈的，语义都不相关。"
+    }
+  ],
+  "review": [
+    {
+      "term": "amenity",
+      "first_seen": "2026-11-29",
+      "question": "A developer is planning a new housing estate on the edge of town. Name three amenities that buyers would normally expect to find nearby, and explain why they matter.",
+      "answer": "Buyers typically expect a primary school or GP surgery, a supermarket and some green space or a park. These everyday facilities make an area comfortable and practical to live in, which is why they are often a key selling point."
+    },
+    {
+      "term": "heritage",
+      "first_seen": "2026-11-22",
+      "question": "In the phrase \"heritage tourism\", how does \"heritage\" differ from \"history\"?",
+      "answer": "\"Heritage\" refers to buildings, traditions and culture passed down from earlier generations and considered worth protecting; \"history\" is simply the study of past events. Heritage tourism therefore focuses on sites valued for their cultural significance rather than on academic research."
+    }
+  ]
+}
