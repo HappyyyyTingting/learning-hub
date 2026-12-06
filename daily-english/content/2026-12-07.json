@@ -1,0 +1,121 @@
+{
+  "mode": "review",
+  "date": "2026-12-07",
+  "task": "english",
+  "level": "IELTS (B2-C1)",
+  "prompt_version": "v3",
+  "review_of": "2026-12-06",
+  "theme": "shopping and consumer culture",
+  "title": "Review: Five Words for Shopping and Consumer Culture",
+  "review_words": [
+    {
+      "term": "disposable",
+      "meaning_zh": "一次性的；可自由支配的",
+      "key_point_zh": "两个义项必须分清：disposable income 指“可支配收入”，是经济类阅读的固定说法；disposable cups 指“一次性杯子”，可同义替换为 single-use，但 single-use 不能修饰 income。",
+      "example": "With more disposable income, many young professionals now replace their phones every year.",
+      "translation_zh": "可支配收入增加后，许多年轻职场人士如今每年都换手机。",
+      "note_zh": "disposable income 是固定搭配，不能用 single-use income 替换；此处 disposable 表示“可自由支配的”。"
+    },
+    {
+      "term": "incentive",
+      "meaning_zh": "激励；优惠措施",
+      "key_point_zh": "写作与阅读中常考 provide an incentive for sb to do sth；听力里多指奖金、退税等具体优惠，近义词 spur 更常作动词，强调外部推动。",
+      "example": "Some supermarkets refund a few cents for every bottle returned, as an incentive to recycle.",
+      "translation_zh": "一些超市对每个退还的空瓶退还几分钱，作为鼓励回收的激励。",
+      "note_zh": "as an incentive to do sth 表示“作为做某事的激励”，后面接动词不定式。"
+    },
+    {
+      "term": "durable",
+      "meaning_zh": "耐用的；持久的",
+      "key_point_zh": "经济类阅读中 durable goods 是“耐用品”的固定说法；抽象义“稳固的”多搭配 solution、peace、agreement，可替换 long-lasting。",
+      "example": "Shoppers increasingly read reviews before buying durable goods such as washing machines and fridges.",
+      "translation_zh": "消费者在购买洗衣机、冰箱等耐用品之前，越来越会先看评价。",
+      "note_zh": "durable goods 为复数固定说法，指使用年限较长、不易损坏的商品；不要写成 durable good 泛指类别。"
+    },
+    {
+      "term": "extravagant",
+      "meaning_zh": "奢侈的；夸张的",
+      "key_point_zh": "修饰消费时含“过分、浪费”的批评色彩，近义词 lavish 语气更中性甚至偏正面；extravagant claims 意为“夸张的说法”，是常见辨析考点。",
+      "example": "Critics argue that the city's extravagant spending on new shopping districts is hard to justify.",
+      "translation_zh": "批评者认为，该市在新建购物区上的奢华开支难以说通。",
+      "note_zh": "extravagant 修饰 spending、lifestyle 时常带负面评价，写作中可与 wasteful 呼应。"
+    },
+    {
+      "term": "counterfeit",
+      "meaning_zh": "假冒的；伪造",
+      "key_point_zh": "正式用语，多修饰 goods、banknotes、documents，比口语化的 fake 语体更正式、适用范围更窄；拼写是听力填空题的易错点。",
+      "example": "Online marketplaces are under pressure to remove counterfeit goods more quickly.",
+      "translation_zh": "网络交易平台面临压力，需要更快地下架假冒商品。",
+      "note_zh": "counterfeit 作定语直接修饰名词，如 counterfeit goods、counterfeit banknotes，不用加 -ed。"
+    }
+  ],
+  "dialogue": [
+    {
+      "speaker": "A",
+      "text": "Did you see that report on how much disposable packaging the average household throws away each week?"
+    },
+    {
+      "speaker": "B",
+      "text": "I did, and it made me feel guilty about how much I order online. But I'm not sure individual choices are the whole story."
+    },
+    {
+      "speaker": "A",
+      "text": "Agreed. Shops need a stronger incentive to cut packaging, not just shoppers feeling bad about it."
+    },
+    {
+      "speaker": "B",
+      "text": "Charging for plastic bags seems to work better than simply asking people nicely, so price signals clearly matter."
+    },
+    {
+      "speaker": "A",
+      "text": "And when we do buy things, we'd be better off choosing durable products instead of cheap ones that break within a year."
+    },
+    {
+      "speaker": "B",
+      "text": "That's the difficulty, though: durable usually means paying more upfront, which isn't easy for everyone."
+    },
+    {
+      "speaker": "A",
+      "text": "True. There's also the counterfeit problem online — cheap copies of branded goods sell fast because the price looks attractive."
+    },
+    {
+      "speaker": "B",
+      "text": "And adverts make such extravagant claims about quality that buyers often can't tell the difference before it arrives."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "In the phrase \"an extravagant lifestyle\", which word could best replace \"extravagant\"?",
+      "options": [
+        "frugal",
+        "lavish",
+        "durable",
+        "counterfeit"
+      ],
+      "answer_index": 1,
+      "explanation_zh": "extravagant 在此表示“奢侈的、挥霍的”，lavish 意思最接近，但 lavish 语气更中性、甚至偏正面；frugal 意为“节俭的”，是反义；durable 指“耐用的”；counterfeit 指“假冒的”。"
+    },
+    {
+      "question": "Supermarkets hope that a small deposit will provide an incentive ___ customers to return their bottles.",
+      "options": [
+        "to",
+        "of",
+        "for",
+        "with"
+      ],
+      "answer_index": 2,
+      "explanation_zh": "固定搭配为 provide an incentive for sb to do sth，表示“为某人做某事提供激励”。若后面不接人，才常见 an incentive to do sth，如 an incentive to recycle。"
+    },
+    {
+      "question": "Customs officers at the port seized more than 20,000 ___ handbags and watches that closely copied well-known brands.",
+      "options": [
+        "durable",
+        "extravagant",
+        "disposable",
+        "counterfeit"
+      ],
+      "answer_index": 3,
+      "explanation_zh": "句意强调“仿冒名牌、以假乱真”，应选 counterfeit（假冒的），它比 fake 更正式，常用于 goods、banknotes 等；durable 指“耐用的”，disposable 指“一次性的”，extravagant 指“奢侈的、夸张的”，都不合语境。"
+    }
+  ]
+}
