@@ -1,0 +1,403 @@
+{
+  "date": "2026-12-08",
+  "task": "english",
+  "level": "IELTS (B2-C1)",
+  "prompt_version": "v3",
+  "mode": "lesson",
+  "theme": "work and employment",
+  "title": "Talking about jobs: keeping staff and keeping spirits up",
+  "words": [
+    {
+      "term": "retain",
+      "ipa_us": "/rɪˈteɪn/",
+      "ipa_uk": "/rɪˈteɪn/",
+      "exam_frequency": "high",
+      "exam_focus_zh": "阅读同义替换高频词：retain 常被 keep / preserve / maintain 替换，写作中多用于 retain staff、retain information 等搭配。",
+      "senses": [
+        {
+          "pos": "v.",
+          "definition_zh": "留住（员工、客户等），保持不流失",
+          "definition_en": "to keep someone or something and prevent them from leaving or being lost"
+        },
+        {
+          "pos": "v.",
+          "definition_zh": "记住，保留（信息、细节）",
+          "definition_en": "to keep information or details in your memory"
+        }
+      ],
+      "synonyms": [
+        {
+          "term": "keep",
+          "pos": "v.",
+          "definition_zh": "保留，留着",
+          "nuance_zh": "keep 最口语化、含义最宽；retain 更正式，多用于商业、学术语境，尤其指留住人或记忆。",
+          "collocation": "keep in touch（保持联系）"
+        },
+        {
+          "term": "preserve",
+          "pos": "v.",
+          "definition_zh": "保护，使保持原状",
+          "nuance_zh": "preserve 强调防止损坏或流失，对象多为文物、传统、自然环境；retain 强调继续拥有，对象多为员工、客户、信息。",
+          "collocation": "preserve historic buildings（保护历史建筑）"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "retain staff",
+          "meaning_zh": "留住员工（人力资源话题常用）"
+        },
+        {
+          "phrase": "retain information",
+          "meaning_zh": "记住信息（学习与记忆话题常用）"
+        }
+      ],
+      "word_forms": [
+        {
+          "form": "retention",
+          "pos": "n.",
+          "meaning_zh": "保留；留住；记忆（力）"
+        },
+        {
+          "form": "retentive",
+          "pos": "adj.",
+          "meaning_zh": "记性好的（a retentive memory）"
+        }
+      ],
+      "examples": [
+        {
+          "sentence": "Firms that offer flexible hours and clear promotion routes tend to retain experienced staff for longer.",
+          "translation_zh": "提供弹性工作时间和明确晋升路径的公司往往能更久地留住有经验的员工。",
+          "note_zh": "写作 Task 2 常用搭配 retain staff，可与 keep employees 互换使用。"
+        },
+        {
+          "sentence": "One advantage of printed books is that readers seem to retain information better than when they read on screen.",
+          "translation_zh": "纸质书的一个优势是，读者似乎比看屏幕时更能记住信息。",
+          "note_zh": "阅读中 retain 常与 information、details 搭配，对应中文的“记住”而非“留住”。"
+        }
+      ]
+    },
+    {
+      "term": "turnover",
+      "ipa_us": "/ˈtɜːrnoʊvər/",
+      "ipa_uk": "/ˈtɜːnəʊvə(r)/",
+      "exam_frequency": "high",
+      "exam_focus_zh": "听力与阅读中的“一词两义”陷阱：既可指人员流动率，也可指营业额，要靠上下文（staff 还是 revenue 语境）判断。",
+      "senses": [
+        {
+          "pos": "n.",
+          "definition_zh": "人员流动率，员工更替率",
+          "definition_en": "the rate at which employees leave a company and are replaced"
+        },
+        {
+          "pos": "n.",
+          "definition_zh": "营业额，销售额",
+          "definition_en": "the total amount of money a business receives in a period"
+        }
+      ],
+      "synonyms": [
+        {
+          "term": "revenue",
+          "pos": "n.",
+          "definition_zh": "收入，营业额",
+          "nuance_zh": "revenue 侧重企业或政府获得的收入总额，财务色彩强；turnover 指营业额时更常用于英式商业报道。",
+          "collocation": "generate revenue（创造收入）"
+        },
+        {
+          "term": "attrition",
+          "pos": "n.",
+          "definition_zh": "（员工的）自然流失",
+          "nuance_zh": "attrition 指员工逐渐离职而非被裁，语体正式；turnover 中性，泛指所有离职与补位。",
+          "collocation": "staff attrition rate（员工自然流失率）"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "high staff turnover",
+          "meaning_zh": "员工流动率高"
+        },
+        {
+          "phrase": "annual turnover",
+          "meaning_zh": "年营业额"
+        }
+      ],
+      "word_forms": [
+        {
+          "form": "turn over",
+          "pos": "phrase",
+          "meaning_zh": "（企业）实现营业额；移交"
+        }
+      ],
+      "examples": [
+        {
+          "sentence": "High staff turnover pushes up recruitment and training costs, especially in the hospitality sector.",
+          "translation_zh": "员工流动率高会推高招聘和培训成本，酒店餐饮行业尤其如此。",
+          "note_zh": "看到 staff、employees 等词时，turnover 取“人员流动率”义。"
+        },
+        {
+          "sentence": "The company's annual turnover rose by 12 per cent last year, although profits remained flat.",
+          "translation_zh": "该公司去年年营业额上升了 12%，尽管利润持平。",
+          "note_zh": "出现 profits 等财务词时，turnover 取“营业额”义，注意与 profit 区分。"
+        }
+      ]
+    },
+    {
+      "term": "morale",
+      "ipa_us": "/məˈræl/",
+      "ipa_uk": "/məˈrɑːl/",
+      "exam_frequency": "high",
+      "exam_focus_zh": "拼写与词义辨析考点：morale（士气）与 moral（道德的）只差一个字母，听力填空和工作类阅读中反复出现。",
+      "senses": [
+        {
+          "pos": "n.",
+          "definition_zh": "士气，（团队或个人的）精神面貌",
+          "definition_en": "the level of confidence and enthusiasm that a person or group feels at a particular time"
+        }
+      ],
+      "synonyms": [
+        {
+          "term": "motivation",
+          "pos": "n.",
+          "definition_zh": "积极性，动力",
+          "nuance_zh": "motivation 偏个人内在动力；morale 指群体或个人的情绪状态，常受工作条件影响，可与 boost、low 搭配。",
+          "collocation": "lack of motivation（缺乏动力）"
+        },
+        {
+          "term": "spirit",
+          "pos": "n.",
+          "definition_zh": "精神，干劲",
+          "nuance_zh": "spirit 更口语、更笼统，常见于 team spirit；morale 更正式，用于管理、心理学语境。",
+          "collocation": "team spirit（团队精神）"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "boost morale",
+          "meaning_zh": "提振士气"
+        },
+        {
+          "phrase": "low morale",
+          "meaning_zh": "士气低落"
+        }
+      ],
+      "word_forms": [
+        {
+          "form": "demoralise / demoralize",
+          "pos": "v.",
+          "meaning_zh": "使士气低落，使泄气"
+        },
+        {
+          "form": "demoralised / demoralized",
+          "pos": "adj.",
+          "meaning_zh": "士气低落的，灰心的"
+        }
+      ],
+      "examples": [
+        {
+          "sentence": "Low morale among nurses has been linked to long shifts and persistent staff shortages.",
+          "translation_zh": "护士士气低落被认为与长时间轮班和长期人手不足有关。",
+          "note_zh": "写作中描述原因时常用 be linked to，搭配 low morale。"
+        },
+        {
+          "sentence": "A simple word of thanks from managers can boost morale across the whole team.",
+          "translation_zh": "管理者一句简单的感谢就能提振整个团队的士气。",
+          "note_zh": "boost morale 是工作类话题的高频动宾搭配，可替换 raise spirits。"
+        }
+      ]
+    },
+    {
+      "term": "redundant",
+      "ipa_us": "/rɪˈdʌndənt/",
+      "ipa_uk": "/rɪˈdʌndənt/",
+      "exam_frequency": "high",
+      "exam_focus_zh": "阅读中常以“多余的”义出现，被 unnecessary、superfluous 同义替换；听力工作场景中则指“被裁员的”，需靠 be made redundant 判断。",
+      "senses": [
+        {
+          "pos": "adj.",
+          "definition_zh": "被裁员的，被解雇的（因岗位不再需要）",
+          "definition_en": "no longer needed for a job and therefore asked to leave a company"
+        },
+        {
+          "pos": "adj.",
+          "definition_zh": "多余的，累赘的（重复而不必要）",
+          "definition_en": "no longer needed or useful because it repeats something else"
+        }
+      ],
+      "synonyms": [
+        {
+          "term": "superfluous",
+          "pos": "adj.",
+          "definition_zh": "多余的，不必要的",
+          "nuance_zh": "superfluous 更正式、偏学术，适合 Task 2 写作；redundant 更中性，也用于裁员语境。",
+          "collocation": "superfluous detail（多余的细节）"
+        },
+        {
+          "term": "unnecessary",
+          "pos": "adj.",
+          "definition_zh": "不必要的",
+          "nuance_zh": "unnecessary 最通用、语体最轻；redundant 强调“因重复而多余”，逻辑色彩更强。",
+          "collocation": "unnecessary expense（不必要的开支）"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "be made redundant",
+          "meaning_zh": "被裁员"
+        },
+        {
+          "phrase": "redundant information",
+          "meaning_zh": "冗余信息"
+        }
+      ],
+      "word_forms": [
+        {
+          "form": "redundancy",
+          "pos": "n.",
+          "meaning_zh": "裁员；（词语等的）多余，冗余"
+        }
+      ],
+      "examples": [
+        {
+          "sentence": "Around 200 workers were made redundant when the plant closed without warning.",
+          "translation_zh": "工厂突然关闭时，约 200 名工人被裁员。",
+          "note_zh": "英式表达固定用 be made redundant，不说 be redundant by the company。"
+        },
+        {
+          "sentence": "The editor removed several redundant sentences that simply repeated the previous paragraph.",
+          "translation_zh": "编辑删掉了几个只是重复上一段内容的冗余句子。",
+          "note_zh": "此义项在阅读中常与 conciseness、clarity 等词一起讨论写作风格。"
+        }
+      ]
+    },
+    {
+      "term": "outsource",
+      "ipa_us": "/ˈaʊtsɔːrs/",
+      "ipa_uk": "/ˈaʊtsɔːs/",
+      "exam_frequency": "medium",
+      "exam_focus_zh": "工作与经济类阅读、听力中的常见动词，多与 to 连用说明外包对象，写作中常与 cost-cutting 一起出现。",
+      "senses": [
+        {
+          "pos": "v.",
+          "definition_zh": "把（工作、生产）外包给外部公司",
+          "definition_en": "to arrange for work to be done by another company rather than your own"
+        }
+      ],
+      "synonyms": [
+        {
+          "term": "contract out",
+          "pos": "phrase",
+          "definition_zh": "把工作外包出去",
+          "nuance_zh": "contract out 是英式常见说法，强调签订合同交给外部；outsource 更国际通用，也用于海外外包。",
+          "collocation": "contract out cleaning services（把清洁服务外包）"
+        },
+        {
+          "term": "delegate",
+          "pos": "v.",
+          "definition_zh": "把（任务、权力）委派给他人",
+          "nuance_zh": "delegate 指把任务交给下属或他人，不一定涉及外部公司；outsource 明确指交给公司外部的第三方。",
+          "collocation": "delegate tasks to junior staff（把任务委派给初级员工）"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "outsource production to overseas suppliers",
+          "meaning_zh": "把生产外包给海外供应商"
+        },
+        {
+          "phrase": "outsource work to freelancers",
+          "meaning_zh": "把工作外包给自由职业者"
+        }
+      ],
+      "word_forms": [
+        {
+          "form": "outsourcing",
+          "pos": "n.",
+          "meaning_zh": "外包"
+        }
+      ],
+      "examples": [
+        {
+          "sentence": "Many manufacturers outsource production to countries where labour costs are considerably lower.",
+          "translation_zh": "许多制造商把生产外包给劳动力成本低得多的国家。",
+          "note_zh": "注意介词搭配：outsource something to a place or company。"
+        },
+        {
+          "sentence": "Small businesses often outsource accounting and IT support in order to cut overheads.",
+          "translation_zh": "小企业常把会计和 IT 支持外包出去以削减日常开支。",
+          "note_zh": "写作中可把 outsource 与 cut costs、reduce overheads 连用，构成完整论证。"
+        }
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "speaker": "Priya",
+      "text": "Tom, did you see the HR report? Apparently our staff turnover is the highest in the region."
+    },
+    {
+      "speaker": "Tom",
+      "text": "I'm not surprised. Three people from my team left last month, and two of them had been here for years."
+    },
+    {
+      "speaker": "Priya",
+      "text": "The report says the main reason is that people don't feel valued. That does nothing for morale."
+    },
+    {
+      "speaker": "Tom",
+      "text": "Exactly. And when someone leaves, their work just gets passed around instead of being properly reassigned."
+    },
+    {
+      "speaker": "Priya",
+      "text": "It's worse than that — some of the tasks are honestly redundant now, but nobody has bothered to remove them."
+    },
+    {
+      "speaker": "Tom",
+      "text": "So we're doing unnecessary work and losing good people at the same time."
+    },
+    {
+      "speaker": "Priya",
+      "text": "Management is considering outsourcing some of the admin work, which might help us retain the staff who actually want to stay."
+    },
+    {
+      "speaker": "Tom",
+      "text": "That could work, as long as they talk to us first. Decisions made behind closed doors are exactly what damages morale."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Which word could best replace “redundant” in this sentence: “The report contains a lot of redundant detail”?",
+      "options": [
+        "superfluous",
+        "compulsory",
+        "concise",
+        "ambiguous"
+      ],
+      "answer_index": 0,
+      "explanation_zh": "redundant 在此表示“因重复而多余的”，superfluous 是同义替换。compulsory 意为“强制的”，concise 意为“简洁的”，ambiguous 意为“模棱两可的”，都与句意不符。"
+    },
+    {
+      "question": "High staff ______ makes it difficult for a company to retain experienced employees.",
+      "options": [
+        "turnover",
+        "morale",
+        "appraisal",
+        "revenue"
+      ],
+      "answer_index": 0,
+      "explanation_zh": "固定搭配 high staff turnover 表示“员工流动率高”，正好解释为什么留不住有经验的员工。morale 是“士气”，appraisal 是“绩效评估”，revenue 是“收入”，均不符合搭配与逻辑。"
+    }
+  ],
+  "review": [
+    {
+      "term": "alleviate",
+      "first_seen": "2026-11-24",
+      "question": "Rewrite using “alleviate”: “The new subway line has reduced traffic congestion in the city centre.”",
+      "answer": "The new subway line has alleviated traffic congestion in the city centre."
+    },
+    {
+      "term": "plagiarism",
+      "first_seen": "2026-12-01",
+      "question": "Complete the sentence with one word: Universities now use detection software to identify ______ in students' essays.",
+      "answer": "plagiarism"
+    }
+  ]
+}
