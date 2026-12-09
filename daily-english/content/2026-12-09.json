@@ -1,0 +1,117 @@
+{
+  "mode": "review",
+  "date": "2026-12-09",
+  "task": "english",
+  "level": "IELTS (B2-C1)",
+  "prompt_version": "v3",
+  "review_of": "2026-12-08",
+  "theme": "work and employment",
+  "title": "Review: Work and Employment Vocabulary in Context",
+  "review_words": [
+    {
+      "term": "retain",
+      "meaning_zh": "留住（员工）；记住（信息）",
+      "key_point_zh": "阅读中常被 keep / preserve / maintain 同义替换；写作里多用于 retain staff、retain information 这类搭配。",
+      "example": "Flexible working arrangements have helped the council retain experienced social workers.",
+      "translation_zh": "弹性工作安排帮助该地方议会留住了有经验的社会工作者。",
+      "note_zh": "retain 直接接人或信息作宾语，不说 retain staff to stay。"
+    },
+    {
+      "term": "turnover",
+      "meaning_zh": "人员流动率；营业额",
+      "key_point_zh": "一词两义：staff turnover 指人员流动率，annual turnover 指营业额，必须靠上下文和修饰语判断。",
+      "example": "Quarterly turnover reached £2.3 million, but high staff turnover continued to worry the board.",
+      "translation_zh": "季度营业额达到 230 万英镑，但居高不下的员工流动率仍令董事会担忧。",
+      "note_zh": "同一句里 turnover 先指营业额、后指人员流动率，看 quarterly 与 staff 两个修饰语。"
+    },
+    {
+      "term": "morale",
+      "meaning_zh": "士气，团队精神状态",
+      "key_point_zh": "与 moral（道德的）只差一个字母，拼写填空常考；固定搭配为 boost morale、low morale。",
+      "example": "Regular team briefings did more for morale than the bonus scheme did.",
+      "translation_zh": "定期的团队简报对士气的提振超过了奖金计划。",
+      "note_zh": "morale 不可数，可说 boost / raise / lift morale，也可说 morale is low。"
+    },
+    {
+      "term": "redundant",
+      "meaning_zh": "被裁员的；多余的",
+      "key_point_zh": "两义分工明确：be made redundant 指被裁员；redundant information 指因重复而多余，常被 unnecessary、superfluous 替换。",
+      "example": "Half of the graphs were cut from the final report because they were redundant.",
+      "translation_zh": "最终报告删掉了一半图表，因为它们是重复多余的。",
+      "note_zh": "此处取“因重复而多余”义，主语通常是信息、细节或句子，不是人。"
+    },
+    {
+      "term": "outsource",
+      "meaning_zh": "把工作外包给外部公司",
+      "key_point_zh": "动词常与 to 连用说明外包对象，写作中多与 cost-cutting、cut overheads 一起出现。",
+      "example": "Rather than hire permanent staff, the start-up outsourced its design work to a small studio.",
+      "translation_zh": "这家初创公司没有招正式员工，而是把设计工作外包给了一家小型工作室。",
+      "note_zh": "搭配是 outsource sth to sb/sth，介词固定用 to，不用 with。"
+    }
+  ],
+  "dialogue": [
+    {
+      "speaker": "A",
+      "text": "How is the team settling in after the restructure?"
+    },
+    {
+      "speaker": "B",
+      "text": "Better than I expected, though morale took a hit when two colleagues were made redundant."
+    },
+    {
+      "speaker": "A",
+      "text": "That's understandable. Has turnover changed since then?"
+    },
+    {
+      "speaker": "B",
+      "text": "Actually it's gone the other way — nobody has left since March, so we've managed to retain most of the experienced staff."
+    },
+    {
+      "speaker": "A",
+      "text": "Good to hear. The directors are also asking whether we should outsource the payroll work."
+    },
+    {
+      "speaker": "B",
+      "text": "I'd be careful. It looks cheap on paper, but people may read it as a sign that the company is cutting back."
+    },
+    {
+      "speaker": "A",
+      "text": "Fair point — I'll raise that before the board meeting."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "In the report, \"the firm kept most of its experienced staff\" could best be rewritten as:",
+      "options": [
+        "the firm retained most of its experienced staff",
+        "the firm outsourced most of its experienced staff",
+        "the firm made most of its experienced staff redundant",
+        "the firm replaced most of its experienced staff"
+      ],
+      "answer_index": 0,
+      "explanation_zh": "retain 在阅读中常作为 keep 的正式同义替换，指“留住（员工、客户）”。其余三项分别表示外包、裁员和替换，与原意相反。"
+    },
+    {
+      "question": "The company outsources its customer service ___ a call centre in another region.",
+      "options": [
+        "with",
+        "to",
+        "for",
+        "into"
+      ],
+      "answer_index": 1,
+      "explanation_zh": "outsource 的固定搭配是 outsource sth to sb/sth，表示把工作交给外部的一方，介词只能用 to。"
+    },
+    {
+      "question": "Choose the pair that fits both blanks: After 200 workers were made ___, ___ among the remaining staff was very low.",
+      "options": [
+        "redundant … morale",
+        "redundant … turnover",
+        "outsourced … morale",
+        "superfluous … spirit"
+      ],
+      "answer_index": 0,
+      "explanation_zh": "“被裁员”用 be made redundant，不用 outsourced 或 superfluous；第二个空指剩余员工的士气低落，用不可数名词 morale，low turnover 则指流动率低，与语境不符。"
+    }
+  ]
+}
