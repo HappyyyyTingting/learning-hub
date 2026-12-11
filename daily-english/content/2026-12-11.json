@@ -1,0 +1,383 @@
+{
+  "date": "2026-12-11",
+  "task": "english",
+  "level": "IELTS (B2-C1)",
+  "prompt_version": "v3",
+  "mode": "lesson",
+  "theme": "travel and tourism",
+  "title": "Travel and Tourism: Planning a Trip That Feels Real",
+  "words": [
+    {
+      "term": "itinerary",
+      "ipa_us": "/aɪˈtɪnəreri/",
+      "ipa_uk": "/aɪˈtɪnərəri/",
+      "exam_frequency": "high",
+      "exam_focus_zh": "听力 Section 1/2 的行程安排场景常考拼写与复数 itineraries；阅读中常与 travel plan、schedule 构成同义替换。",
+      "senses": [
+        {
+          "pos": "n.",
+          "definition_zh": "行程表，路线安排",
+          "definition_en": "a detailed plan of a journey, listing the places you will visit and when"
+        }
+      ],
+      "synonyms": [
+        {
+          "term": "schedule",
+          "pos": "n.",
+          "definition_zh": "日程安排，时间表",
+          "nuance_zh": "schedule 侧重时间上的先后次序，多用于会议、课程、交通时刻；itinerary 专指旅行路线与停留地点。",
+          "collocation": "a busy schedule（繁忙的日程）"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "draw up an itinerary",
+          "meaning_zh": "制定行程"
+        },
+        {
+          "phrase": "a flexible itinerary",
+          "meaning_zh": "灵活的行程安排"
+        }
+      ],
+      "word_forms": [
+        {
+          "form": "itineraries",
+          "pos": "n.",
+          "meaning_zh": "行程表（复数）"
+        }
+      ],
+      "examples": [
+        {
+          "sentence": "Before setting off, the group was advised to draw up a detailed itinerary so that no part of the trip would be wasted.",
+          "translation_zh": "出发前，这群人被告知要制定一份详细的行程，以免旅途中有任何部分被浪费。",
+          "note_zh": "draw up 是写作中表达“制定”的高分搭配，比 make 更正式。"
+        },
+        {
+          "sentence": "Because the ferry timetable changes with the tide, our itinerary had to remain flexible.",
+          "translation_zh": "由于渡轮时刻表随潮汐变化，我们的行程不得不保持灵活。",
+          "note_zh": "听力常以“行程临时变动”设题，注意 remain flexible 这类表述。"
+        }
+      ]
+    },
+    {
+      "term": "accommodate",
+      "ipa_us": "/əˈkɑːmədeɪt/",
+      "ipa_uk": "/əˈkɒmədeɪt/",
+      "exam_frequency": "high",
+      "exam_focus_zh": "写作中常考“满足需求”的抽象义（accommodate the needs of），听力住宿场景考“容纳、提供住宿”，注意与 accommodation 拼写区分。",
+      "senses": [
+        {
+          "pos": "v.",
+          "definition_zh": "为……提供住处；容纳",
+          "definition_en": "to provide somebody with a place to stay, or to have enough space for a number of people"
+        },
+        {
+          "pos": "v.",
+          "definition_zh": "顾及，迁就（需求、差异）",
+          "definition_en": "to consider and adjust to the needs or wishes of someone"
+        }
+      ],
+      "synonyms": [
+        {
+          "term": "house",
+          "pos": "v.",
+          "definition_zh": "为……提供住所",
+          "nuance_zh": "house 只指提供居住空间，语体偏具体；accommodate 还可指“容纳多少人”和“顾及需求”，用途更广。",
+          "collocation": "house the collection（收藏该藏品）"
+        },
+        {
+          "term": "cater for",
+          "pos": "phrase",
+          "definition_zh": "满足（需求）；为……提供所需",
+          "nuance_zh": "cater for 强调提供对方所需的服务或条件，常与 needs、tourists 连用；accommodate 更正式，可用于写作。",
+          "collocation": "cater for different tastes（迎合不同口味）"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "accommodate the needs of",
+          "meaning_zh": "满足……的需求"
+        },
+        {
+          "phrase": "accommodate up to 200 guests",
+          "meaning_zh": "最多可容纳 200 位客人"
+        }
+      ],
+      "word_forms": [
+        {
+          "form": "accommodation",
+          "pos": "n.",
+          "meaning_zh": "住宿（英式不可数）"
+        },
+        {
+          "form": "accommodating",
+          "pos": "adj.",
+          "meaning_zh": "乐于助人的，通融的"
+        }
+      ],
+      "examples": [
+        {
+          "sentence": "Small hotels in the old town struggle to accommodate the growing number of visitors during peak season.",
+          "translation_zh": "老城区的小旅馆在旺季难以容纳不断增多的游客。",
+          "note_zh": "写作谈旅游压力时可直接套用 struggle to accommodate 结构。"
+        },
+        {
+          "sentence": "Museums are increasingly redesigning their displays to accommodate the needs of visually impaired visitors.",
+          "translation_zh": "博物馆正越来越多地重新设计展陈，以满足视障参观者的需求。",
+          "note_zh": "accommodate the needs of 是作文中替代 meet the needs of 的升级表达。"
+        }
+      ]
+    },
+    {
+      "term": "off the beaten track",
+      "ipa_us": "/ˌɔːf ðə ˈbiːtn ˈtræk/",
+      "ipa_uk": "/ˌɒf ðə ˈbiːtn ˈtræk/",
+      "exam_frequency": "medium",
+      "exam_focus_zh": "口语 Part 2 描述“喜欢的地方”时的高分习语，阅读中常被改写为 remote、little-visited 等表达。",
+      "senses": [
+        {
+          "pos": "idiom",
+          "definition_zh": "远离游客常去路线的，偏僻的",
+          "definition_en": "far away from the places that most tourists visit"
+        }
+      ],
+      "synonyms": [
+        {
+          "term": "remote",
+          "pos": "adj.",
+          "definition_zh": "偏远的",
+          "nuance_zh": "remote 强调地理位置远、交通不便；off the beaten track 强调游客稀少、未被商业化，带有“值得探索”的正面色彩。",
+          "collocation": "a remote village（偏远的村庄）"
+        },
+        {
+          "term": "secluded",
+          "pos": "adj.",
+          "definition_zh": "僻静的，隐蔽的",
+          "nuance_zh": "secluded 强调被遮蔽、少有人打扰，多形容海滩、庭院；off the beaten track 更常形容整体的旅行地点。",
+          "collocation": "a secluded beach（僻静的海滩）"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "get off the beaten track",
+          "meaning_zh": "走离常规路线，去小众的地方"
+        },
+        {
+          "phrase": "a village off the beaten track",
+          "meaning_zh": "一个游客罕至的村庄"
+        }
+      ],
+      "word_forms": [],
+      "examples": [
+        {
+          "sentence": "Travellers who venture off the beaten track often spend more money locally than those who stay in large resorts.",
+          "translation_zh": "愿意去小众地方的旅行者，往往比住大型度假村的人在当地花更多钱。",
+          "note_zh": "venture off the beaten track 可用于写作中讨论“旅游收益分配”。"
+        },
+        {
+          "sentence": "We stayed in a family-run guesthouse off the beaten track, which gave us a far better sense of local life.",
+          "translation_zh": "我们住在一家位于小众地段的家庭旅馆，这让我们更好地感受了当地生活。",
+          "note_zh": "口语 Part 2 描述住宿经历时可仿写 which gave us a better sense of... 结构。"
+        }
+      ]
+    },
+    {
+      "term": "seasonal",
+      "ipa_us": "/ˈsiːzənl/",
+      "ipa_uk": "/ˈsiːzənl/",
+      "exam_frequency": "high",
+      "exam_focus_zh": "听力与阅读图表题常考 seasonal variation / seasonal employment 这类搭配，写作讨论旅游业时用来描述“淡旺季波动”。",
+      "senses": [
+        {
+          "pos": "adj.",
+          "definition_zh": "季节性的，随季节变化的",
+          "definition_en": "happening or changing according to the time of year"
+        }
+      ],
+      "synonyms": [
+        {
+          "term": "periodic",
+          "pos": "adj.",
+          "definition_zh": "周期性的，定期发生的",
+          "nuance_zh": "periodic 强调按固定周期重复，与季节无关；seasonal 特指与一年四季相关的变化。",
+          "collocation": "periodic checks（定期检查）"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "seasonal work",
+          "meaning_zh": "季节性工作"
+        },
+        {
+          "phrase": "seasonal fluctuations in tourist numbers",
+          "meaning_zh": "游客人数的季节性波动"
+        }
+      ],
+      "word_forms": [
+        {
+          "form": "seasonally",
+          "pos": "adv.",
+          "meaning_zh": "季节性地"
+        },
+        {
+          "form": "seasonality",
+          "pos": "n.",
+          "meaning_zh": "季节性"
+        }
+      ],
+      "examples": [
+        {
+          "sentence": "Coastal towns rely heavily on seasonal work, which offers little long-term security for residents.",
+          "translation_zh": "沿海城镇严重依赖季节性工作，这给居民带来的长期保障很少。",
+          "note_zh": "写作讨论就业质量时，可接 which 从句评价 seasonal work 的缺点。"
+        },
+        {
+          "sentence": "The report shows marked seasonal fluctuations in visitor numbers, with July and August accounting for nearly half the annual total.",
+          "translation_zh": "报告显示游客人数有明显季节性波动，七、八月几乎占全年总量的一半。",
+          "note_zh": "accounting for 是图表写作中描述比例的常用分词结构。"
+        }
+      ]
+    },
+    {
+      "term": "authentic",
+      "ipa_us": "/ɑːˈθentɪk/",
+      "ipa_uk": "/ɔːˈθentɪk/",
+      "exam_frequency": "high",
+      "exam_focus_zh": "口语 Part 2/3 描述食物、文化体验时高频使用；阅读中常与 genuine、traditional 构成同义替换，也考“真实可信的”抽象义。",
+      "senses": [
+        {
+          "pos": "adj.",
+          "definition_zh": "正宗的，地道的",
+          "definition_en": "made or done in the traditional or original way, and therefore genuine"
+        },
+        {
+          "pos": "adj.",
+          "definition_zh": "真实的，可信的",
+          "definition_en": "based on facts and therefore trustworthy"
+        }
+      ],
+      "synonyms": [
+        {
+          "term": "genuine",
+          "pos": "adj.",
+          "definition_zh": "真正的，非伪造的",
+          "nuance_zh": "genuine 强调“非假冒”，可用于情感、物品；authentic 更常用于文化、饮食、体验是否保留原本风貌。",
+          "collocation": "genuine interest（真正的兴趣）"
+        },
+        {
+          "term": "traditional",
+          "pos": "adj.",
+          "definition_zh": "传统的",
+          "nuance_zh": "traditional 只说明“沿袭传统”，不保证未被商业化；authentic 隐含“原汁原味、未失真”，评价色彩更强。",
+          "collocation": "traditional crafts（传统手工艺）"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "authentic local cuisine",
+          "meaning_zh": "地道的当地菜肴"
+        },
+        {
+          "phrase": "an authentic experience",
+          "meaning_zh": "原汁原味的体验"
+        }
+      ],
+      "word_forms": [
+        {
+          "form": "authenticity",
+          "pos": "n.",
+          "meaning_zh": "真实性，地道性"
+        },
+        {
+          "form": "authentically",
+          "pos": "adv.",
+          "meaning_zh": "真实地，地道地"
+        }
+      ],
+      "examples": [
+        {
+          "sentence": "Some critics argue that the search for an authentic experience turns local traditions into a performance for visitors.",
+          "translation_zh": "一些批评者认为，人们追寻“原汁原味”的体验，反而把当地传统变成了为游客表演。",
+          "note_zh": "这是写作高分观点句，用 argue that 引出批判性视角。"
+        },
+        {
+          "sentence": "Tourists are more likely to trust reviews that describe a place in authentic detail rather than in glowing general terms.",
+          "translation_zh": "游客更可能相信那些细致真实地描述某地的评论，而不是一味夸赞的空泛评论。",
+          "note_zh": "rather than 对比结构在阅读中常暗示作者态度。"
+        }
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "speaker": "A",
+      "text": "Have you finished planning your trip to Portugal, or is it still a pile of browser tabs?"
+    },
+    {
+      "speaker": "B",
+      "text": "Almost done. I've drawn up a rough itinerary, but I'm deliberately leaving a few days blank so we can change our minds."
+    },
+    {
+      "speaker": "A",
+      "text": "Smart. Last time I planned every hour, and one delayed train wrecked the whole thing."
+    },
+    {
+      "speaker": "B",
+      "text": "Exactly. We're also trying to get off the beaten track a bit — two nights in a fishing village rather than another big resort."
+    },
+    {
+      "speaker": "A",
+      "text": "Won't that be difficult? Small places often can't accommodate large groups, and some of them shut down entirely in winter."
+    },
+    {
+      "speaker": "B",
+      "text": "There are only four of us, so it should be fine. The guesthouse owner did warn us that work there is very seasonal, though — most people earn their income between May and September."
+    },
+    {
+      "speaker": "A",
+      "text": "That's the trade-off, isn't it? The quieter places give you something more authentic, but the local economy is fragile."
+    },
+    {
+      "speaker": "B",
+      "text": "True. That's partly why we'd rather spend our money there than in a chain hotel."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Which word best completes the sentence: 'The new conference centre can ___ up to 800 delegates.'",
+      "options": [
+        "accommodate",
+        "adapt",
+        "occupy",
+        "install"
+      ],
+      "answer_index": 0,
+      "explanation_zh": "accommodate 表示“容纳（人数）”，是雅思听力与写作的固定考点。adapt 是“适应、改编”，occupy 是“占用（空间或职位）”，install 是“安装”，都不能直接接人数。"
+    },
+    {
+      "question": "A friend says she wants to go somewhere 'off the beaten track'. What does she mean?",
+      "options": [
+        "A place that is easy to reach by public transport",
+        "A place that is far from the usual tourist routes",
+        "A place that has been recently rebuilt",
+        "A place that is well known for its nightlife"
+      ],
+      "answer_index": 1,
+      "explanation_zh": "off the beaten track 指远离游客常去路线的、小众的地方，常与 remote、little-visited 在阅读中互换。选项 A 强调交通便利，C 强调重建，D 强调知名度，都与该习语无关。"
+    }
+  ],
+  "review": [
+    {
+      "term": "deplete",
+      "first_seen": "2026-12-04",
+      "question": "Rewrite using 'deplete': 'Heavy tourism has seriously reduced the region's water supplies.'",
+      "answer": "Heavy tourism has seriously depleted the region's water supplies. (deplete = to reduce something, especially a natural resource, by using a large amount of it)"
+    },
+    {
+      "term": "mitigate",
+      "first_seen": "2026-12-04",
+      "question": "Which verb means 'to make something bad less serious'? Use it in a phrase with 'the impact'.",
+      "answer": "mitigate — e.g. mitigate the impact of tourism on coastal communities (similar to reduce or lessen, but more formal; often used with impact, risk, damage)."
+    }
+  ]
+}
