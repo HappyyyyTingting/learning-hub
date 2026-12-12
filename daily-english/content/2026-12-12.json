@@ -1,0 +1,121 @@
+{
+  "mode": "review",
+  "date": "2026-12-12",
+  "task": "english",
+  "level": "IELTS (B2-C1)",
+  "prompt_version": "v3",
+  "review_of": "2026-12-11",
+  "theme": "travel and tourism",
+  "title": "Review: Travel and Tourism Words in Focus",
+  "review_words": [
+    {
+      "term": "itinerary",
+      "meaning_zh": "行程表，路线安排",
+      "key_point_zh": "听力行程安排场景常考拼写，复数为 itineraries；阅读中与 travel plan、schedule 构成同义替换，但 itinerary 特指旅行路线与停留地点。",
+      "example": "Our guide emailed a revised itinerary the night before departure, listing every stop and transfer in detail.",
+      "translation_zh": "出发前一晚，导游发来了修改后的行程表，详细列出了每一站和中转安排。",
+      "note_zh": "itinerary 是可数名词，常与 draw up、revise、follow 连用；复数拼写为 itineraries。"
+    },
+    {
+      "term": "accommodate",
+      "meaning_zh": "提供住处；容纳；顾及需求",
+      "key_point_zh": "写作常用抽象义 accommodate the needs of；听力住宿场景考“容纳、提供住宿”，动词是 accommodate，名词是 accommodation，拼写易混。",
+      "example": "The conference centre was rebuilt to accommodate larger groups without losing its original character.",
+      "translation_zh": "这座会议中心经过重建，可以容纳更大的团体，同时保留了原有的风格。",
+      "note_zh": "accommodate 是及物动词，直接接宾语，不说 accommodate for/to guests。"
+    },
+    {
+      "term": "off the beaten track",
+      "meaning_zh": "远离游客常走路线的，偏僻的",
+      "key_point_zh": "口语 Part 2 描述地点的高分习语；阅读中常改写为 remote、little-visited，重点在“游客稀少、未被商业化”，而非单纯距离远。",
+      "example": "Few visitors make it to the northern valleys, which remain genuinely off the beaten track.",
+      "translation_zh": "很少有游客能到达北部山谷，那里依然真正远离常规旅游路线。",
+      "note_zh": "习语固定用 off，不用 out of；常与 get、venture、stay 连用，如 get off the beaten track。"
+    },
+    {
+      "term": "seasonal",
+      "meaning_zh": "季节性的，随季节变化的",
+      "key_point_zh": "听力与图表题常考 seasonal work、seasonal fluctuations；写作讨论旅游业时用来描述淡旺季波动，区别于 periodic 的“固定周期”。",
+      "example": "Hotel managers in the region hire extra staff to cope with seasonal peaks in demand.",
+      "translation_zh": "该地区的酒店经理会额外雇用员工，以应对季节性的需求高峰。",
+      "note_zh": "seasonal 作定语修饰名词，如 seasonal peaks、seasonal employment；副词形式为 seasonally。"
+    },
+    {
+      "term": "authentic",
+      "meaning_zh": "正宗的，地道的；真实可信的",
+      "key_point_zh": "口语描述食物与文化体验时高频；阅读中与 genuine、traditional 同义替换，但 authentic 隐含“原汁原味、未失真”的评价色彩。",
+      "example": "The restaurant claims to serve authentic regional dishes, using recipes passed down through generations.",
+      "translation_zh": "这家餐厅声称供应正宗的地区菜肴，用的是代代相传的食谱。",
+      "note_zh": "常搭配 authentic cuisine、authentic experience、authentic detail；副词形式为 authentically。"
+    }
+  ],
+  "dialogue": [
+    {
+      "speaker": "A",
+      "text": "Hi Maya, how's the trip planning going?"
+    },
+    {
+      "speaker": "B",
+      "text": "Slowly. I'm trying to draw up an itinerary that includes a few places off the beaten track, not just the usual resorts."
+    },
+    {
+      "speaker": "A",
+      "text": "Good idea. But will the small guesthouses be able to accommodate all four of you?"
+    },
+    {
+      "speaker": "B",
+      "text": "Most of them can. The trouble is that many only open in summer, so seasonal closures really limit our options."
+    },
+    {
+      "speaker": "A",
+      "text": "Could you travel in spring instead?"
+    },
+    {
+      "speaker": "B",
+      "text": "That's what I'm considering. Fewer crowds, and the villages feel more authentic when they aren't full of tour groups."
+    },
+    {
+      "speaker": "A",
+      "text": "Sounds better. Just keep the itinerary flexible in case the ferries are cancelled."
+    },
+    {
+      "speaker": "B",
+      "text": "Will do. I'll send you a copy once it's finalised."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "In a travel article, \"a village off the beaten track\" is closest in meaning to:",
+      "options": [
+        "a village far from the routes most tourists take",
+        "a village beside a busy main road",
+        "a village that tour groups visit every day",
+        "a village with excellent transport links"
+      ],
+      "answer_index": 0,
+      "explanation_zh": "off the beaten track 强调游客稀少、未被商业化，阅读中常被改写为 remote 或 little-visited；它与交通是否便利无关。"
+    },
+    {
+      "question": "Which option correctly completes the sentence? \"The museum was redesigned to accommodate ___ the needs of wheelchair users.\"",
+      "options": [
+        "for",
+        "to",
+        "no preposition is needed",
+        "with"
+      ],
+      "answer_index": 2,
+      "explanation_zh": "accommodate 表示“顾及、满足（需求）”时是及物动词，直接接宾语：accommodate the needs of somebody，中间不加介词。"
+    },
+    {
+      "question": "Choose the best word: \"Because most jobs in the resort are ___, many young people leave at the end of summer.\"",
+      "options": [
+        "authentic",
+        "seasonal",
+        "genuine",
+        "remote"
+      ],
+      "answer_index": 1,
+      "explanation_zh": "seasonal 指“季节性的”，与夏季旺季后岗位消失的语境吻合；authentic 和 genuine 都表示“真实、正宗”，remote 指地点偏远，均不合句意。"
+    }
+  ]
+}
