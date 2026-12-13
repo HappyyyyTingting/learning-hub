@@ -1,0 +1,412 @@
+{
+  "date": "2026-12-13",
+  "task": "english",
+  "level": "IELTS (B2-C1)",
+  "prompt_version": "v3",
+  "mode": "lesson",
+  "theme": "health and lifestyle",
+  "title": "Healthy Habits in a Modern Lifestyle",
+  "words": [
+    {
+      "term": "sedentary",
+      "ipa_us": "/ˈsedənteri/",
+      "ipa_uk": "/ˈsedəntri/",
+      "exam_frequency": "high",
+      "exam_focus_zh": "阅读中常与 active lifestyle、exercise 等形成对比，听力里常出现在健康建议场景；注意拼写和形容词搭配。",
+      "senses": [
+        {
+          "pos": "adj.",
+          "definition_zh": "久坐不动的；很少活动的",
+          "definition_en": "spending a lot of time sitting down and not being physically active"
+        },
+        {
+          "pos": "adj.",
+          "definition_zh": "定居的；固定在一个地方的",
+          "definition_en": "remaining in one place rather than moving from place to place"
+        }
+      ],
+      "synonyms": [
+        {
+          "term": "inactive",
+          "pos": "adj.",
+          "definition_zh": "不活跃的",
+          "nuance_zh": "更泛指缺乏活动，可修饰人或生活方式；sedentary 更强调久坐。",
+          "collocation": "lead an inactive lifestyle（过着不活跃的生活）"
+        },
+        {
+          "term": "desk-bound",
+          "pos": "adj.",
+          "definition_zh": "伏案工作的",
+          "nuance_zh": "多指工作需要长时间坐在桌前，语体稍口语或职场；不能泛指所有久坐情况。",
+          "collocation": "a desk-bound job（伏案工作）"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "sedentary lifestyle",
+          "meaning_zh": "久坐不动的生活方式"
+        },
+        {
+          "phrase": "sedentary behaviour",
+          "meaning_zh": "久坐行为"
+        }
+      ],
+      "word_forms": [
+        {
+          "form": "sedentariness",
+          "pos": "n.",
+          "meaning_zh": "久坐状态；缺乏活动"
+        }
+      ],
+      "examples": [
+        {
+          "sentence": "A sedentary lifestyle has been linked to a higher risk of heart disease and poor mental well-being.",
+          "translation_zh": "久坐不动的生活方式与更高的心脏病风险和较差的 Mental well-being 有关。",
+          "note_zh": "写作健康话题可用 have been linked to 引出关联，避免绝对因果。"
+        },
+        {
+          "sentence": "Unlike nomadic groups, sedentary communities could store surplus food and build permanent shelters.",
+          "translation_zh": "与游牧群体不同，定居社群能够储存剩余食物并建造永久住所。",
+          "note_zh": "阅读历史或人类学文章里 sedentary 可指“定居的”，不要只记“久坐的”。"
+        }
+      ]
+    },
+    {
+      "term": "chronic",
+      "ipa_us": "/ˈkrɑːnɪk/",
+      "ipa_uk": "/ˈkrɒnɪk/",
+      "exam_frequency": "high",
+      "exam_focus_zh": "阅读健康类文章常与 acute 对比；写作中可搭配 chronic shortage/problem 表示“长期存在的”，不只是“慢性的”。",
+      "senses": [
+        {
+          "pos": "adj.",
+          "definition_zh": "慢性的；(疾病)长期的",
+          "definition_en": "lasting for a long time and difficult to cure"
+        },
+        {
+          "pos": "adj.",
+          "definition_zh": "长期存在的；积习难改的",
+          "definition_en": "continuing for a long time and difficult to solve or stop"
+        }
+      ],
+      "synonyms": [
+        {
+          "term": "persistent",
+          "pos": "adj.",
+          "definition_zh": "持续的；顽固的",
+          "nuance_zh": "强调持续不去，可替换 chronic problem/pain，但 chronic disease 是固定医学搭配，不宜随意换成 persistent disease。",
+          "collocation": "persistent cough（持续咳嗽）"
+        },
+        {
+          "term": "long-standing",
+          "pos": "adj.",
+          "definition_zh": "长期存在的",
+          "nuance_zh": "强调已存在很久，多修饰问题、关系、协议；语气中性，不强调“难以治愈”。",
+          "collocation": "a long-standing issue（长期存在的问题）"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "chronic illness",
+          "meaning_zh": "慢性病"
+        },
+        {
+          "phrase": "chronic shortage",
+          "meaning_zh": "长期短缺"
+        }
+      ],
+      "word_forms": [
+        {
+          "form": "chronically",
+          "pos": "adv.",
+          "meaning_zh": "长期地；慢性地"
+        }
+      ],
+      "examples": [
+        {
+          "sentence": "Chronic conditions such as diabetes place a considerable strain on public health systems.",
+          "translation_zh": "糖尿病等慢性病给公共卫生系统带来了相当大的压力。",
+          "note_zh": "chronic conditions 是健康类阅读高频表达；strain on 表示“对……造成压力”。"
+        },
+        {
+          "sentence": "The city faces a chronic shortage of affordable housing, not merely a temporary rise in demand.",
+          "translation_zh": "这座城市面临的是经济适用住房的长期短缺，而不仅仅是需求暂时上升。",
+          "note_zh": "此处 chronic 指“长期存在的”，写作中可用来强调问题结构性。"
+        }
+      ]
+    },
+    {
+      "term": "contract",
+      "ipa_us": "/ˈkɑːntrækt (n.), kənˈtrækt (v.)/",
+      "ipa_uk": "/ˈkɒntrækt (n.), kənˈtrækt (v.)/",
+      "exam_frequency": "high",
+      "exam_focus_zh": "阅读和听力中常考“感染疾病”的动词义，也考名词“合同”；注意名词与动词重音不同。",
+      "senses": [
+        {
+          "pos": "v.",
+          "definition_zh": "感染，患上(疾病)",
+          "definition_en": "to catch a disease or develop an illness"
+        },
+        {
+          "pos": "v.",
+          "definition_zh": "收缩；缩小",
+          "definition_en": "to become smaller or tighter"
+        },
+        {
+          "pos": "n.",
+          "definition_zh": "合同；契约",
+          "definition_en": "a legal agreement between people or organizations"
+        }
+      ],
+      "synonyms": [
+        {
+          "term": "catch",
+          "pos": "v.",
+          "definition_zh": "染上；患上",
+          "nuance_zh": "更口语、更通用，常与 cold/flu 搭配；contract 更正式，常用于医学或正式报道。",
+          "collocation": "catch a cold（感冒）"
+        },
+        {
+          "term": "shrink",
+          "pos": "v.",
+          "definition_zh": "收缩；缩小",
+          "nuance_zh": "更常用于衣物缩水或数量减少；contract 的收缩义更正式或技术性。",
+          "collocation": "shrink in the wash（洗涤后缩水）"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "contract a disease",
+          "meaning_zh": "感染疾病"
+        },
+        {
+          "phrase": "contract a muscle",
+          "meaning_zh": "收缩肌肉"
+        }
+      ],
+      "word_forms": [
+        {
+          "form": "contraction",
+          "pos": "n.",
+          "meaning_zh": "收缩；缩写"
+        },
+        {
+          "form": "contractor",
+          "pos": "n.",
+          "meaning_zh": "承包商"
+        }
+      ],
+      "examples": [
+        {
+          "sentence": "People who contract the virus may remain asymptomatic for several days.",
+          "translation_zh": "感染该病毒的人可能几天内都没有症状。",
+          "note_zh": "contract the virus 是正式表达；asymptomatic 是健康类阅读常见词。"
+        },
+        {
+          "sentence": "Metals contract as they cool, which engineers must consider when designing bridges.",
+          "translation_zh": "金属冷却时会收缩，工程师在设计桥梁时必须考虑这一点。",
+          "note_zh": "此处 contract 是“收缩”，与 expand 相对，常见于科学类阅读。"
+        }
+      ]
+    },
+    {
+      "term": "strain",
+      "ipa_us": "/streɪn/",
+      "ipa_uk": "/streɪn/",
+      "exam_frequency": "high",
+      "exam_focus_zh": "写作健康或社会话题常考 put a strain on services/resources；阅读中也考“拉伤”和“压力”的词义辨析。",
+      "senses": [
+        {
+          "pos": "n.",
+          "definition_zh": "压力；负担",
+          "definition_en": "pressure or difficulty caused by too much work, demand, or responsibility"
+        },
+        {
+          "pos": "n.",
+          "definition_zh": "拉伤；扭伤",
+          "definition_en": "an injury caused by stretching a muscle too much"
+        },
+        {
+          "pos": "v.",
+          "definition_zh": "使紧张；使承受压力",
+          "definition_en": "to make something work too hard or use too much of something"
+        },
+        {
+          "pos": "v.",
+          "definition_zh": "拉伤",
+          "definition_en": "to injure a muscle by stretching it too much"
+        }
+      ],
+      "synonyms": [
+        {
+          "term": "pressure",
+          "pos": "n.",
+          "definition_zh": "压力",
+          "nuance_zh": "更泛指心理或外部压力；strain 强调资源、系统或身体承受接近极限的负担。",
+          "collocation": "under pressure（承受压力）"
+        },
+        {
+          "term": "burden",
+          "pos": "n.",
+          "definition_zh": "负担",
+          "nuance_zh": "强调沉重责任或成本，常与 on 搭配；strain 更强调承受压力后的紧张状态。",
+          "collocation": "a burden on families（家庭的负担）"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "put a strain on",
+          "meaning_zh": "对……造成压力"
+        },
+        {
+          "phrase": "strain on resources",
+          "meaning_zh": "资源压力"
+        }
+      ],
+      "word_forms": [
+        {
+          "form": "strained",
+          "pos": "adj.",
+          "meaning_zh": "紧张的；拉伤的"
+        }
+      ],
+      "examples": [
+        {
+          "sentence": "An ageing population is likely to put a growing strain on hospitals and social care services.",
+          "translation_zh": "人口老龄化可能会给医院和社会照护服务带来越来越大的压力。",
+          "note_zh": "写作中 put a strain on 比 cause pressure to 更地道。"
+        },
+        {
+          "sentence": "Runners who increase their distance too quickly may strain a muscle.",
+          "translation_zh": "跑者如果过快增加距离，可能会拉伤肌肉。",
+          "note_zh": "动词 strain 可指“拉伤”，注意与名词“压力”区分。"
+        }
+      ]
+    },
+    {
+      "term": "well-being",
+      "ipa_us": "/ˌwelˈbiːɪŋ/",
+      "ipa_uk": "/ˌwelˈbiːɪŋ/",
+      "exam_frequency": "high",
+      "exam_focus_zh": "写作健康或教育话题常考 mental well-being、promote well-being；阅读中常与 welfare、quality of life 同义替换。",
+      "senses": [
+        {
+          "pos": "n.",
+          "definition_zh": "身心健康；幸福感",
+          "definition_en": "the state of feeling healthy, happy, and comfortable"
+        }
+      ],
+      "synonyms": [
+        {
+          "term": "welfare",
+          "pos": "n.",
+          "definition_zh": "福祉；福利",
+          "nuance_zh": "更偏社会政策和群体福利，也可指个人安康；well-being 更强调个人身心状态。",
+          "collocation": "animal welfare（动物福利）"
+        },
+        {
+          "term": "quality of life",
+          "pos": "phrase",
+          "definition_zh": "生活质量",
+          "nuance_zh": "更宽泛，涵盖收入、环境、健康等客观条件；well-being 更偏主观幸福感与身心状态。",
+          "collocation": "improve quality of life（提高生活质量）"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "mental well-being",
+          "meaning_zh": "心理健康"
+        },
+        {
+          "phrase": "promote well-being",
+          "meaning_zh": "促进身心健康"
+        }
+      ],
+      "word_forms": [],
+      "examples": [
+        {
+          "sentence": "Regular exercise and adequate sleep are essential for both physical and mental well-being.",
+          "translation_zh": "规律运动和充足睡眠对身心健康都至关重要。",
+          "note_zh": "写作中常并列 physical and mental well-being，避免只写 health。"
+        },
+        {
+          "sentence": "Urban planners are increasingly asked to consider how green spaces affect residents' well-being.",
+          "translation_zh": "城市规划者越来越多地被要求考虑绿地如何影响居民的幸福感。",
+          "note_zh": "阅读城市规划文章时，well-being 常与 green spaces、quality of life 一起出现。"
+        }
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "speaker": "A",
+      "text": "I've been reading about how desk jobs affect health. Apparently, even people who go to the gym can be quite sedentary."
+    },
+    {
+      "speaker": "B",
+      "text": "That makes sense. I sit for eight hours a day, so I've started walking during lunch."
+    },
+    {
+      "speaker": "A",
+      "text": "Good idea. My uncle developed a chronic back problem from years of sitting."
+    },
+    {
+      "speaker": "B",
+      "text": "Ouch. Does that put a strain on his work?"
+    },
+    {
+      "speaker": "A",
+      "text": "Yes, he's had to reduce his hours. His doctor said regular movement matters more than occasional intense exercise."
+    },
+    {
+      "speaker": "B",
+      "text": "It's interesting how small habits add up. I've noticed my well-being improves when I get outside, even for ten minutes."
+    },
+    {
+      "speaker": "A",
+      "text": "Same here. Maybe we should set a reminder to stand up every hour."
+    },
+    {
+      "speaker": "B",
+      "text": "Let's do it. We can start tomorrow and compare notes next week."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Which sentence uses 'contract' in the sense most common in health articles?",
+      "options": [
+        "The company signed a two-year contract with the supplier.",
+        "Some people contract the disease through contaminated water.",
+        "The metal will contract as it cools.",
+        "She felt her muscles contract during the exercise."
+      ],
+      "answer_index": 1,
+      "explanation_zh": "健康类文章里 contract 常作动词，表示“感染疾病”。选项 0 是名词“合同”，选项 2 和 3 是“收缩”。"
+    },
+    {
+      "question": "Choose the best word: The extra demand for emergency care has put a serious ______ on local hospitals.",
+      "options": [
+        "strain",
+        "well-being",
+        "sedentary",
+        "chronic"
+      ],
+      "answer_index": 0,
+      "explanation_zh": "put a strain on 是固定搭配，表示“对……造成压力”。well-being 是“身心健康”，sedentary 是形容词“久坐的”，chronic 是形容词“慢性的/长期的”。"
+    }
+  ],
+  "review": [
+    {
+      "term": "amenity",
+      "first_seen": "2026-11-29",
+      "question": "Complete the sentence: A park, a library and a sports centre are examples of local ______ that improve residents' quality of life.",
+      "answer": "amenities"
+    },
+    {
+      "term": "disposable",
+      "first_seen": "2026-12-06",
+      "question": "Which adjective describes a product intended to be used once and then thrown away, such as a paper cup?",
+      "answer": "disposable"
+    }
+  ]
+}
