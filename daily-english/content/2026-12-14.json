@@ -1,0 +1,117 @@
+{
+  "mode": "review",
+  "date": "2026-12-14",
+  "task": "english",
+  "level": "IELTS (B2-C1)",
+  "prompt_version": "v3",
+  "review_of": "2026-12-13",
+  "theme": "health and lifestyle",
+  "title": "Review: Health and Lifestyle — Staying Active",
+  "review_words": [
+    {
+      "term": "sedentary",
+      "meaning_zh": "久坐不动的；很少活动的",
+      "key_point_zh": "阅读中常与 active lifestyle、regular exercise 形成对比，听力健康建议场景高频；写作里搭配 sedentary lifestyle/behaviour，比 inactive 更强调“久坐”。",
+      "example": "Office workers who remain sedentary for most of the day are often advised to take short walking breaks.",
+      "translation_zh": "一天中大部分时间久坐不动的上班族常被建议做些短时间的步行休息。",
+      "note_zh": "remain sedentary 中作表语形容词，常与 remain、become 等系动词连用。"
+    },
+    {
+      "term": "chronic",
+      "meaning_zh": "慢性的；长期存在的",
+      "key_point_zh": "阅读健康类文章常与 acute 对比；写作中也可搭配 chronic shortage/problem 表示“长期难以解决的”，不只是“慢性的”。",
+      "example": "Many patients with chronic back pain find that gentle stretching relieves their symptoms more effectively than bed rest.",
+      "translation_zh": "许多慢性背痛患者发现，温和的拉伸比卧床休息更能有效缓解症状。",
+      "note_zh": "chronic 直接修饰疾病或疼痛，强调持续时间长且难治愈；反义常用 acute。"
+    },
+    {
+      "term": "contract",
+      "meaning_zh": "感染(疾病)；合同；收缩",
+      "key_point_zh": "阅读听力常考“感染疾病”的动词义，比 catch 正式；注意名词与动词重音不同，且 contract a disease 不加介词。",
+      "example": "Travellers to tropical regions are advised to take precautions so that they do not contract malaria.",
+      "translation_zh": "前往热带地区的旅行者被建议采取预防措施，以免感染疟疾。",
+      "note_zh": "contract 后直接跟疾病名称，如 contract malaria/an infection；口语中更常说 catch。"
+    },
+    {
+      "term": "strain",
+      "meaning_zh": "压力；负担；拉伤",
+      "key_point_zh": "写作健康或社会话题常考 put a strain on services/resources，介词固定用 on；阅读中也考“拉伤肌肉”这一义项。",
+      "example": "The sudden rise in tourist numbers has put considerable strain on the island's water supply.",
+      "translation_zh": "游客数量的骤增给岛上的供水带来了相当大的压力。",
+      "note_zh": "put a strain on sth 为固定搭配，strain 前可加 growing、considerable 等形容词。"
+    },
+    {
+      "term": "well-being",
+      "meaning_zh": "身心健康；幸福感",
+      "key_point_zh": "写作健康或教育话题常考 mental well-being、promote well-being；阅读中常与 welfare、quality of life 同义替换，但更偏主观身心状态。",
+      "example": "Employers are increasingly offering flexible working hours in an attempt to protect their staff's mental well-being.",
+      "translation_zh": "雇主越来越多地提供弹性工作时间，以保护员工的心理健康。",
+      "note_zh": "well-being 不可数，常见搭配 mental/physical well-being、promote/protect well-being；注意连字符和拼写。"
+    }
+  ],
+  "dialogue": [
+    {
+      "speaker": "Maya",
+      "text": "Did you read that article about how desk jobs are affecting our health?"
+    },
+    {
+      "speaker": "Tom",
+      "text": "Yes, and it was quite alarming. It said people who lead a sedentary lifestyle are far more likely to develop chronic conditions later in life."
+    },
+    {
+      "speaker": "Maya",
+      "text": "That doesn't surprise me. I'm at my desk for eight hours a day. But surely there's something we can do about it?"
+    },
+    {
+      "speaker": "Tom",
+      "text": "Apparently even short walk breaks help. The article argued that sitting all day puts a strain on the heart and on mental well-being as well."
+    },
+    {
+      "speaker": "Maya",
+      "text": "I could start cycling in. And I suppose I should be careful not to strain my back lifting boxes in the stockroom."
+    },
+    {
+      "speaker": "Tom",
+      "text": "Definitely. My uncle strained his shoulder that way and it took months to recover. Shall we try a lunchtime walk tomorrow?"
+    },
+    {
+      "speaker": "Maya",
+      "text": "Count me in. Twenty minutes around the park, and we can talk about something other than work."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Which word is closest in meaning to “sedentary” in the phrase “a sedentary lifestyle”?",
+      "options": [
+        "inactive",
+        "hectic",
+        "flexible",
+        "outdoor"
+      ],
+      "answer_index": 0,
+      "explanation_zh": "sedentary 指久坐少动，与 inactive 最接近；hectic 是忙碌，flexible 是灵活，outdoor 是户外，都与“缺乏活动”无关。"
+    },
+    {
+      "question": "Choose the correct preposition: “The extra workload has put considerable strain ___ the nursing staff.”",
+      "options": [
+        "on",
+        "to",
+        "for",
+        "with"
+      ],
+      "answer_index": 0,
+      "explanation_zh": "put a strain on sb/sth 是固定搭配，表示“给……带来压力或负担”，介词只能用 on。"
+    },
+    {
+      "question": "After travelling through the region, she ______ a rare infection and needed hospital treatment.",
+      "options": [
+        "contracted",
+        "shrank",
+        "strained",
+        "promoted"
+      ],
+      "answer_index": 0,
+      "explanation_zh": "contract 作动词表示“感染疾病”，contract an infection 搭配自然；shrink 是缩小，strain 是拉伤或使承受压力，promote 是促进，均不合语境。"
+    }
+  ]
+}
