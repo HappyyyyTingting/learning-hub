@@ -1,0 +1,403 @@
+{
+  "date": "2026-12-15",
+  "task": "english",
+  "level": "IELTS (B2-C1)",
+  "prompt_version": "v3",
+  "mode": "lesson",
+  "theme": "technology and innovation",
+  "title": "Innovation and Technology: Testing a Viable Prototype",
+  "words": [
+    {
+      "term": "innovation",
+      "ipa_us": "/ˌɪnəˈveɪʃən/",
+      "ipa_uk": "/ˌɪnəˈveɪʃən/",
+      "exam_frequency": "high",
+      "exam_focus_zh": "阅读常考“创新、新方法”与 breakthrough、invention 的同义替换；写作科技类话题常用 drive innovation 等搭配。",
+      "senses": [
+        {
+          "pos": "n.",
+          "definition_zh": "创新；引入新想法或新方法的行为",
+          "definition_en": "the introduction of new ideas, methods, or products"
+        },
+        {
+          "pos": "n.",
+          "definition_zh": "新事物；新方法；新发明",
+          "definition_en": "a new idea, method, or product"
+        }
+      ],
+      "synonyms": [
+        {
+          "term": "breakthrough",
+          "pos": "n.",
+          "definition_zh": "重大突破",
+          "nuance_zh": "指经过努力取得的重大进展，语义比 innovation 更强，常用于科研或技术领域。",
+          "collocation": "make a breakthrough in AI（在人工智能方面取得突破）"
+        },
+        {
+          "term": "novelty",
+          "pos": "n.",
+          "definition_zh": "新颖；新奇事物",
+          "nuance_zh": "强调“新奇、前所未有”，不一定具有实用价值，语体稍偏正式。",
+          "collocation": "a sense of novelty（新奇感）"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "technological innovation",
+          "meaning_zh": "技术创新"
+        },
+        {
+          "phrase": "drive innovation",
+          "meaning_zh": "推动创新"
+        }
+      ],
+      "word_forms": [
+        {
+          "form": "innovate",
+          "pos": "v.",
+          "meaning_zh": "创新；改革"
+        },
+        {
+          "form": "innovative",
+          "pos": "adj.",
+          "meaning_zh": "创新的；新颖的"
+        },
+        {
+          "form": "innovator",
+          "pos": "n.",
+          "meaning_zh": "创新者"
+        }
+      ],
+      "examples": [
+        {
+          "sentence": "Governments often argue that tax incentives are needed to drive innovation in renewable energy.",
+          "translation_zh": "政府常主张需要税收激励来推动可再生能源领域的创新。",
+          "note_zh": "写作中 drive innovation 是常见搭配，后接 in + 领域。"
+        },
+        {
+          "sentence": "One of the most important innovations in modern medicine was the development of reliable vaccines.",
+          "translation_zh": "现代医学最重要的创新之一是可靠疫苗的研发。",
+          "note_zh": "innovation 可数，指具体的新方法或新发明。"
+        }
+      ]
+    },
+    {
+      "term": "obsolete",
+      "ipa_us": "/ˌɑːbsəˈliːt/",
+      "ipa_uk": "/ˌɒbsəˈliːt/",
+      "exam_frequency": "high",
+      "exam_focus_zh": "阅读中常与 out of date、no longer used 构成同义替换；写作中 render sth obsolete 是高频正式结构。",
+      "senses": [
+        {
+          "pos": "adj.",
+          "definition_zh": "过时的；不再使用的；被淘汰的",
+          "definition_en": "no longer used or useful because something newer has replaced it"
+        }
+      ],
+      "synonyms": [
+        {
+          "term": "outdated",
+          "pos": "adj.",
+          "definition_zh": "过时的",
+          "nuance_zh": "强调不再符合当前需要或标准，语气比 obsolete 弱，不一定完全不再使用。",
+          "collocation": "outdated equipment（过时的设备）"
+        },
+        {
+          "term": "antiquated",
+          "pos": "adj.",
+          "definition_zh": "陈旧过时的",
+          "nuance_zh": "较正式，常指设备、制度老旧且低效。",
+          "collocation": "antiquated systems（陈旧的系统）"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "become obsolete",
+          "meaning_zh": "变得过时；被淘汰"
+        },
+        {
+          "phrase": "render sth obsolete",
+          "meaning_zh": "使某物过时；使某物被淘汰"
+        }
+      ],
+      "word_forms": [
+        {
+          "form": "obsolescence",
+          "pos": "n.",
+          "meaning_zh": "过时；淘汰"
+        }
+      ],
+      "examples": [
+        {
+          "sentence": "Many skills become obsolete within a few years as software evolves.",
+          "translation_zh": "随着软件演进，许多技能在几年内就会过时。",
+          "note_zh": "become obsolete 常用于描述技能、技术被淘汰。"
+        },
+        {
+          "sentence": "Some argue that automation will render certain jobs obsolete.",
+          "translation_zh": "有人认为自动化将使某些工作被淘汰。",
+          "note_zh": "render sth obsolete 是写作中表达“使……淘汰”的正式结构。"
+        }
+      ]
+    },
+    {
+      "term": "viable",
+      "ipa_us": "/ˈvaɪəbəl/",
+      "ipa_uk": "/ˈvaɪəbəl/",
+      "exam_frequency": "high",
+      "exam_focus_zh": "阅读中常与 feasible、workable 同义替换；写作中常用于评估方案是否可行。",
+      "senses": [
+        {
+          "pos": "adj.",
+          "definition_zh": "可行的；能成功的",
+          "definition_en": "able to work successfully; feasible"
+        },
+        {
+          "pos": "adj.",
+          "definition_zh": "能存活的；能独立生存的",
+          "definition_en": "able to survive or continue to live"
+        }
+      ],
+      "synonyms": [
+        {
+          "term": "feasible",
+          "pos": "adj.",
+          "definition_zh": "可行的",
+          "nuance_zh": "主要指计划、方案在现实条件下可实施，比 viable 更常用于正式写作。",
+          "collocation": "a feasible solution（可行的解决方案）"
+        },
+        {
+          "term": "workable",
+          "pos": "adj.",
+          "definition_zh": "可行的；实用的",
+          "nuance_zh": "较口语，常指方案能实际运行。",
+          "collocation": "a workable compromise（可行的折中方案）"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "economically viable",
+          "meaning_zh": "经济上可行的"
+        },
+        {
+          "phrase": "a viable alternative",
+          "meaning_zh": "可行的替代方案"
+        }
+      ],
+      "word_forms": [
+        {
+          "form": "viability",
+          "pos": "n.",
+          "meaning_zh": "可行性；生存能力"
+        }
+      ],
+      "examples": [
+        {
+          "sentence": "Solar power has become a viable alternative to fossil fuels in many regions.",
+          "translation_zh": "在许多地区，太阳能已成为化石燃料的一种可行替代方案。",
+          "note_zh": "viable alternative 是写作中评价替代方案的常见搭配。"
+        },
+        {
+          "sentence": "The plan looked attractive, but it was not economically viable.",
+          "translation_zh": "这个计划看起来很有吸引力，但经济上不可行。",
+          "note_zh": "阅读中 economically viable 常对应 financially practical。"
+        }
+      ]
+    },
+    {
+      "term": "automate",
+      "ipa_us": "/ˈɑːtəmeɪt/",
+      "ipa_uk": "/ˈɔːtəmeɪt/",
+      "exam_frequency": "medium",
+      "exam_focus_zh": "听力和阅读常考“自动化”对工作的影响；写作中 automate processes/tasks 是常见搭配。",
+      "senses": [
+        {
+          "pos": "v.",
+          "definition_zh": "使自动化；用机器或软件代替人工操作",
+          "definition_en": "to make a process or task operate automatically using machines or software"
+        }
+      ],
+      "synonyms": [
+        {
+          "term": "mechanise",
+          "pos": "v.",
+          "definition_zh": "使机械化",
+          "nuance_zh": "强调用机器代替人力，范围比 automate 窄，偏工业语境。",
+          "collocation": "mechanise farming（使农业机械化）"
+        },
+        {
+          "term": "computerise",
+          "pos": "v.",
+          "definition_zh": "使计算机化",
+          "nuance_zh": "强调用计算机系统处理，常指机构或流程。",
+          "collocation": "computerise records（将记录计算机化）"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "automate a process",
+          "meaning_zh": "使流程自动化"
+        },
+        {
+          "phrase": "fully automated",
+          "meaning_zh": "全自动的"
+        }
+      ],
+      "word_forms": [
+        {
+          "form": "automation",
+          "pos": "n.",
+          "meaning_zh": "自动化"
+        },
+        {
+          "form": "automated",
+          "pos": "adj.",
+          "meaning_zh": "自动化的"
+        }
+      ],
+      "examples": [
+        {
+          "sentence": "Companies are increasingly automating routine tasks to reduce costs.",
+          "translation_zh": "公司越来越多地将常规任务自动化以降低成本。",
+          "note_zh": "automate routine tasks 是工作与科技话题的常见表达。"
+        },
+        {
+          "sentence": "Once the booking system was fully automated, waiting times fell sharply.",
+          "translation_zh": "预订系统一旦实现全自动化，等待时间便大幅下降。",
+          "note_zh": "fully automated 常作形容词，注意被动语态。"
+        }
+      ]
+    },
+    {
+      "term": "prototype",
+      "ipa_us": "/ˈproʊtətaɪp/",
+      "ipa_uk": "/ˈprəʊtətaɪp/",
+      "exam_frequency": "medium",
+      "exam_focus_zh": "听力和阅读中常出现在产品研发流程里；要能区分 prototype 与最终产品，写作中可用 test a prototype。",
+      "senses": [
+        {
+          "pos": "n.",
+          "definition_zh": "原型；样机；初版产品",
+          "definition_en": "the first version of a product, machine, or system, used for testing before production"
+        }
+      ],
+      "synonyms": [
+        {
+          "term": "model",
+          "pos": "n.",
+          "definition_zh": "模型；样机",
+          "nuance_zh": "指用于展示或测试的缩样或模型，不一定是可运行的原型。",
+          "collocation": "a working model（可运行的模型）"
+        },
+        {
+          "term": "mock-up",
+          "pos": "n.",
+          "definition_zh": "实体模型；样机模型",
+          "nuance_zh": "常指用于展示外观的模型，可能不能实际运作。",
+          "collocation": "a full-size mock-up（全尺寸模型）"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "working prototype",
+          "meaning_zh": "可运行的原型"
+        },
+        {
+          "phrase": "test a prototype",
+          "meaning_zh": "测试原型"
+        }
+      ],
+      "word_forms": [
+        {
+          "form": "prototypical",
+          "pos": "adj.",
+          "meaning_zh": "典型的；原型的"
+        }
+      ],
+      "examples": [
+        {
+          "sentence": "The team built a working prototype before asking for further funding.",
+          "translation_zh": "团队先制作了一个可运行的原型，然后才申请进一步资金。",
+          "note_zh": "working prototype 强调原型确实能运作，常出现在研发类听力中。"
+        },
+        {
+          "sentence": "Testing a prototype early can reveal design faults that are expensive to fix later.",
+          "translation_zh": "尽早测试原型可以发现那些日后修复成本很高的设计缺陷。",
+          "note_zh": "prototype 可数，test a prototype 是常见动宾搭配。"
+        }
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "speaker": "A",
+      "text": "Have you seen the demo of the new delivery robot? The team has just built a working prototype."
+    },
+    {
+      "speaker": "B",
+      "text": "I saw it. It's clever, but is it economically viable? The components must be expensive."
+    },
+    {
+      "speaker": "A",
+      "text": "They think costs will fall once they automate production. They also need more innovation in the battery design."
+    },
+    {
+      "speaker": "B",
+      "text": "If the robot can handle routine deliveries, it could make some low-skilled jobs obsolete."
+    },
+    {
+      "speaker": "A",
+      "text": "That's the concern. The company says staff would be retrained rather than replaced."
+    },
+    {
+      "speaker": "B",
+      "text": "Retraining sounds sensible. Still, a prototype is a long way from a reliable product."
+    },
+    {
+      "speaker": "A",
+      "text": "True. They're testing it in two cities before deciding whether to scale up."
+    },
+    {
+      "speaker": "B",
+      "text": "Good luck to them. I'd rather see a viable service than an impressive demo."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Which word best replaces 'feasible' in 'The scheme is not financially feasible'?",
+      "options": [
+        "viable",
+        "obsolete",
+        "automated",
+        "innovative"
+      ],
+      "answer_index": 0,
+      "explanation_zh": "viable 可表示“可行的”，与 feasible 在评价方案是否可实施时最接近。obsolete 是“过时的”，automated 是“自动化的”，innovative 是“创新的”。"
+    },
+    {
+      "question": "Which sentence uses 'obsolete' correctly?",
+      "options": [
+        "The obsolete prototype was tested before production.",
+        "New software can render older skills obsolete.",
+        "We need to obsolete the process with a prototype.",
+        "The innovation is obsolete because it is new."
+      ],
+      "answer_index": 1,
+      "explanation_zh": "obsolete 表示“过时的、被淘汰的”，常见结构是 render sth obsolete（使某物被淘汰）。第一句逻辑不通，第三句误把形容词当动词，第四句语义矛盾。"
+    }
+  ],
+  "review": [
+    {
+      "term": "outsource",
+      "first_seen": "2026-12-08",
+      "question": "In business English, what does it mean to outsource part of a company's work? Give one common collocation.",
+      "answer": "It means to have work done by an outside supplier or another company rather than internally. A common collocation is 'outsource production' or 'outsource customer service'."
+    },
+    {
+      "term": "plagiarism",
+      "first_seen": "2026-12-01",
+      "question": "What is plagiarism, and why is it considered a serious offence in academic writing?",
+      "answer": "Plagiarism is using someone else's words or ideas without proper acknowledgement. It is serious because it misrepresents the writer's own work and undermines academic integrity."
+    }
+  ]
+}
