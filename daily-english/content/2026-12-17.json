@@ -1,0 +1,375 @@
+{
+  "date": "2026-12-17",
+  "task": "english",
+  "level": "IELTS (B2-C1)",
+  "prompt_version": "v3",
+  "mode": "lesson",
+  "theme": "society and urban life",
+  "title": "Building a More Cohesive City",
+  "words": [
+    {
+      "term": "cohesion",
+      "ipa_us": "/koʊˈhiːʒən/",
+      "ipa_uk": "/kəʊˈhiːʒən/",
+      "exam_frequency": "high",
+      "exam_focus_zh": "写作和阅读高频，常与 social cohesion 搭配；阅读中会与 unity/solidarity 同义替换，注意它是不可数名词。",
+      "senses": [
+        {
+          "pos": "n.",
+          "definition_zh": "凝聚力；团结；结合力",
+          "definition_en": "the state of sticking together or being united, especially as a group or society"
+        }
+      ],
+      "synonyms": [
+        {
+          "term": "unity",
+          "pos": "n.",
+          "definition_zh": "团结；统一",
+          "nuance_zh": "unity 强调成为一个整体、没有分裂，常带情感或政治色彩；cohesion 更强调把群体维系在一起的凝聚力。",
+          "collocation": "a strong sense of unity（强烈的团结感）"
+        },
+        {
+          "term": "solidarity",
+          "pos": "n.",
+          "definition_zh": "团结一致；相互支持",
+          "nuance_zh": "solidarity 强调共同目标下的相互支持，常用于社会或政治语境；cohesion 更侧重群体保持整体的状态。",
+          "collocation": "show solidarity with workers（声援工人）"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "social cohesion",
+          "meaning_zh": "社会凝聚力"
+        },
+        {
+          "phrase": "a sense of cohesion",
+          "meaning_zh": "凝聚力；归属感"
+        }
+      ],
+      "word_forms": [
+        {
+          "form": "cohesive",
+          "pos": "adj.",
+          "meaning_zh": "有凝聚力的；连贯的"
+        }
+      ],
+      "examples": [
+        {
+          "sentence": "Policies that reduce inequality can strengthen social cohesion and reduce the risk of unrest.",
+          "translation_zh": "减少不平等的政策可以增强社会凝聚力，并降低社会动荡的风险。",
+          "note_zh": "写作中常与 strengthen/build 搭配，说明政策与社会效果的关系。"
+        },
+        {
+          "sentence": "While the report notes high levels of cohesion within the village, it also warns that younger residents feel increasingly excluded.",
+          "translation_zh": "报告指出村内凝聚力很强，但同时也警告年轻居民越来越感到被排斥。",
+          "note_zh": "阅读中注意 While 引出的对比，以及 cohesion 与 excluded 的反义呼应。"
+        }
+      ]
+    },
+    {
+      "term": "disparity",
+      "ipa_us": "/dɪˈspærəti/",
+      "ipa_uk": "/dɪˈspærəti/",
+      "exam_frequency": "high",
+      "exam_focus_zh": "阅读同义替换常对应 gap/inequality；写作中用于描述贫富、地区或教育差距，常与 widen/narrow 搭配。",
+      "senses": [
+        {
+          "pos": "n.",
+          "definition_zh": "差距；不平等；显著差异",
+          "definition_en": "a large and often unfair difference between people or groups"
+        }
+      ],
+      "synonyms": [
+        {
+          "term": "gap",
+          "pos": "n.",
+          "definition_zh": "差距；缺口",
+          "nuance_zh": "gap 更中性、常用，可指数字或水平上的差距；disparity 常暗示不公平或结构性问题。",
+          "collocation": "a widening gap between rich and poor（贫富差距扩大）"
+        },
+        {
+          "term": "inequality",
+          "pos": "n.",
+          "definition_zh": "不平等",
+          "nuance_zh": "inequality 更宽泛，指待遇、机会或资源的不平等；disparity 更常指可以衡量或观察到的差异。",
+          "collocation": "income inequality（收入不平等）"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "wealth disparity",
+          "meaning_zh": "财富差距"
+        },
+        {
+          "phrase": "disparity between A and B",
+          "meaning_zh": "A 与 B 之间的差距"
+        }
+      ],
+      "word_forms": [
+        {
+          "form": "disparate",
+          "pos": "adj.",
+          "meaning_zh": "迥然不同的；不相干的"
+        }
+      ],
+      "examples": [
+        {
+          "sentence": "The study found a marked disparity between the health outcomes of richer and poorer neighbourhoods.",
+          "translation_zh": "研究发现，富裕社区和贫困社区的健康状况存在显著差距。",
+          "note_zh": "marked disparity 表示“显著差距”，阅读中常作为 gap 的同义替换。"
+        },
+        {
+          "sentence": "Regional disparities in employment have widened since the 1990s.",
+          "translation_zh": "自20世纪90年代以来，地区间的就业差距已经扩大。",
+          "note_zh": "disparities 常用复数，搭配 widen/narrow 描述差距变化。"
+        }
+      ]
+    },
+    {
+      "term": "marginalise",
+      "ipa_us": "/ˈmɑːrdʒɪnəlaɪz/",
+      "ipa_uk": "/ˈmɑːdʒɪnəlaɪz/",
+      "exam_frequency": "medium",
+      "exam_focus_zh": "阅读和写作中常以被动语态出现（be marginalised），用于讨论弱势群体；注意英式拼写 -ise。",
+      "senses": [
+        {
+          "pos": "v.",
+          "definition_zh": "使边缘化；排斥",
+          "definition_en": "to treat a person or group as unimportant and push them to the edge of society or a group"
+        }
+      ],
+      "synonyms": [
+        {
+          "term": "exclude",
+          "pos": "v.",
+          "definition_zh": "排除在外",
+          "nuance_zh": "exclude 可指任何有意的排除；marginalise 更强调长期或结构性地把群体推到社会边缘。",
+          "collocation": "be excluded from decision-making（被排除在决策之外）"
+        },
+        {
+          "term": "sideline",
+          "pos": "v.",
+          "definition_zh": "使靠边；使边缘化",
+          "nuance_zh": "sideline 较口语化，常指在具体情境中被晾在一边；marginalise 更常用于社会、制度层面的讨论。",
+          "collocation": "sideline critics（把批评者晾在一边）"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "marginalise minority groups",
+          "meaning_zh": "使少数群体边缘化"
+        },
+        {
+          "phrase": "be marginalised by society",
+          "meaning_zh": "被社会边缘化"
+        }
+      ],
+      "word_forms": [
+        {
+          "form": "marginalised",
+          "pos": "adj.",
+          "meaning_zh": "被边缘化的"
+        },
+        {
+          "form": "marginalisation",
+          "pos": "n.",
+          "meaning_zh": "边缘化"
+        }
+      ],
+      "examples": [
+        {
+          "sentence": "Young people from low-income families are often marginalised by a job market that values unpaid internships.",
+          "translation_zh": "来自低收入家庭的年轻人常因就业市场看重无薪实习而被边缘化。",
+          "note_zh": "写作中可用被动语态说明结构性原因，by 引出施动因素。"
+        },
+        {
+          "sentence": "The report argues that language barriers can marginalise migrants even when jobs are available.",
+          "translation_zh": "报告认为，即使有工作岗位，语言障碍也可能使移民边缘化。",
+          "note_zh": "注意 even when 引出让步，marginalise 的主语可以是抽象因素。"
+        }
+      ]
+    },
+    {
+      "term": "amenity",
+      "ipa_us": "/əˈmenəti/",
+      "ipa_uk": "/əˈmiːnəti/",
+      "exam_frequency": "medium",
+      "exam_focus_zh": "听力中常考 local amenities 的拼写与复数；阅读中常指影响居住质量的公共设施。",
+      "senses": [
+        {
+          "pos": "n.",
+          "definition_zh": "便利设施；生活设施；公共设施",
+          "definition_en": "a building, service, or feature that makes a place comfortable or useful to live in"
+        }
+      ],
+      "synonyms": [
+        {
+          "term": "facility",
+          "pos": "n.",
+          "definition_zh": "设施；设备",
+          "nuance_zh": "facility 常指具体的建筑或设备，如 sports facility；amenity 更宽泛，强调提升居住便利和舒适度的本地设施。",
+          "collocation": "sports facilities（体育设施）"
+        },
+        {
+          "term": "service",
+          "pos": "n.",
+          "definition_zh": "公共服务；服务",
+          "nuance_zh": "service 可指医疗、交通等公共服务；amenity 更常指公园、健身房、图书馆等改善生活质量的设施。",
+          "collocation": "essential services（基本公共服务）"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "local amenities",
+          "meaning_zh": "本地生活设施"
+        },
+        {
+          "phrase": "public amenities",
+          "meaning_zh": "公共设施"
+        }
+      ],
+      "word_forms": [
+        {
+          "form": "amenities",
+          "pos": "n.",
+          "meaning_zh": "便利设施（复数常用）"
+        }
+      ],
+      "examples": [
+        {
+          "sentence": "The development plan includes new housing, but residents worry that local amenities such as schools and clinics will not keep pace.",
+          "translation_zh": "开发计划包括新建住房，但居民担心学校、诊所等本地设施跟不上。",
+          "note_zh": "amenities 常以复数出现，such as 引出具体例子。"
+        },
+        {
+          "sentence": "Buyers are often drawn to the area because of its amenities, including parks, gyms and a library.",
+          "translation_zh": "买家常因该地区的设施——包括公园、健身房和图书馆——而被吸引。",
+          "note_zh": "听力中注意 amenities 的拼写和复数读音。"
+        }
+      ]
+    },
+    {
+      "term": "subsidise",
+      "ipa_us": "/ˈsʌbsɪdaɪz/",
+      "ipa_uk": "/ˈsʌbsɪdaɪz/",
+      "exam_frequency": "medium",
+      "exam_focus_zh": "写作和阅读中讨论政府政策时常用；注意与 subsidy 的词形转换及 subsidised 的形容词用法。",
+      "senses": [
+        {
+          "pos": "v.",
+          "definition_zh": "补贴；资助",
+          "definition_en": "to pay part of the cost of something, usually to make it cheaper or encourage it"
+        }
+      ],
+      "synonyms": [
+        {
+          "term": "fund",
+          "pos": "v.",
+          "definition_zh": "资助；为……提供资金",
+          "nuance_zh": "fund 指为项目提供资金，常是全额或主要资金；subsidise 强调承担部分成本以降低价格或鼓励使用。",
+          "collocation": "fund research（资助研究）"
+        },
+        {
+          "term": "finance",
+          "pos": "v.",
+          "definition_zh": "为……提供资金；融资",
+          "nuance_zh": "finance 较正式，常用于大型项目或购买；subsidise 更侧重政府或机构降低使用成本。",
+          "collocation": "finance a project（为项目融资）"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "heavily subsidised",
+          "meaning_zh": "受到大量补贴的"
+        },
+        {
+          "phrase": "subsidise public transport",
+          "meaning_zh": "补贴公共交通"
+        }
+      ],
+      "word_forms": [
+        {
+          "form": "subsidy",
+          "pos": "n.",
+          "meaning_zh": "补贴；津贴"
+        },
+        {
+          "form": "subsidised",
+          "pos": "adj.",
+          "meaning_zh": "受补贴的"
+        }
+      ],
+      "examples": [
+        {
+          "sentence": "Many governments subsidise public transport in an attempt to reduce car use and traffic congestion.",
+          "translation_zh": "许多政府补贴公共交通，试图减少汽车使用和交通拥堵。",
+          "note_zh": "写作中可用来描述政策目的，in an attempt to 引出目标。"
+        },
+        {
+          "sentence": "If housing is heavily subsidised, demand may rise faster than supply, pushing prices up.",
+          "translation_zh": "如果住房受到大量补贴，需求可能比供应增长更快，从而推高价格。",
+          "note_zh": "注意 subsidised 的被动/形容词形式，以及条件句中的因果链。"
+        }
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "speaker": "Maya",
+      "text": "Did you see the council's new plan for the old industrial area?"
+    },
+    {
+      "speaker": "Daniel",
+      "text": "Yes, I did. On paper it looks good — more housing and better local amenities."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Exactly, but I'm not sure it will improve social cohesion. Most of the new flats are quite expensive."
+    },
+    {
+      "speaker": "Daniel",
+      "text": "That's a fair point. If the prices are high, the plan could marginalise the very families it's meant to help."
+    },
+    {
+      "speaker": "Maya",
+      "text": "And the disparity between the north and south of the city is already pretty obvious."
+    },
+    {
+      "speaker": "Daniel",
+      "text": "True. What worries me is that the council plans to subsidise the developer rather than public transport."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Right. They should subsidise bus routes and build a community centre first. Facilities bring people together."
+    },
+    {
+      "speaker": "Daniel",
+      "text": "Agreed. Otherwise, we'll get new buildings but not a stronger community."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "The report highlights a widening ______ in access to healthcare between wealthy and poorer districts.",
+      "options": [
+        "cohesion",
+        "disparity",
+        "amenity",
+        "subsidy"
+      ],
+      "answer_index": 1,
+      "explanation_zh": "disparity 表示“差距、不平等”，常与 widening 搭配；cohesion 是“凝聚力”，amenity 是“设施”，subsidy 是“补贴”。"
+    },
+    {
+      "question": "Which word is closest in meaning to 'marginalise' in the sentence 'The new policy could marginalise older workers'?",
+      "options": [
+        "push to the edge of society",
+        "provide with facilities",
+        "reduce a gap",
+        "give financial support"
+      ],
+      "answer_index": 0,
+      "explanation_zh": "marginalise 意为“使边缘化、排斥”，即把某群体推到社会边缘；provide with facilities 对应 amenity，reduce a gap 对应 narrow a disparity，give financial support 对应 subsidise。"
+    }
+  ],
+  "review": []
+}
