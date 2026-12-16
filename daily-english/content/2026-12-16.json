@@ -1,0 +1,117 @@
+{
+  "mode": "review",
+  "date": "2026-12-16",
+  "task": "english",
+  "level": "IELTS (B2-C1)",
+  "prompt_version": "v3",
+  "review_of": "2026-12-15",
+  "theme": "technology and innovation",
+  "title": "Review: Innovation, Prototypes and Automation",
+  "review_words": [
+    {
+      "term": "innovation",
+      "meaning_zh": "创新；新方法、新事物",
+      "key_point_zh": "阅读中常与 breakthrough、invention 构成同义替换；表示“创新”这一抽象概念时不可数（drive innovation），指具体的“新方法/新事物”时可数（an innovation）。",
+      "example": "Rather than copying existing designs, the company encouraged staff to experiment with small innovations in packaging.",
+      "translation_zh": "这家公司没有照搬现有设计，而是鼓励员工在包装上尝试一些小的创新。",
+      "note_zh": "此处 innovations 为可数复数，指具体的“新做法”；对比不可数的 drive innovation（推动创新）。"
+    },
+    {
+      "term": "prototype",
+      "meaning_zh": "原型；样机；初版产品",
+      "key_point_zh": "指量产前用于测试的第一版产品，而不是最终产品；与 model、mock-up 不同——mock-up 往往只展示外观、未必能运转；常搭配 working prototype、test a prototype。",
+      "example": "Engineers tested a working prototype of the device long before it went into mass production.",
+      "translation_zh": "在批量生产之前很久，工程师们就已测试过该装置的可运行原型。",
+      "note_zh": "working prototype 指“能实际运转的样机”，是听力、阅读研发流程语境中的常用搭配。"
+    },
+    {
+      "term": "viable",
+      "meaning_zh": "可行的；能成功的",
+      "key_point_zh": "阅读中常与 feasible、workable 同义替换，写作中用于评估方案是否行得通；另有第二义“能存活的、能独立生存的”（如 viable seeds），注意搭配 economically viable、a viable alternative。",
+      "example": "The council turned down the scheme because it was not economically viable in the long term.",
+      "translation_zh": "市议会否决了该方案，因为从长远看它在经济上不可行。",
+      "note_zh": "economically viable 是写作高频搭配；注意 viable 前常用 be / become / remain 等系动词。"
+    },
+    {
+      "term": "automate",
+      "meaning_zh": "使自动化",
+      "key_point_zh": "指用机器或软件让流程自动运行，常搭配 automate processes/tasks、fully automated；与 mechanise（偏工业中用机器代替人力）、computerise（用计算机系统处理机构事务）范围不同。",
+      "example": "By automating the checking of applications, the office cut its processing time in half.",
+      "translation_zh": "通过将申请审核自动化，该办公室把处理时间缩短了一半。",
+      "note_zh": "automate 后可接名词宾语，也可接动名词（automating the checking）；注意 fully automated 中只用副词 fully。"
+    },
+    {
+      "term": "obsolete",
+      "meaning_zh": "过时的；被淘汰的",
+      "key_point_zh": "阅读中常与 out of date、no longer used 同义替换；写作中 render sth obsolete 是高分正式结构；与 outdated 相比语气更绝对，指已被新事物取代、不再使用。",
+      "example": "Within a decade, the software had become obsolete and the company stopped offering support for it.",
+      "translation_zh": "十年之内，这款软件就已过时，公司也停止了对其提供支持。",
+      "note_zh": "become/go obsolete 表示“变得过时”；另一高频结构是 render sth obsolete（使某物被淘汰）。"
+    }
+  ],
+  "dialogue": [
+    {
+      "speaker": "A",
+      "text": "How's the presentation on the delivery-drone project coming along?"
+    },
+    {
+      "speaker": "B",
+      "text": "Almost finished. I've described how the team started with a rough prototype and tested it with a handful of local shops."
+    },
+    {
+      "speaker": "A",
+      "text": "Do you think the project was really viable, though? Drones are expensive to run."
+    },
+    {
+      "speaker": "B",
+      "text": "That's exactly the point I make. It only became economically viable once the sorting process was automated and fewer staff were needed."
+    },
+    {
+      "speaker": "A",
+      "text": "Good. And how do you wrap it up?"
+    },
+    {
+      "speaker": "B",
+      "text": "I end with a warning that any technology in this field becomes obsolete within a few years, so continuous innovation is the only real advantage a company can have."
+    },
+    {
+      "speaker": "A",
+      "text": "That's a strong conclusion. Maybe add one sentence explaining why the original design was abandoned."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "The committee concluded that the proposal was not feasible. Which word could best replace \"feasible\"?",
+      "options": [
+        "viable",
+        "obsolete",
+        "automated",
+        "innovative"
+      ],
+      "answer_index": 0,
+      "explanation_zh": "viable 与 feasible 同义，都表示“可行的、能成功实施的”，workable 也接近。obsolete 指“过时、被淘汰”，automated 指“自动化的”，innovative 指“有创意的”，均不能替换。"
+    },
+    {
+      "question": "Which word correctly completes the sentence: \"Many governments offer tax breaks to ___ innovation in small firms\"?",
+      "options": [
+        "drive",
+        "do",
+        "make",
+        "put"
+      ],
+      "answer_index": 0,
+      "explanation_zh": "drive innovation 是固定搭配，表示“推动创新”，写作科技类话题常用；do/make/put 与 innovation 搭配不自然。"
+    },
+    {
+      "question": "By 2015 the machine was so slow and unreliable that most factories regarded it as completely ___.",
+      "options": [
+        "obsolete",
+        "viable",
+        "automated",
+        "innovative"
+      ],
+      "answer_index": 0,
+      "explanation_zh": "句中 slow and unreliable 与 factories 不再使用它的语境指向“已过时、被淘汰”，故用 obsolete。viable 意为“可行的”，automated 意为“自动化的”，innovative 意为“有创意的”，均与语境矛盾。"
+    }
+  ]
+}
