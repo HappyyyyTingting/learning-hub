@@ -1,0 +1,121 @@
+{
+  "mode": "review",
+  "date": "2026-12-18",
+  "task": "english",
+  "level": "IELTS (B2-C1)",
+  "prompt_version": "v3",
+  "review_of": "2026-12-17",
+  "theme": "society and urban life",
+  "title": "Review: Cohesion and Services in Urban Life",
+  "review_words": [
+    {
+      "term": "disparity",
+      "meaning_zh": "差距；显著不平等",
+      "key_point_zh": "阅读同义替换常对应 gap 或 inequality；常指可衡量且暗含不公平的差异，写作中常与 widen 或 narrow 搭配。",
+      "example": "The report highlights a stark disparity in access to green space between inner-city and suburban districts.",
+      "translation_zh": "报告强调，内城区与郊区在获得绿地的机会上存在明显差距。",
+      "note_zh": "搭配是 disparity in sth between A and B；指多方面的差距时可用复数 disparities。"
+    },
+    {
+      "term": "marginalise",
+      "meaning_zh": "使边缘化；排斥",
+      "key_point_zh": "阅读中常以被动语态 be marginalised 出现，用于讨论弱势群体；注意英式拼写为 -ise，名词形式是 marginalisation。",
+      "example": "Older residents can be marginalised when services such as banking are redesigned around smartphone apps.",
+      "translation_zh": "当银行等服务围绕智能手机应用重新设计时，年长居民可能会被边缘化。",
+      "note_zh": "常用结构是 be marginalised by sth 或 be marginalised when...；写作中可作 be marginalised by society。"
+    },
+    {
+      "term": "cohesion",
+      "meaning_zh": "凝聚力；团结",
+      "key_point_zh": "不可数名词，写作高频搭配是 social cohesion；阅读中常与 unity、solidarity 同义替换，侧重群体被维系为一个整体的状态。",
+      "example": "Without shared public spaces, a neighbourhood may lose the everyday contact that gives it a sense of cohesion.",
+      "translation_zh": "如果没有共享的公共空间，社区可能会失去赋予其凝聚感的日常接触。",
+      "note_zh": "a sense of cohesion 是可数化表达的固定搭配；cohesion 本身不可数，不能说 a cohesion 或 cohesions。"
+    },
+    {
+      "term": "amenity",
+      "meaning_zh": "便利设施；生活设施",
+      "key_point_zh": "听力常考 local amenities 的复数拼写；比 facility 更宽泛，强调公园、图书馆、诊所等提升居住便利与舒适度的本地设施。",
+      "example": "Planners must ensure that new flats come with amenities such as a health centre, a playground and a library.",
+      "translation_zh": "规划者必须确保新公寓配套有健康中心、游乐场和图书馆等生活设施。",
+      "note_zh": "常用复数 amenities，尤其与 local 或 public 连用；不要与单数设施 facility 混用。"
+    },
+    {
+      "term": "subsidise",
+      "meaning_zh": "补贴；资助",
+      "key_point_zh": "强调承担部分成本以降低价格或鼓励使用，区别于 fund 提供主要资金；注意 subsidised 作形容词以及名词 subsidy 的词形转换。",
+      "example": "The council agreed to subsidise bus fares for students so that rural colleges remain accessible.",
+      "translation_zh": "市议会同意补贴学生的公交票价，以便农村地区的学院仍然方便到达。",
+      "note_zh": "搭配是 subsidise sth for sb；heavily subsidised 是常见搭配，常作前置形容词修饰名词。"
+    }
+  ],
+  "dialogue": [
+    {
+      "speaker": "Maya",
+      "text": "Have you read the council's new plan for the old docklands?"
+    },
+    {
+      "speaker": "Tom",
+      "text": "Yes. Lots of new housing, which is welcome, but I'm not sure the local amenities will keep pace with it."
+    },
+    {
+      "speaker": "Maya",
+      "text": "That's my worry too. If there are no clinics or libraries within walking distance, new residents may end up isolated from everyone else."
+    },
+    {
+      "speaker": "Tom",
+      "text": "Exactly. And the disparity between the docklands and the wealthier north side of the city is already obvious."
+    },
+    {
+      "speaker": "Maya",
+      "text": "True. Cheap housing on its own won't produce cohesion; you need shared spaces where people actually meet."
+    },
+    {
+      "speaker": "Tom",
+      "text": "Would subsidising transport help? Lower bus fares would make it easier for people to reach jobs and services."
+    },
+    {
+      "speaker": "Maya",
+      "text": "It would, but we should also ask who gets left out. If everything moves online, older people and those on low incomes could be marginalised even further."
+    },
+    {
+      "speaker": "Tom",
+      "text": "Agreed. A plan that subsidises housing but ignores amenities might just widen the gap."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "'The festival did little to promote cohesion among the new residents.' Which word could replace cohesion most naturally without changing the meaning?",
+      "options": [
+        "unity",
+        "disparity",
+        "amenities",
+        "subsidies"
+      ],
+      "answer_index": 0,
+      "explanation_zh": "这里指新居民之间的团结一致，unity 最自然；cohesion 强调群体被维系为一个整体，阅读中也常与 solidarity 同义替换。disparity 是“差距”，amenities 是“生活设施”，subsidies 是“补贴”。"
+    },
+    {
+      "question": "Choose the best option: 'Housing associations often provide heavily ______ flats for low-income families.'",
+      "options": [
+        "subsidised",
+        "subsidise",
+        "subsidy",
+        "subsidising"
+      ],
+      "answer_index": 0,
+      "explanation_zh": "heavily subsidised 是固定搭配，意为“受到大量补贴的”，此处用过去分词作形容词修饰 flats。subsidise 是动词原形，subsidy 是名词，subsidising 不能直接作前置定语。"
+    },
+    {
+      "question": "Because the new estate was built three kilometres from the nearest shops and health centre, residents complained that local ______ were inadequate.",
+      "options": [
+        "amenities",
+        "subsidies",
+        "disparities",
+        "marginalisation"
+      ],
+      "answer_index": 0,
+      "explanation_zh": "句意是“本地生活设施不足”，且空格后有复数动词 were，故选复数 amenities（local amenities 是高频搭配）。subsidies 指政府补贴，disparities 指差距，marginalisation 指边缘化，均不合语境。"
+    }
+  ]
+}
