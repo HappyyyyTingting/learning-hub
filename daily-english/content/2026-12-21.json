@@ -1,0 +1,389 @@
+{
+  "date": "2026-12-21",
+  "task": "english",
+  "level": "IELTS (B2-C1)",
+  "prompt_version": "v3",
+  "mode": "lesson",
+  "theme": "education and learning",
+  "title": "Learning for Life: Education Vocabulary",
+  "words": [
+    {
+      "term": "curriculum",
+      "ipa_us": "/kəˈrɪkjələm/",
+      "ipa_uk": "/kəˈrɪkjələm/",
+      "exam_frequency": "high",
+      "exam_focus_zh": "教育类阅读和写作高频词，常考课程体系与 syllabus（单门课程大纲）的辨析，以及 curricula 复数形式。",
+      "senses": [
+        {
+          "pos": "n.",
+          "definition_zh": "学校或大学开设的全部课程；课程体系",
+          "definition_en": "the subjects that are taught by a school, college, or university, considered as a whole"
+        },
+        {
+          "pos": "n.",
+          "definition_zh": "某一课程或学习项目的具体内容安排",
+          "definition_en": "the set of topics and activities included in a particular course of study"
+        }
+      ],
+      "synonyms": [
+        {
+          "term": "syllabus",
+          "pos": "n.",
+          "definition_zh": "单门课程的教学大纲",
+          "nuance_zh": "syllabus 通常指一门课的内容、进度和考核安排；curriculum 指学校或专业的整体课程体系，范围更大。",
+          "collocation": "follow the syllabus（按照教学大纲学习）"
+        },
+        {
+          "term": "programme of study",
+          "pos": "phrase",
+          "definition_zh": "学习项目；培养方案",
+          "nuance_zh": "programme of study 更常用于高等教育语境，强调一个完整的学习项目；curriculum 更强调课程内容本身。",
+          "collocation": "design a programme of study（设计学习方案）"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "national curriculum",
+          "meaning_zh": "国家课程体系"
+        },
+        {
+          "phrase": "curriculum design",
+          "meaning_zh": "课程设计"
+        }
+      ],
+      "word_forms": [
+        {
+          "form": "curricular",
+          "pos": "adj.",
+          "meaning_zh": "课程的；与课程有关的"
+        }
+      ],
+      "examples": [
+        {
+          "sentence": "The new national curriculum places greater emphasis on critical thinking than on rote memorisation.",
+          "translation_zh": "新的国家课程体系更重视批判性思维，而不是死记硬背。",
+          "note_zh": "写作教育类话题可用于比较课程重点。"
+        },
+        {
+          "sentence": "Universities are increasingly expected to align their curricula with the demands of employers.",
+          "translation_zh": "人们越来越期望大学把课程体系与雇主的需求对接起来。",
+          "note_zh": "注意 curricula 是 curriculum 的复数形式。"
+        }
+      ]
+    },
+    {
+      "term": "literacy",
+      "ipa_us": "/ˈlɪtərəsi/",
+      "ipa_uk": "/ˈlɪtərəsi/",
+      "exam_frequency": "high",
+      "exam_focus_zh": "阅读和写作中常考“读写能力”及引申义“某领域的基本素养”，如 digital literacy、media literacy。",
+      "senses": [
+        {
+          "pos": "n.",
+          "definition_zh": "读写能力；识字能力",
+          "definition_en": "the ability to read and write"
+        },
+        {
+          "pos": "n.",
+          "definition_zh": "某一领域的基本知识和运用能力；素养",
+          "definition_en": "knowledge or competence in a particular field"
+        }
+      ],
+      "synonyms": [
+        {
+          "term": "reading and writing skills",
+          "pos": "phrase",
+          "definition_zh": "阅读和写作技能",
+          "nuance_zh": "这一短语把 literacy 的基本含义直接说清楚，语气更具体；literacy 更常作为教育政策或研究术语。",
+          "collocation": "develop reading and writing skills（培养读写技能）"
+        },
+        {
+          "term": "proficiency",
+          "pos": "n.",
+          "definition_zh": "熟练程度；精通",
+          "nuance_zh": "proficiency 强调达到较高水平，literacy 在 digital literacy 等搭配中强调基本运用能力，程度不一定很高。",
+          "collocation": "demonstrate proficiency in English（表现出英语熟练度）"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "digital literacy",
+          "meaning_zh": "数字素养"
+        },
+        {
+          "phrase": "literacy rate",
+          "meaning_zh": "识字率"
+        }
+      ],
+      "word_forms": [
+        {
+          "form": "literate",
+          "pos": "adj.",
+          "meaning_zh": "能读写的；有文化素养的"
+        },
+        {
+          "form": "illiterate",
+          "pos": "adj.",
+          "meaning_zh": "不识字的；缺乏读写能力的"
+        }
+      ],
+      "examples": [
+        {
+          "sentence": "Governments often measure educational progress by literacy rates, but these figures say little about whether students can evaluate information critically.",
+          "translation_zh": "政府常用识字率衡量教育进步，但这些数据几乎不能说明学生能否批判性地评估信息。",
+          "note_zh": "阅读中常把 literacy rate 与更深层的能力作对比。"
+        },
+        {
+          "sentence": "Digital literacy has become essential for workers who need to adapt to new software.",
+          "translation_zh": "对于需要适应新软件的劳动者来说，数字素养已经变得必不可少。",
+          "note_zh": "digital literacy 是 technology 与 education 交叉话题的高频搭配。"
+        }
+      ]
+    },
+    {
+      "term": "vocational",
+      "ipa_us": "/voʊˈkeɪʃənəl/",
+      "ipa_uk": "/vəʊˈkeɪʃənəl/",
+      "exam_frequency": "high",
+      "exam_focus_zh": "教育类阅读常讨论职业教育与学术教育的对比，写作中常与 academic、practical skills 搭配。",
+      "senses": [
+        {
+          "pos": "adj.",
+          "definition_zh": "职业的；职业培训的",
+          "definition_en": "relating to training for a particular job or occupation"
+        }
+      ],
+      "synonyms": [
+        {
+          "term": "occupational",
+          "pos": "adj.",
+          "definition_zh": "职业的；与工作有关的",
+          "nuance_zh": "occupational 更正式，常用于职业健康、职业风险等语境；vocational 更常指职业教育和技能培训。",
+          "collocation": "occupational safety（职业安全）"
+        },
+        {
+          "term": "job-related",
+          "pos": "adj.",
+          "definition_zh": "与工作相关的",
+          "nuance_zh": "job-related 更口语化、范围更宽；vocational 强调为特定职业做准备的教育或培训。",
+          "collocation": "job-related skills（工作相关技能）"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "vocational training",
+          "meaning_zh": "职业培训"
+        },
+        {
+          "phrase": "vocational qualification",
+          "meaning_zh": "职业资格"
+        }
+      ],
+      "word_forms": [
+        {
+          "form": "vocation",
+          "pos": "n.",
+          "meaning_zh": "职业；志业；使命感"
+        }
+      ],
+      "examples": [
+        {
+          "sentence": "Vocational courses are often viewed as less prestigious than academic degrees, despite the shortage of skilled workers.",
+          "translation_zh": "尽管技术工人短缺，职业课程仍常被认为不如学术学位体面。",
+          "note_zh": "可用于讨论职业教育的社会评价。"
+        },
+        {
+          "sentence": "Some employers argue that vocational qualifications should be designed with their industries.",
+          "translation_zh": "一些雇主认为，职业资格应当与相关行业共同设计。",
+          "note_zh": "注意 qualification 常与 vocational 搭配。"
+        }
+      ]
+    },
+    {
+      "term": "discipline",
+      "ipa_us": "/ˈdɪsəplɪn/",
+      "ipa_uk": "/ˈdɪsəplɪn/",
+      "exam_frequency": "high",
+      "exam_focus_zh": "阅读中常考一词多义：既指“学科领域”，也指“纪律”，还可能是动词“惩戒”，需根据上下文判断。",
+      "senses": [
+        {
+          "pos": "n.",
+          "definition_zh": "学科；知识领域",
+          "definition_en": "a particular area of study, especially at a university"
+        },
+        {
+          "pos": "n.",
+          "definition_zh": "纪律；遵守规则的行为",
+          "definition_en": "controlled behaviour that follows rules or authority"
+        },
+        {
+          "pos": "v.",
+          "definition_zh": "惩罚；惩戒",
+          "definition_en": "to punish someone for breaking rules"
+        }
+      ],
+      "synonyms": [
+        {
+          "term": "subject",
+          "pos": "n.",
+          "definition_zh": "学科；科目",
+          "nuance_zh": "subject 更常用于中小学课程或具体科目；discipline 更正式，常指大学里的学术领域。",
+          "collocation": "core subject（核心科目）"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "academic discipline",
+          "meaning_zh": "学科领域"
+        },
+        {
+          "phrase": "maintain discipline",
+          "meaning_zh": "维持纪律"
+        }
+      ],
+      "word_forms": [
+        {
+          "form": "disciplinary",
+          "pos": "adj.",
+          "meaning_zh": "纪律的；惩戒的"
+        },
+        {
+          "form": "disciplined",
+          "pos": "adj.",
+          "meaning_zh": "自律的；训练有素的"
+        }
+      ],
+      "examples": [
+        {
+          "sentence": "Research in disciplines such as psychology and economics increasingly overlaps.",
+          "translation_zh": "心理学和经济学等学科的研究日益交叉。",
+          "note_zh": "此处 disciplines 指学术领域，不是纪律。"
+        },
+        {
+          "sentence": "Teachers may spend more time maintaining discipline than teaching in some low-income schools.",
+          "translation_zh": "在一些低收入地区的学校，教师维持纪律的时间可能比教学时间还多。",
+          "note_zh": "maintain discipline 是教育类阅读常见搭配。"
+        }
+      ]
+    },
+    {
+      "term": "compulsory",
+      "ipa_us": "/kəmˈpʌlsəri/",
+      "ipa_uk": "/kəmˈpʌlsəri/",
+      "exam_frequency": "high",
+      "exam_focus_zh": "常出现在 compulsory education、compulsory course 等搭配中，阅读中常与 voluntary、optional 形成对比。",
+      "senses": [
+        {
+          "pos": "adj.",
+          "definition_zh": "义务的；强制的；必须做的",
+          "definition_en": "required by law or rule"
+        }
+      ],
+      "synonyms": [
+        {
+          "term": "mandatory",
+          "pos": "adj.",
+          "definition_zh": "强制性的；法定必须的",
+          "nuance_zh": "mandatory 更常指规章或法律要求，compulsory 更常用于义务教育、必修课程等教育语境。",
+          "collocation": "mandatory safety training（强制性安全培训）"
+        },
+        {
+          "term": "obligatory",
+          "pos": "adj.",
+          "definition_zh": "必须的；义务性的",
+          "nuance_zh": "obligatory 更正式，有时带有道德或制度上的义务意味；compulsory 更直接表示法律或规则要求。",
+          "collocation": "obligatory attendance（必须出席）"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "compulsory education",
+          "meaning_zh": "义务教育"
+        },
+        {
+          "phrase": "compulsory course",
+          "meaning_zh": "必修课"
+        }
+      ],
+      "word_forms": [
+        {
+          "form": "compulsorily",
+          "pos": "adv.",
+          "meaning_zh": "强制地；必须地"
+        },
+        {
+          "form": "compulsion",
+          "pos": "n.",
+          "meaning_zh": "强迫；强制；冲动"
+        }
+      ],
+      "examples": [
+        {
+          "sentence": "In many countries, schooling is compulsory until the age of sixteen, yet dropout rates remain high.",
+          "translation_zh": "在许多国家，教育是义务教育一直到十六岁，但辍学率仍然很高。",
+          "note_zh": "可用于教育政策类写作，注意 compulsory 与 dropout rates 的对比。"
+        },
+        {
+          "sentence": "While physical education is compulsory in some schools, students are rarely tested on their fitness.",
+          "translation_zh": "虽然一些学校把体育列为必修，但学生很少接受体能测试。",
+          "note_zh": "compulsory 常与 while 构成让步对比。"
+        }
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "speaker": "A",
+      "text": "I'm preparing a short talk on whether school really prepares young people for work. Where should I start?"
+    },
+    {
+      "speaker": "B",
+      "text": "I'd begin with the curriculum. In most countries, compulsory education is heavily academic, even though not everyone aims for university."
+    },
+    {
+      "speaker": "A",
+      "text": "Right. So vocational courses are often treated as a backup option rather than a real choice."
+    },
+    {
+      "speaker": "B",
+      "text": "Exactly. And that can affect students' motivation, especially if they're good at practical disciplines like engineering or design."
+    },
+    {
+      "speaker": "A",
+      "text": "I also want to mention literacy. Many jobs need digital literacy, but schools still focus on traditional reading and writing."
+    },
+    {
+      "speaker": "B",
+      "text": "Good point. That's why some employers complain that graduates lack basic workplace skills, even when they have strong academic qualifications."
+    },
+    {
+      "speaker": "A",
+      "text": "That gives me a clear structure for the talk. Thanks."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Which word is closest in meaning to 'compulsory' in 'compulsory education'?",
+      "options": [
+        "mandatory",
+        "optional",
+        "selective",
+        "vocational"
+      ],
+      "answer_index": 0,
+      "explanation_zh": "compulsory 表示“义务的、强制必须的”，与 mandatory 最接近；optional 是“可选的”，意思相反。"
+    },
+    {
+      "question": "In the sentence 'Economics and sociology are closely related disciplines', what does 'disciplines' mean?",
+      "options": [
+        "fields of study",
+        "rules of behaviour",
+        "punishments",
+        "training courses"
+      ],
+      "answer_index": 0,
+      "explanation_zh": "此处 disciplines 与 economics、sociology 并列，指“学科领域”，不是“纪律”或“惩戒”。"
+    }
+  ],
+  "review": []
+}
