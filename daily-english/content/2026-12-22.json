@@ -1,0 +1,121 @@
+{
+  "mode": "review",
+  "date": "2026-12-22",
+  "task": "english",
+  "level": "IELTS (B2-C1)",
+  "prompt_version": "v3",
+  "review_of": "2026-12-21",
+  "theme": "education and learning",
+  "title": "Review: Rethinking Education and Learning",
+  "review_words": [
+    {
+      "term": "curriculum",
+      "meaning_zh": "课程体系；全部课程",
+      "key_point_zh": "注意与 syllabus 区分：curriculum 指学校或专业的整体课程体系，syllabus 通常指单门课的大纲；复数 curricula 常考。",
+      "example": "The committee revised the curriculum so that students could spend more time on independent research and fewer hours sitting passively in large lectures. This change was welcomed by employers.",
+      "translation_zh": "委员会修订了课程体系，让学生有更多时间进行独立研究，而不再只是被动地坐在大课上。这一变化受到了雇主的欢迎。",
+      "note_zh": "revise the curriculum 表示“修订课程体系”；so that 引导目的状语从句。"
+    },
+    {
+      "term": "literacy",
+      "meaning_zh": "读写能力；基本素养",
+      "key_point_zh": "除“读写能力”外，常考引申义“某领域基本素养”，如 digital literacy、media literacy；程度不一定达到 proficiency。",
+      "example": "Without basic literacy, adults may struggle to understand official documents, follow written instructions or complete the online forms required for everyday services. These tasks are now part of daily life.",
+      "translation_zh": "没有基本读写能力，成年人可能难以理解官方文件、遵循书面说明或填写日常服务所需的在线表格。这些任务如今已是日常生活的一部分。",
+      "note_zh": "basic literacy 表示“基本读写能力”；without 后接名词短语。"
+    },
+    {
+      "term": "vocational",
+      "meaning_zh": "职业的；职业培训的",
+      "key_point_zh": "教育类文章常与 academic 对比，指为特定职业做准备的培训；occupational 更正式，多用于职业健康等语境。",
+      "example": "The government hopes that expanding vocational training will reduce youth unemployment in rural areas where traditional factory jobs are disappearing fast. Local colleges are being asked to design short courses with employers.",
+      "translation_zh": "政府希望扩大职业培训能降低农村地区的青年失业率，因为那里的传统工厂岗位正在迅速消失。地方学院正被要求与雇主合作设计短期课程。",
+      "note_zh": "expand vocational training 表示“扩大职业培训”；reduce unemployment 是常见搭配。"
+    },
+    {
+      "term": "discipline",
+      "meaning_zh": "学科；纪律；惩戒",
+      "key_point_zh": "一词多义：可指大学“学科领域”、学校“纪律”，也可作动词“惩戒”；subject 更常指中小学具体科目。",
+      "example": "The school's new policy aims to maintain discipline without relying on harsh punishments that may damage trust between teachers and students. Staff will instead use clear rules and consistent consequences.",
+      "translation_zh": "学校的新政策旨在维持纪律，而不依赖可能破坏师生信任的严厉惩罚。教职员工将改用明确的规则和一致的后果。",
+      "note_zh": "maintain discipline 表示“维持纪律”；without relying on 后接动名词。"
+    },
+    {
+      "term": "compulsory",
+      "meaning_zh": "义务的；强制的",
+      "key_point_zh": "常考 compulsory education/course，与 voluntary、optional 相对；mandatory 更偏规章法律要求，obligatory 更正式。",
+      "example": "Although attendance at the seminar is compulsory, many students still arrive late and miss the opening discussion, which is usually the most useful part. The organisers are considering changing the timing next term.",
+      "translation_zh": "尽管这个研讨会的出席是强制的，许多学生仍然迟到，错过了通常最有用的开场讨论。组织者正在考虑下学期调整时间。",
+      "note_zh": "attendance is compulsory 表示“出席是强制的”；although 引导让步状语从句。"
+    }
+  ],
+  "dialogue": [
+    {
+      "speaker": "A",
+      "text": "I've been reading about the new national curriculum, and it seems to give more weight to practical skills than to memorising facts for exams."
+    },
+    {
+      "speaker": "B",
+      "text": "That's a welcome change. For years, vocational courses were treated as a second-class option, even though many industries are desperate for skilled workers who can adapt quickly."
+    },
+    {
+      "speaker": "A",
+      "text": "Exactly. But some teachers worry that making financial literacy compulsory will crowd out subjects like history or art, especially in schools with limited timetables."
+    },
+    {
+      "speaker": "B",
+      "text": "That's a fair concern. Still, digital literacy is essential now, and students who cannot evaluate online information will struggle later in work and study."
+    },
+    {
+      "speaker": "A",
+      "text": "True. The bigger challenge is curriculum design—how to fit everything in without weakening traditional academic disciplines or overloading students."
+    },
+    {
+      "speaker": "B",
+      "text": "Maybe schools should maintain discipline in the basics while offering more flexible pathways for older students who already know what they want to do."
+    },
+    {
+      "speaker": "A",
+      "text": "So you mean a common core followed by specialised choices, rather than forcing everyone through the same programme?"
+    },
+    {
+      "speaker": "B",
+      "text": "Exactly. That way, compulsory subjects build a foundation, and vocational options can prepare students for work or further study without narrowing their horizons too early."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "In the phrase 'digital literacy' in a discussion about education, which option is closest in meaning to 'literacy'?",
+      "options": [
+        "basic competence in using digital tools and evaluating online information",
+        "a compulsory course in computing that all students must take",
+        "a vocational qualification for people who want to work in technology",
+        "an academic discipline that studies the history of computers"
+      ],
+      "answer_index": 0,
+      "explanation_zh": "digital literacy 指“数字素养”，即使用数字工具和判断网络信息的基本能力；它不等于一门必修课、职业资格或学术学科。"
+    },
+    {
+      "question": "Which preposition correctly completes the sentence 'Universities are increasingly expected to align their curricula ______ the demands of employers.'?",
+      "options": [
+        "with",
+        "to",
+        "for",
+        "on"
+      ],
+      "answer_index": 0,
+      "explanation_zh": "固定搭配是 align A with B，表示“使 A 与 B 保持一致”；curricula 是 curriculum 的复数形式。"
+    },
+    {
+      "question": "In schools where classroom rules are weak, teachers may spend more time on ______ than on actual teaching.",
+      "options": [
+        "discipline",
+        "literacy",
+        "curriculum",
+        "vocational training"
+      ],
+      "answer_index": 0,
+      "explanation_zh": "此处 discipline 指“纪律”，与 classroom rules 呼应；spend time on discipline 表示花时间维持纪律，不是指学科或读写能力。"
+    }
+  ]
+}
