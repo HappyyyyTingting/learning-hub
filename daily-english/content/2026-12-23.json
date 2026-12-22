@@ -1,0 +1,381 @@
+{
+  "date": "2026-12-23",
+  "task": "english",
+  "level": "IELTS (B2-C1)",
+  "prompt_version": "v3",
+  "mode": "lesson",
+  "theme": "environment and conservation",
+  "title": "Protecting Habitats: Vocabulary for Environmental Change",
+  "words": [
+    {
+      "term": "habitat",
+      "ipa_us": "/ˈhæbɪtæt/",
+      "ipa_uk": "/ˈhæbɪtæt/",
+      "exam_frequency": "high",
+      "exam_focus_zh": "阅读中常与 species、wildlife、loss 等词搭配，听力中可能要求拼写，也常考查 habitat destruction 与 ecosystem 同义替换。",
+      "senses": [
+        {
+          "pos": "n.",
+          "definition_zh": "栖息地；自然生长或生活的环境",
+          "definition_en": "the natural environment in which a particular animal, plant or other organism lives"
+        }
+      ],
+      "synonyms": [
+        {
+          "term": "natural home",
+          "pos": "phrase",
+          "definition_zh": "自然家园；天然生存环境",
+          "nuance_zh": "比 habitat 更口语、更易懂，常用于解释说明；学术写作中 habitat 更正式、更精确。",
+          "collocation": "a natural home for wildlife（野生动物的自然家园）"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "habitat loss",
+          "meaning_zh": "栖息地丧失"
+        },
+        {
+          "phrase": "coastal habitat",
+          "meaning_zh": "沿海栖息地"
+        }
+      ],
+      "word_forms": [
+        {
+          "form": "habitats",
+          "pos": "n.",
+          "meaning_zh": "栖息地（复数）"
+        }
+      ],
+      "examples": [
+        {
+          "sentence": "The construction of the bypass has caused severe habitat loss for several bird species.",
+          "translation_zh": "绕城公路的建设已导致数种鸟类严重丧失栖息地。",
+          "note_zh": "写作和阅读中常把 habitat loss 作为环境问题的核心表达。"
+        },
+        {
+          "sentence": "Wetlands provide a vital habitat for migrating birds.",
+          "translation_zh": "湿地为候鸟提供了至关重要的栖息地。",
+          "note_zh": "vital habitat 是听力与阅读中常见的搭配。"
+        }
+      ]
+    },
+    {
+      "term": "emission",
+      "ipa_us": "/ɪˈmɪʃən/",
+      "ipa_uk": "/ɪˈmɪʃn/",
+      "exam_frequency": "high",
+      "exam_focus_zh": "写作中常以复数 emissions 出现，表示温室气体等排放；阅读中常与 reduce、cut、target 等动词搭配，听力中注意词尾拼写。",
+      "senses": [
+        {
+          "pos": "n.",
+          "definition_zh": "排放；排放物",
+          "definition_en": "the release of gas, heat or radiation into the air, or the substance released"
+        }
+      ],
+      "synonyms": [
+        {
+          "term": "discharge",
+          "pos": "n.",
+          "definition_zh": "排放；排出物",
+          "nuance_zh": "更正式、偏技术，常指工业废水、废气或化学物质的排放；emission 更常指气体、辐射等。",
+          "collocation": "discharge into the river（排入河中）"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "carbon emissions",
+          "meaning_zh": "碳排放"
+        },
+        {
+          "phrase": "cut emissions",
+          "meaning_zh": "减少排放"
+        }
+      ],
+      "word_forms": [
+        {
+          "form": "emissions",
+          "pos": "n.",
+          "meaning_zh": "排放物；排放量（复数）"
+        },
+        {
+          "form": "emit",
+          "pos": "v.",
+          "meaning_zh": "排放；发出"
+        }
+      ],
+      "examples": [
+        {
+          "sentence": "Governments need to set clear targets for reducing carbon emissions.",
+          "translation_zh": "政府需要为减少碳排放设定明确目标。",
+          "note_zh": "写作 Task 2 中 common collocation：set targets for reducing emissions。"
+        },
+        {
+          "sentence": "Industrial emissions have been linked to poor air quality in urban areas.",
+          "translation_zh": "工业排放与城市地区空气质量差有关。",
+          "note_zh": "be linked to 是阅读中常见的被动表达。"
+        }
+      ]
+    },
+    {
+      "term": "deplete",
+      "ipa_us": "/dɪˈpliːt/",
+      "ipa_uk": "/dɪˈpliːt/",
+      "exam_frequency": "medium",
+      "exam_focus_zh": "阅读中常考查 deplete natural resources 与 exhaust、use up 的同义替换；写作中用于描述资源过度消耗。",
+      "senses": [
+        {
+          "pos": "v.",
+          "definition_zh": "大量消耗；使枯竭",
+          "definition_en": "to reduce something such as a resource or supply until very little remains"
+        }
+      ],
+      "synonyms": [
+        {
+          "term": "exhaust",
+          "pos": "v.",
+          "definition_zh": "耗尽；用尽",
+          "nuance_zh": "语气更强，强调完全或几乎完全用完；deplete 可指数量大幅减少，但不一定完全消失。",
+          "collocation": "exhaust natural resources（耗尽自然资源）"
+        },
+        {
+          "term": "drain",
+          "pos": "v.",
+          "definition_zh": "逐渐消耗；耗尽",
+          "nuance_zh": "常比喻性地表示资源、精力被逐渐抽走，带有负面色彩；deplete 更中性、更常用于环境与资源语境。",
+          "collocation": "drain resources（耗尽资源）"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "deplete natural resources",
+          "meaning_zh": "消耗自然资源"
+        },
+        {
+          "phrase": "deplete the ozone layer",
+          "meaning_zh": "消耗臭氧层"
+        }
+      ],
+      "word_forms": [
+        {
+          "form": "depletion",
+          "pos": "n.",
+          "meaning_zh": "消耗；枯竭"
+        },
+        {
+          "form": "depleted",
+          "pos": "adj.",
+          "meaning_zh": "被耗尽的；枯竭的"
+        }
+      ],
+      "examples": [
+        {
+          "sentence": "Farming practices that deplete the soil can reduce crop yields over time.",
+          "translation_zh": "消耗土壤的耕作方式会随着时间推移降低作物产量。",
+          "note_zh": "deplete the soil 是环境类阅读中的常见搭配。"
+        },
+        {
+          "sentence": "The report warns that fish stocks are being depleted faster than they can recover.",
+          "translation_zh": "报告警告说，鱼类资源正以快于其恢复速度的速度被消耗。",
+          "note_zh": "fish stocks 指鱼类资源，常与 deplete 搭配。"
+        }
+      ]
+    },
+    {
+      "term": "erosion",
+      "ipa_us": "/ɪˈroʊʒən/",
+      "ipa_uk": "/ɪˈrəʊʒən/",
+      "exam_frequency": "medium",
+      "exam_focus_zh": "阅读中常考查土壤、海岸侵蚀及比喻义“逐渐削弱”；听力中可能出现在地理或环境讲座中，注意与 erode 的词形转换。",
+      "senses": [
+        {
+          "pos": "n.",
+          "definition_zh": "侵蚀；侵蚀作用",
+          "definition_en": "the gradual process by which soil, rock or land is worn away by water, wind or other natural forces"
+        },
+        {
+          "pos": "n.",
+          "definition_zh": "逐渐削弱；逐步破坏",
+          "definition_en": "the gradual weakening or destruction of something such as trust, confidence or values"
+        }
+      ],
+      "synonyms": [
+        {
+          "term": "degradation",
+          "pos": "n.",
+          "definition_zh": "退化；恶化",
+          "nuance_zh": "更宽泛，指土地、环境或质量整体变差；erosion 更强调被水、风等逐渐磨损的过程。",
+          "collocation": "land degradation（土地退化）"
+        },
+        {
+          "term": "wearing away",
+          "pos": "phrase",
+          "definition_zh": "磨损；逐渐消蚀",
+          "nuance_zh": "更直白、偏描述性，常用于解释 erosion 的物理过程；学术文本更常用 erosion。",
+          "collocation": "the wearing away of rock（岩石的磨损）"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "soil erosion",
+          "meaning_zh": "土壤侵蚀"
+        },
+        {
+          "phrase": "coastal erosion",
+          "meaning_zh": "海岸侵蚀"
+        }
+      ],
+      "word_forms": [
+        {
+          "form": "erode",
+          "pos": "v.",
+          "meaning_zh": "侵蚀；逐渐削弱"
+        },
+        {
+          "form": "erosive",
+          "pos": "adj.",
+          "meaning_zh": "侵蚀性的"
+        }
+      ],
+      "examples": [
+        {
+          "sentence": "Planting trees along riverbanks can help slow down soil erosion.",
+          "translation_zh": "沿河岸种树有助于减缓土壤侵蚀。",
+          "note_zh": "slow down erosion 是环境类写作中的实用搭配。"
+        },
+        {
+          "sentence": "Repeated failures gradually led to the erosion of public trust in the scheme.",
+          "translation_zh": "反复失败逐渐导致公众对该计划的信任被削弱。",
+          "note_zh": "erosion of trust 是阅读中常见的比喻用法。"
+        }
+      ]
+    },
+    {
+      "term": "conservation",
+      "ipa_us": "/ˌkɑːnsərˈveɪʃən/",
+      "ipa_uk": "/ˌkɒnsəˈveɪʃən/",
+      "exam_frequency": "high",
+      "exam_focus_zh": "环境类阅读和写作高频词，常与 wildlife、energy、efforts 搭配；也考查与 preservation、protection 的语义辨析。",
+      "senses": [
+        {
+          "pos": "n.",
+          "definition_zh": "保护；保育（自然环境、野生动物等）",
+          "definition_en": "the protection of the natural environment, wildlife or natural resources"
+        },
+        {
+          "pos": "n.",
+          "definition_zh": "保存；保护（文物、资源等）",
+          "definition_en": "the careful preservation of something valuable, especially resources or cultural objects"
+        }
+      ],
+      "synonyms": [
+        {
+          "term": "preservation",
+          "pos": "n.",
+          "definition_zh": "保存；保护",
+          "nuance_zh": "强调保持原状、防止损坏，常用于历史建筑、食物或文物；conservation 更强调积极管理和合理利用自然资源。",
+          "collocation": "the preservation of historic buildings（历史建筑的保护）"
+        },
+        {
+          "term": "protection",
+          "pos": "n.",
+          "definition_zh": "保护",
+          "nuance_zh": "含义最宽泛，可指保护人或物免受伤害；conservation 更聚焦自然环境和资源。",
+          "collocation": "environmental protection（环境保护）"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "wildlife conservation",
+          "meaning_zh": "野生动物保护"
+        },
+        {
+          "phrase": "conservation efforts",
+          "meaning_zh": "保护工作；保育努力"
+        }
+      ],
+      "word_forms": [
+        {
+          "form": "conserve",
+          "pos": "v.",
+          "meaning_zh": "保护；节约"
+        },
+        {
+          "form": "conservationist",
+          "pos": "n.",
+          "meaning_zh": "自然保护主义者"
+        }
+      ],
+      "examples": [
+        {
+          "sentence": "Community involvement is often essential to the success of wildlife conservation projects.",
+          "translation_zh": "社区参与往往是野生动物保护项目成功的关键。",
+          "note_zh": "写作中可用 be essential to the success of 表达重要性。"
+        },
+        {
+          "sentence": "Water conservation measures have become increasingly important in dry regions.",
+          "translation_zh": "在干旱地区，节水措施已变得越来越重要。",
+          "note_zh": "conservation measures 是环境类阅读中的常见搭配。"
+        }
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "speaker": "A",
+      "text": "I'm preparing a presentation on coastal erosion for my environmental science class. Do you have any ideas for the case study?"
+    },
+    {
+      "speaker": "B",
+      "text": "You could focus on a small fishing town where rising sea levels are damaging the shoreline. That would show how erosion affects both homes and local wildlife."
+    },
+    {
+      "speaker": "A",
+      "text": "That sounds good. I also want to mention habitat loss, because birds nesting along the coast would be pushed inland."
+    },
+    {
+      "speaker": "B",
+      "text": "Exactly. And if the town relies on fishing, overfishing could deplete fish stocks even further. You could link that to conservation efforts."
+    },
+    {
+      "speaker": "A",
+      "text": "Good point. I'm not sure how to connect the local example to global issues, though."
+    },
+    {
+      "speaker": "B",
+      "text": "You could briefly discuss carbon emissions and climate change. That shows the wider cause behind the local damage."
+    },
+    {
+      "speaker": "A",
+      "text": "Yes, that makes the presentation more balanced. I'll end with a few realistic conservation measures, like protecting wetlands and limiting new construction near the shore."
+    },
+    {
+      "speaker": "B",
+      "text": "That's a strong structure. Just make sure you explain the terms clearly rather than listing too many examples."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "In an environmental report, the phrase \"habitat loss\" is closest in meaning to:",
+      "options": [
+        "damage to animals' natural living environments",
+        "a rise in the number of wild animals",
+        "a reduction in air pollution",
+        "an increase in rainfall"
+      ],
+      "answer_index": 0,
+      "explanation_zh": "habitat 指动物或植物的自然栖息地，habitat loss 即栖息地丧失或受损，不是数量增加或污染减少。"
+    },
+    {
+      "question": "Which phrase is the most natural in an IELTS Writing Task 2 sentence about climate change?",
+      "options": [
+        "make carbon emissions",
+        "cut carbon emissions",
+        "do carbon emissions",
+        "take carbon emissions"
+      ],
+      "answer_index": 1,
+      "explanation_zh": "cut carbon emissions 是表示“减少碳排放”的常用搭配；make/do/take 都不与 emissions 构成这一自然搭配。"
+    }
+  ],
+  "review": []
+}
