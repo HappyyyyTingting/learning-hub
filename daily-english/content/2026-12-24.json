@@ -1,0 +1,121 @@
+{
+  "mode": "review",
+  "date": "2026-12-24",
+  "task": "english",
+  "level": "IELTS (B2-C1)",
+  "prompt_version": "v3",
+  "review_of": "2026-12-23",
+  "theme": "environment and conservation",
+  "title": "Review: Environment and Conservation Vocabulary",
+  "review_words": [
+    {
+      "term": "habitat",
+      "meaning_zh": "栖息地；（动植物的）自然环境",
+      "key_point_zh": "阅读中常与 species、wildlife、loss 搭配，habitat destruction 常与 ecosystem 受损构成同义替换；听力要留意拼写。",
+      "example": "When the mangroves were cleared, the coastal habitat of many fish species was lost.",
+      "translation_zh": "红树林被清除后，许多鱼类失去了沿海栖息地。",
+      "note_zh": "coastal habitat 是常见搭配；habitat loss 表示“栖息地丧失”，通常作不可数概念使用。"
+    },
+    {
+      "term": "emission",
+      "meaning_zh": "排放；排放物",
+      "key_point_zh": "写作中多以复数 emissions 指温室气体排放，常与 cut、reduce、target 搭配；discharge 更偏工业废水废气；注意 -sion 词尾拼写。",
+      "example": "If the city is to meet its climate goals, transport emissions will have to fall by nearly half.",
+      "translation_zh": "如果该市要实现其气候目标，交通排放量将不得不减少近一半。",
+      "note_zh": "transport emissions 作复数主语，谓语用复数；emissions 前常加 carbon、greenhouse gas 等限定语。"
+    },
+    {
+      "term": "deplete",
+      "meaning_zh": "大量消耗；使枯竭",
+      "key_point_zh": "阅读常考 deplete natural resources 与 exhaust、use up 的同义替换；语气比 exhaust 弱，只指大幅减少，不一定完全用尽。",
+      "example": "Overfishing has severely depleted stocks of cod in the North Atlantic.",
+      "translation_zh": "过度捕捞已使北大西洋的鳕鱼资源严重枯竭。",
+      "note_zh": "常用结构为 deplete + 资源类名词，被动形式 be depleted by / through；例句用了现在完成时的被动语态。"
+    },
+    {
+      "term": "erosion",
+      "meaning_zh": "侵蚀；逐渐削弱",
+      "key_point_zh": "物理义常搭配 soil erosion、coastal erosion；比喻义指信任、价值被逐渐削弱，注意与动词 erode 的词形转换。",
+      "example": "Heavy rainfall on bare slopes accelerates erosion, washing fertile topsoil into nearby rivers.",
+      "translation_zh": "光秃坡地上的强降雨会加速侵蚀，把肥沃的表土冲进附近的河流。",
+      "note_zh": "erosion 不可数，前面不加 a；accelerate / slow down erosion 是常见动词搭配。"
+    },
+    {
+      "term": "conservation",
+      "meaning_zh": "保护；保育（自然、资源）",
+      "key_point_zh": "环境类高频词，常与 wildlife、energy、efforts 搭配；preservation 强调保持原状（文物、建筑），conservation 强调积极管理与合理利用资源。",
+      "example": "Energy conservation in public buildings can cut costs as well as emissions.",
+      "translation_zh": "公共建筑的节能既能降低成本，也能减少排放。",
+      "note_zh": "conservation 不可数；energy conservation 是固定搭配，注意区别于动词短语 conserve energy。"
+    }
+  ],
+  "dialogue": [
+    {
+      "speaker": "A",
+      "text": "Have you looked at the draft plan for the new coastal park?"
+    },
+    {
+      "speaker": "B",
+      "text": "Yes, and I was surprised. It's less about recreation than about conservation — they want to close part of the shore so the dunes can recover."
+    },
+    {
+      "speaker": "A",
+      "text": "That makes sense. Once the vegetation is gone, coastal erosion speeds up and the beach itself begins to disappear."
+    },
+    {
+      "speaker": "B",
+      "text": "Exactly. The report also says the fish farm further along the bay has already depleted local shellfish stocks."
+    },
+    {
+      "speaker": "A",
+      "text": "I hadn't heard that. Does the plan mention emissions at all?"
+    },
+    {
+      "speaker": "B",
+      "text": "It does. Any new visitor centre would have to run on solar power, with a target of cutting emissions by half compared with existing buildings."
+    },
+    {
+      "speaker": "A",
+      "text": "Ambitious. Do they say who would pay for it?"
+    },
+    {
+      "speaker": "B",
+      "text": "Partly a national grant and partly the council — but only if the conservation targets are met within five years, so the monitoring data will matter as much as the money."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "In the passage, the phrase \"deplete natural resources\" is closest in meaning to:",
+      "options": [
+        "use up natural resources",
+        "protect natural resources",
+        "discover natural resources",
+        "trade natural resources"
+      ],
+      "answer_index": 0,
+      "explanation_zh": "deplete 意为“大量消耗、使枯竭”，与 exhaust、use up 同义；其余选项分别是保护、发现、交易，语义不符。"
+    },
+    {
+      "question": "Choose the correct preposition: The slow erosion ___ public confidence in the agency worried the board.",
+      "options": [
+        "of",
+        "in",
+        "on",
+        "from"
+      ],
+      "answer_index": 0,
+      "explanation_zh": "erosion of sth 是固定搭配，表示“对……的逐渐削弱”，如 the erosion of trust / confidence。in、on、from 均不与 erosion 构成这一含义的搭配。"
+    },
+    {
+      "question": "Choose the word that best fits the gap: The region's fish stocks have been so heavily ___ that scientists warn recovery could take decades.",
+      "options": [
+        "depleted",
+        "eroded",
+        "conserved",
+        "emitted"
+      ],
+      "answer_index": 0,
+      "explanation_zh": "资源、鱼类种群被大量消耗用 deplete，且此处为被动语态 heavily depleted；eroded 指被侵蚀（物理或信任的削弱），conserved 是“保护”，emitted 指排放气体，均不合语境。"
+    }
+  ]
+}
