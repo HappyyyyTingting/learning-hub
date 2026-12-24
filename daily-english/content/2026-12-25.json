@@ -1,0 +1,412 @@
+{
+  "date": "2026-12-25",
+  "task": "english",
+  "level": "IELTS (B2-C1)",
+  "prompt_version": "v3",
+  "mode": "lesson",
+  "theme": "science and research",
+  "title": "Science and Research: Talking About Evidence Carefully",
+  "words": [
+    {
+      "term": "hypothesis",
+      "ipa_us": "/haɪˈpɑːθəsɪs/",
+      "ipa_uk": "/haɪˈpɒθəsɪs/",
+      "exam_frequency": "high",
+      "exam_focus_zh": "阅读科学类文章和听力讲座中描述研究起点的常见词，常与 theory、assumption 构成同义替换，也常接 that 同位语从句。",
+      "senses": [
+        {
+          "pos": "n.",
+          "definition_zh": "假设，假说（尚待验证的解释）",
+          "definition_en": "A proposed explanation that has not yet been proved and must be tested."
+        }
+      ],
+      "synonyms": [
+        {
+          "term": "theory",
+          "pos": "n.",
+          "definition_zh": "理论，学说",
+          "nuance_zh": "theory 往往指已被广泛接受或体系化的解释；hypothesis 更强调有待检验的初步猜测。",
+          "collocation": "in theory（理论上）"
+        },
+        {
+          "term": "assumption",
+          "pos": "n.",
+          "definition_zh": "假定，前提",
+          "nuance_zh": "assumption 常指未经检验就被当作前提接受的想法，未必是正式提出的科学假说。",
+          "collocation": "make an assumption about sth（对某事做出假定）"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "test a hypothesis",
+          "meaning_zh": "检验假设"
+        },
+        {
+          "phrase": "support / reject a hypothesis",
+          "meaning_zh": "支持／否定某个假设"
+        }
+      ],
+      "word_forms": [
+        {
+          "form": "hypotheses",
+          "pos": "n.",
+          "meaning_zh": "hypothesis 的复数形式"
+        },
+        {
+          "form": "hypothetical",
+          "pos": "adj.",
+          "meaning_zh": "假设的，假想的"
+        },
+        {
+          "form": "hypothesise",
+          "pos": "v.",
+          "meaning_zh": "提出假设，假定"
+        }
+      ],
+      "examples": [
+        {
+          "sentence": "The researchers set out to test the hypothesis that children who read daily develop stronger vocabulary skills.",
+          "translation_zh": "研究人员着手检验这样一个假设：每天阅读的儿童词汇能力更强。",
+          "note_zh": "听力与阅读的实验类段落里，test the hypothesis 后常接 that 同位语从句，听写时别漏掉 that。"
+        },
+        {
+          "sentence": "If the data fail to support the hypothesis, the team must revise it rather than abandon the project.",
+          "translation_zh": "如果数据不能支持该假设，团队必须修改假设，而不是放弃整个项目。",
+          "note_zh": "写作中讨论研究过程时，注意 support / reject / revise 与 hypothesis 的搭配。"
+        }
+      ]
+    },
+    {
+      "term": "empirical",
+      "ipa_us": "/ɪmˈpɪrɪkl/",
+      "ipa_uk": "/ɪmˈpɪrɪkl/",
+      "exam_frequency": "high",
+      "exam_focus_zh": "写作 Task 2 中常用来修饰 evidence 或 data，阅读中与 experimental、observed 等词对应，并常与 theoretical 形成对比。",
+      "senses": [
+        {
+          "pos": "adj.",
+          "definition_zh": "以观察或实验为依据的，实证的",
+          "definition_en": "Based on observation or experiment rather than on theory alone."
+        }
+      ],
+      "synonyms": [
+        {
+          "term": "evidence-based",
+          "pos": "adj.",
+          "definition_zh": "基于证据的",
+          "nuance_zh": "较常用于医疗、教育、政策语境，强调决策依据证据；empirical 更侧重“来自实际观察或测量”。",
+          "collocation": "evidence-based policy（循证政策）"
+        },
+        {
+          "term": "observed",
+          "pos": "adj.",
+          "definition_zh": "观察到的",
+          "nuance_zh": "意义更窄，只强调看到的现象；empirical 还可包含测量、实验数据，语体更学术。",
+          "collocation": "observed behaviour（观察到的行为）"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "empirical evidence",
+          "meaning_zh": "实证证据"
+        },
+        {
+          "phrase": "empirical research / study",
+          "meaning_zh": "实证研究"
+        }
+      ],
+      "word_forms": [
+        {
+          "form": "empirically",
+          "pos": "adv.",
+          "meaning_zh": "以实证方式，凭经验地"
+        },
+        {
+          "form": "empiricism",
+          "pos": "n.",
+          "meaning_zh": "经验主义"
+        }
+      ],
+      "examples": [
+        {
+          "sentence": "So far there is little empirical evidence that online courses produce better outcomes than classroom teaching.",
+          "translation_zh": "到目前为止，几乎没有实证证据表明网课比课堂教学效果更好。",
+          "note_zh": "阅读中 empirical evidence 常与 anecdotal evidence（轶事性证据）对照出现，是常见考点。"
+        },
+        {
+          "sentence": "The report calls for more empirical research before any changes are made to the policy.",
+          "translation_zh": "该报告呼吁在政策作出任何调整之前先开展更多实证研究。",
+          "note_zh": "写作中可用 call for more empirical research 表达“需要更多实证研究”，语气客观学术。"
+        }
+      ]
+    },
+    {
+      "term": "replicate",
+      "ipa_us": "/ˈreplɪkeɪt/",
+      "ipa_uk": "/ˈreplɪkeɪt/",
+      "exam_frequency": "medium",
+      "exam_focus_zh": "阅读中讨论研究“可重复性”时反复出现，常与 repeat、reproduce 同义替换；写作中可用于讨论研究结论是否可靠。",
+      "senses": [
+        {
+          "pos": "v.",
+          "definition_zh": "重复（实验）以验证结果",
+          "definition_en": "To repeat an experiment or study to see whether the same results are obtained."
+        },
+        {
+          "pos": "v.",
+          "definition_zh": "复制，仿制",
+          "definition_en": "To make an exact copy of something."
+        }
+      ],
+      "synonyms": [
+        {
+          "term": "reproduce",
+          "pos": "v.",
+          "definition_zh": "再现，复现",
+          "nuance_zh": "reproduce 语义更广，可指再现结果或生物繁殖；replicate 更强调按原方法重做研究以检验结论。",
+          "collocation": "reproduce the results（复现结果）"
+        },
+        {
+          "term": "duplicate",
+          "pos": "v.",
+          "definition_zh": "完全复制",
+          "nuance_zh": "duplicate 强调一模一样地复制一份，不带有“验证结论”的科研含义。",
+          "collocation": "duplicate a document（复制一份文件）"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "replicate a study / experiment",
+          "meaning_zh": "重复一项研究／实验"
+        },
+        {
+          "phrase": "replicate the findings",
+          "meaning_zh": "复现研究结果"
+        }
+      ],
+      "word_forms": [
+        {
+          "form": "replication",
+          "pos": "n.",
+          "meaning_zh": "重复实验；复制"
+        },
+        {
+          "form": "replicable",
+          "pos": "adj.",
+          "meaning_zh": "可重复的，可复制的"
+        }
+      ],
+      "examples": [
+        {
+          "sentence": "Two independent laboratories tried to replicate the results, but only one succeeded.",
+          "translation_zh": "两个独立实验室试图复现该结果，但只有其中一个成功了。",
+          "note_zh": "阅读中 replicate 一出现，往往暗示“可重复性”这一话题，需留意 reliable、consistent 等呼应词。"
+        },
+        {
+          "sentence": "Students often underestimate how hard it is to replicate a simple experiment under real conditions.",
+          "translation_zh": "学生常常低估在真实条件下重复一个简单实验有多难。",
+          "note_zh": "听力中 replicate 多出现在讨论研究方法或实验限制的部分。"
+        }
+      ]
+    },
+    {
+      "term": "correlation",
+      "ipa_us": "/ˌkɔːrəˈleɪʃn/",
+      "ipa_uk": "/ˌkɒrəˈleɪʃn/",
+      "exam_frequency": "high",
+      "exam_focus_zh": "阅读中常与 link、association 同义替换，并且高频考查“相关不等于因果”的辨析。",
+      "senses": [
+        {
+          "pos": "n.",
+          "definition_zh": "相关性，相互关系",
+          "definition_en": "A mutual relationship in which two things change together, measured statistically."
+        }
+      ],
+      "synonyms": [
+        {
+          "term": "association",
+          "pos": "n.",
+          "definition_zh": "关联，联系",
+          "nuance_zh": "association 更笼统、语气更弱，不一定经过量化；correlation 特指可用数据衡量的统计关系。",
+          "collocation": "a clear association between A and B（A 与 B 之间明显的关联）"
+        },
+        {
+          "term": "link",
+          "pos": "n.",
+          "definition_zh": "联系",
+          "nuance_zh": "link 更日常通用，可指因果关系；correlation 严格指统计上的共变关系，不含因果含义。",
+          "collocation": "a direct link between diet and health（饮食与健康的直接联系）"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "a strong / positive correlation between A and B",
+          "meaning_zh": "A 与 B 之间强／正相关"
+        },
+        {
+          "phrase": "correlation does not imply causation",
+          "meaning_zh": "相关并不意味着因果"
+        }
+      ],
+      "word_forms": [
+        {
+          "form": "correlate",
+          "pos": "v.",
+          "meaning_zh": "相互关联，相关"
+        },
+        {
+          "form": "correlated",
+          "pos": "adj.",
+          "meaning_zh": "相关的"
+        }
+      ],
+      "examples": [
+        {
+          "sentence": "A strong correlation between income and life expectancy does not prove that higher income causes better health.",
+          "translation_zh": "收入与预期寿命之间的强相关并不能证明收入更高就会带来更健康。",
+          "note_zh": "阅读常考“相关不等于因果”，看到 correlation 时要警惕含 cause 的选项。"
+        },
+        {
+          "sentence": "Surveys show only a weak correlation between the amount of homework set and test scores.",
+          "translation_zh": "调查显示，布置作业的数量与考试成绩之间只有微弱的相关性。",
+          "note_zh": "写作描述数据时可用 a weak / strong correlation，避免绝对化结论。"
+        }
+      ]
+    },
+    {
+      "term": "speculate",
+      "ipa_us": "/ˈspekjuleɪt/",
+      "ipa_uk": "/ˈspekjuleɪt/",
+      "exam_frequency": "high",
+      "exam_focus_zh": "听力中表示不确定的推测，阅读中常与 guess、suggest 等替换；写作中注意 speculate about / on 的介词搭配，用来避免绝对化表述。",
+      "senses": [
+        {
+          "pos": "v.",
+          "definition_zh": "推测，猜测",
+          "definition_en": "To form an opinion or guess about something without firm evidence."
+        },
+        {
+          "pos": "v.",
+          "definition_zh": "做投机买卖（较少考）",
+          "definition_en": "To buy and sell goods, shares, etc. in the hope of making a profit."
+        }
+      ],
+      "synonyms": [
+        {
+          "term": "conjecture",
+          "pos": "v.",
+          "definition_zh": "推测，臆测",
+          "nuance_zh": "语体更正式、书面，常用于学术或评论文章，强调依据不完整信息的推断。",
+          "collocation": "conjecture about the outcome（推测结果）"
+        },
+        {
+          "term": "guess",
+          "pos": "v.",
+          "definition_zh": "猜测",
+          "nuance_zh": "最口语、语气最轻，可以完全没有依据；speculate 通常带有一定推理或背景信息。",
+          "collocation": "have a guess（猜一猜）"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "speculate about / on the causes",
+          "meaning_zh": "推测原因"
+        },
+        {
+          "phrase": "it has been widely speculated that...",
+          "meaning_zh": "人们普遍推测……"
+        }
+      ],
+      "word_forms": [
+        {
+          "form": "speculation",
+          "pos": "n.",
+          "meaning_zh": "推测；投机"
+        },
+        {
+          "form": "speculative",
+          "pos": "adj.",
+          "meaning_zh": "推测性的；投机性的"
+        }
+      ],
+      "examples": [
+        {
+          "sentence": "Historians can only speculate about why the settlement was abandoned so suddenly.",
+          "translation_zh": "历史学家只能推测这个聚落为何被如此突然地遗弃。",
+          "note_zh": "注意 speculate about 的介词搭配，听力中 about 常被弱读。"
+        },
+        {
+          "sentence": "It has been widely speculated that the discovery will change the way the region's history is taught.",
+          "translation_zh": "人们普遍推测，这一发现将改变该地区历史的教学方式。",
+          "note_zh": "写作中用 It has been speculated that... 引出不确定观点，可避免把话说得太绝对。"
+        }
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "speaker": "A",
+      "text": "Hi Dr Ellis, I've been reading that study on sleep and exam results, and I'm not sure what it actually proved."
+    },
+    {
+      "speaker": "B",
+      "text": "Good question. The team began with a simple hypothesis: students who sleep less than six hours do worse in assessments."
+    },
+    {
+      "speaker": "A",
+      "text": "And did the data support it?"
+    },
+    {
+      "speaker": "B",
+      "text": "Partly. They found a strong correlation between sleep and test scores, but a correlation isn't proof of cause."
+    },
+    {
+      "speaker": "A",
+      "text": "So students who sleep badly might also be stressed or unwell."
+    },
+    {
+      "speaker": "B",
+      "text": "Exactly. That's why we need independent labs to replicate the findings before treating them as solid empirical evidence."
+    },
+    {
+      "speaker": "A",
+      "text": "Should I mention the study in my essay, then?"
+    },
+    {
+      "speaker": "B",
+      "text": "Mention the correlation by all means, but avoid speculating about causes you can't support with data."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "In the sentence \"Two laboratories failed to replicate the results\", what does \"replicate\" mean?",
+      "options": [
+        "Publish the results in a new journal",
+        "Repeat the original experiment to see whether the same results appear",
+        "Reject the original results as false",
+        "Summarise the results for a wider audience"
+      ],
+      "answer_index": 1,
+      "explanation_zh": "replicate 指按原方法重做实验以验证结论是否可复现，不是发表、否定或总结结果。"
+    },
+    {
+      "question": "Researchers often remind the public that a correlation does not necessarily ___ causation.",
+      "options": [
+        "imply",
+        "apply",
+        "refer",
+        "attribute"
+      ],
+      "answer_index": 0,
+      "explanation_zh": "固定表达 correlation does not imply causation（相关并不意味着因果）。attribute 需接 to（attribute A to B），语义也不符。"
+    }
+  ],
+  "review": [
+    {
+      "term": "seasonal",
+      "first_seen": "2026-12-11",
+      "question": "What does \"seasonal\" mean, and how would you use it to describe work that exists only during certain months of the year?",
+      "answer": "Seasonal means happening or existing only at particular times of the year. For work that exists only during certain months, use the same adjective: \"seasonal work\" or \"seasonal employment\", e.g. \"Many coastal towns rely on seasonal employment in the summer.\" The adverb \"seasonally\" appears in phrases like \"seasonally adjusted figures\"."
+    }
+  ]
+}
