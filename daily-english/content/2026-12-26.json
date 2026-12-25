@@ -1,0 +1,121 @@
+{
+  "mode": "review",
+  "date": "2026-12-26",
+  "task": "english",
+  "level": "IELTS (B2-C1)",
+  "prompt_version": "v3",
+  "review_of": "2026-12-25",
+  "theme": "science and research",
+  "title": "Science and Research Review: Testing and Revising Claims",
+  "review_words": [
+    {
+      "term": "hypothesis",
+      "meaning_zh": "假设，假说",
+      "key_point_zh": "科研起点类词，常与 theory、assumption 构成同义替换，并常接 that 同位语从句。",
+      "example": "The new drug trial was designed to test the hypothesis that short daily walks reduce stress among office workers.",
+      "translation_zh": "这项新药试验旨在检验一个假说：每天短时间散步能减轻办公室职员的压力。",
+      "note_zh": "常见搭配 test the hypothesis that...，that 引导同位语从句说明假设内容。"
+    },
+    {
+      "term": "empirical",
+      "meaning_zh": "实证的，以实验为依据的",
+      "key_point_zh": "常修饰 evidence 或 data，阅读中与 experimental、observed 对应，并与 theoretical 形成对比。",
+      "example": "Many economists argue that the proposal lacks empirical support, since no large-scale trial has been conducted.",
+      "translation_zh": "许多经济学家认为该提议缺乏实证支持，因为尚无大规模试验开展。",
+      "note_zh": "empirical support 是学术写作中的常见搭配，强调依据观察或实验而非纯理论。"
+    },
+    {
+      "term": "replicate",
+      "meaning_zh": "重复实验以验证结果",
+      "key_point_zh": "讨论研究可重复性时高频出现，常与 repeat、reproduce 同义替换，但更强调按原方法重做以检验结论。",
+      "example": "Before the results are used in policy, an independent team should replicate the study with a larger sample.",
+      "translation_zh": "在结果被用于政策之前，一个独立团队应当用更大的样本重复这项研究。",
+      "note_zh": "replicate a study 是科研语境中的固定搭配，宾语常为 study、experiment 或 findings。"
+    },
+    {
+      "term": "correlation",
+      "meaning_zh": "相关性，相互关系",
+      "key_point_zh": "常与 link、association 同义替换，并高频考查“相关不等于因果”，严格指统计上的共变关系。",
+      "example": "The researchers found a negative correlation between hours spent commuting and reported job satisfaction.",
+      "translation_zh": "研究人员发现，通勤时间与受访者报告的工作满意度之间存在负相关。",
+      "note_zh": "a negative correlation between A and B 表示 A 与 B 呈负相关，注意 between 的搭配。"
+    },
+    {
+      "term": "speculate",
+      "meaning_zh": "推测，猜测",
+      "key_point_zh": "表示证据不足时的推测，听力中常与 guess、suggest 替换；注意 speculate about/on 的介词搭配。",
+      "example": "It is too early to speculate on the long-term effects of the new teaching method.",
+      "translation_zh": "现在推测这种新教学方法的长期影响还为时过早。",
+      "note_zh": "speculate on/about sth 表示“推测某事”；写作中可用于避免绝对化表述。"
+    }
+  ],
+  "dialogue": [
+    {
+      "speaker": "A",
+      "text": "I'm still not sure how to structure the introduction of our research report. Should we begin with a broad claim about sleep and academic performance?"
+    },
+    {
+      "speaker": "B",
+      "text": "Better to start with a clear hypothesis. Something like: students who sleep more regularly perform better in timed tests. Then explain why it needs testing."
+    },
+    {
+      "speaker": "A",
+      "text": "Right. And we shouldn't present it as an established theory. The difference matters in the rubric."
+    },
+    {
+      "speaker": "B",
+      "text": "Exactly. Then we can mention the empirical evidence we found, though most studies rely on self-reported sleep."
+    },
+    {
+      "speaker": "A",
+      "text": "Is that a serious weakness?"
+    },
+    {
+      "speaker": "B",
+      "text": "It could be. Ideally, we'd need another team to replicate the study with device-based measurements."
+    },
+    {
+      "speaker": "A",
+      "text": "What about the claim that exercise improves concentration? The data show a strong correlation, but that doesn't prove causation."
+    },
+    {
+      "speaker": "B",
+      "text": "Yes, and it's tempting to speculate about the reasons. We can say it is possible, but we should avoid overstating."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "In a research methods lecture, 'hypothesis' is closest in meaning to:",
+      "options": [
+        "a theory that has gained wide acceptance",
+        "a testable explanation that has not yet been proved",
+        "a statistical relationship between two variables",
+        "an observation recorded during an experiment"
+      ],
+      "answer_index": 1,
+      "explanation_zh": "hypothesis 指尚待检验的初步解释；theory 往往指已被广泛接受或体系化的解释。"
+    },
+    {
+      "question": "There is only a weak correlation ____ the amount of homework set and students' test scores.",
+      "options": [
+        "among",
+        "between",
+        "with",
+        "of"
+      ],
+      "answer_index": 1,
+      "explanation_zh": "表示两者之间的相关性用 correlation between A and B。"
+    },
+    {
+      "question": "Before the findings can be trusted, another laboratory must ____ the experiment using the same procedure.",
+      "options": [
+        "speculate",
+        "duplicate",
+        "replicate",
+        "correlate"
+      ],
+      "answer_index": 2,
+      "explanation_zh": "replicate 强调按原方法重做实验以验证结果；duplicate 只强调复制一份，不具有科研验证含义。"
+    }
+  ]
+}
