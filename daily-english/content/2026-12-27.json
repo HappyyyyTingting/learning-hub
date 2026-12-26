@@ -1,0 +1,375 @@
+{
+  "date": "2026-12-27",
+  "task": "english",
+  "level": "IELTS (B2-C1)",
+  "prompt_version": "v3",
+  "mode": "lesson",
+  "theme": "work and careers",
+  "title": "Building a Stronger Workplace: Work and Careers Vocabulary",
+  "words": [
+    {
+      "term": "incentive",
+      "ipa_us": "/ɪnˈsentɪv/",
+      "ipa_uk": "/ɪnˈsentɪv/",
+      "exam_frequency": "high",
+      "exam_focus_zh": "写作中常考“激励措施”搭配（如 incentive scheme、financial incentive），阅读中常与 motivation、reward 做同义替换。",
+      "senses": [
+        {
+          "pos": "n.",
+          "definition_zh": "激励；刺激；鼓励因素",
+          "definition_en": "something that encourages a person or organisation to do something"
+        }
+      ],
+      "synonyms": [
+        {
+          "term": "inducement",
+          "pos": "n.",
+          "definition_zh": "诱因；刺激物",
+          "nuance_zh": "更正式，常指通过利益或奖励促使某人行动；雅思阅读中可能出现。",
+          "collocation": "financial inducement（经济诱因）"
+        },
+        {
+          "term": "motivation",
+          "pos": "n.",
+          "definition_zh": "动力；动机",
+          "nuance_zh": "更强调内在动机或总体动力；incentive 通常是外部给予的奖励或措施。",
+          "collocation": "intrinsic motivation（内在动机）"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "financial incentive",
+          "meaning_zh": "经济激励；财政激励"
+        },
+        {
+          "phrase": "incentive scheme",
+          "meaning_zh": "激励计划；奖励方案"
+        }
+      ],
+      "word_forms": [
+        {
+          "form": "incentivise",
+          "pos": "v.",
+          "meaning_zh": "激励；鼓励"
+        }
+      ],
+      "examples": [
+        {
+          "sentence": "The government introduced tax incentives to encourage firms to hire apprentices.",
+          "translation_zh": "政府推出税收优惠，鼓励企业雇用学徒。",
+          "note_zh": "写作中常用 incentive to do sth，注意 incentive 可数。"
+        },
+        {
+          "sentence": "Without clear incentives, employees may see little reason to take on extra training.",
+          "translation_zh": "如果没有明确的激励，员工可能没有动力参加额外培训。",
+          "note_zh": "听力/阅读中常考因果论证：incentive 导致行为变化。"
+        }
+      ]
+    },
+    {
+      "term": "retain",
+      "ipa_us": "/rɪˈteɪn/",
+      "ipa_uk": "/rɪˈteɪn/",
+      "exam_frequency": "high",
+      "exam_focus_zh": "阅读中常与 keep、preserve 同义替换；听力中注意与 remain 的拼写和词义辨析；写作中 retain staff 是职业话题高频搭配。",
+      "senses": [
+        {
+          "pos": "v.",
+          "definition_zh": "保留；保持；留住",
+          "definition_en": "to keep or continue to have something"
+        }
+      ],
+      "synonyms": [
+        {
+          "term": "preserve",
+          "pos": "v.",
+          "definition_zh": "保存；维护",
+          "nuance_zh": "强调使某物不受损坏或消失，常接 heritage、tradition；retain 更中性地表示继续拥有或保持。",
+          "collocation": "preserve cultural heritage（保护文化遗产）"
+        },
+        {
+          "term": "keep",
+          "pos": "v.",
+          "definition_zh": "保留；保持",
+          "nuance_zh": "更口语、更宽泛；retain 更正式，常用于学术或商务语境。",
+          "collocation": "keep records（保存记录）"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "retain staff",
+          "meaning_zh": "留住员工"
+        },
+        {
+          "phrase": "retain information",
+          "meaning_zh": "记住信息；保留信息"
+        }
+      ],
+      "word_forms": [
+        {
+          "form": "retention",
+          "pos": "n.",
+          "meaning_zh": "保留；留任；记忆力"
+        }
+      ],
+      "examples": [
+        {
+          "sentence": "Many firms struggle to retain skilled staff once competitors offer better pay.",
+          "translation_zh": "一旦竞争对手开出更高薪酬，许多企业就很难留住熟练员工。",
+          "note_zh": "写作中 staff retention 是常见话题搭配。"
+        },
+        {
+          "sentence": "The system retains uploaded documents for thirty days before deleting them.",
+          "translation_zh": "系统会保留上传的文件三十天，然后将其删除。",
+          "note_zh": "听力/阅读中注意 retain 与 delete 的反义关系。"
+        }
+      ]
+    },
+    {
+      "term": "appraisal",
+      "ipa_us": "/əˈpreɪzəl/",
+      "ipa_uk": "/əˈpreɪzəl/",
+      "exam_frequency": "medium",
+      "exam_focus_zh": "听力 Section 3 常考员工考核或绩效评估，阅读中与 assessment、evaluation 同义替换；写作中 critical appraisal 较正式。",
+      "senses": [
+        {
+          "pos": "n.",
+          "definition_zh": "评估；评价；考核",
+          "definition_en": "a careful judgement of the value, quality or performance of someone or something"
+        }
+      ],
+      "synonyms": [
+        {
+          "term": "evaluation",
+          "pos": "n.",
+          "definition_zh": "评价；评估",
+          "nuance_zh": "更通用，可指对政策、课程或成果的评估；appraisal 常指正式的绩效评估或专业估价。",
+          "collocation": "policy evaluation（政策评估）"
+        },
+        {
+          "term": "assessment",
+          "pos": "n.",
+          "definition_zh": "评估；评定",
+          "nuance_zh": "常用于教育或能力测试语境；appraisal 更偏正式工作表现或价值判断。",
+          "collocation": "continuous assessment（持续评估）"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "performance appraisal",
+          "meaning_zh": "绩效评估"
+        },
+        {
+          "phrase": "critical appraisal",
+          "meaning_zh": "批判性评价；审慎评估"
+        }
+      ],
+      "word_forms": [
+        {
+          "form": "appraise",
+          "pos": "v.",
+          "meaning_zh": "评估；估价"
+        }
+      ],
+      "examples": [
+        {
+          "sentence": "Annual performance appraisals can help managers identify training needs.",
+          "translation_zh": "年度绩效评估可以帮助管理者发现培训需求。",
+          "note_zh": "听力中常对应 staff review 等表达。"
+        },
+        {
+          "sentence": "The report offers a critical appraisal of the company's recruitment practices.",
+          "translation_zh": "该报告对公司的招聘做法进行了批判性评估。",
+          "note_zh": "写作中 appraisal 后常接 of。"
+        }
+      ]
+    },
+    {
+      "term": "streamline",
+      "ipa_us": "/ˈstriːmlaɪn/",
+      "ipa_uk": "/ˈstriːmlaɪn/",
+      "exam_frequency": "medium",
+      "exam_focus_zh": "写作中表示“精简流程、提高效率”，阅读中常与 simplify、cut bureaucracy 替换；注意拼写。",
+      "senses": [
+        {
+          "pos": "v.",
+          "definition_zh": "精简；使简化；使效率更高",
+          "definition_en": "to make a process or organisation simpler and more efficient"
+        }
+      ],
+      "synonyms": [
+        {
+          "term": "simplify",
+          "pos": "v.",
+          "definition_zh": "简化",
+          "nuance_zh": "只强调减少复杂性；streamline 还强调提高效率、去掉多余步骤。",
+          "collocation": "simplify the application process（简化申请流程）"
+        },
+        {
+          "term": "rationalise",
+          "pos": "v.",
+          "definition_zh": "使合理化；精简",
+          "nuance_zh": "更正式，常指重组机构或流程以提高效率；英式拼写为 rationalise。",
+          "collocation": "rationalise operations（精简运营）"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "streamline processes",
+          "meaning_zh": "精简流程"
+        },
+        {
+          "phrase": "streamline operations",
+          "meaning_zh": "精简运营"
+        }
+      ],
+      "word_forms": [
+        {
+          "form": "streamlined",
+          "pos": "adj.",
+          "meaning_zh": "精简的；流线型的"
+        },
+        {
+          "form": "streamlining",
+          "pos": "n.",
+          "meaning_zh": "精简；流程优化"
+        }
+      ],
+      "examples": [
+        {
+          "sentence": "The university streamlined its application process, cutting the time students wait for a decision.",
+          "translation_zh": "这所大学精简了申请流程，缩短了学生等待决定的时间。",
+          "note_zh": "写作中可用来描述政策或流程改革。"
+        },
+        {
+          "sentence": "By streamlining internal communication, the company reduced the number of unnecessary meetings.",
+          "translation_zh": "通过精简内部沟通，公司减少了不必要的会议数量。",
+          "note_zh": "听力中常与 reduce costs/time 构成因果搭配。"
+        }
+      ]
+    },
+    {
+      "term": "prospect",
+      "ipa_us": "/ˈprɑːspekt/",
+      "ipa_uk": "/ˈprɒspekt/",
+      "exam_frequency": "high",
+      "exam_focus_zh": "阅读中可表示“可能性/前景”，常与 likelihood、outlook 同义替换；听力中 job prospects 是职业话题高频搭配。",
+      "senses": [
+        {
+          "pos": "n.",
+          "definition_zh": "可能性；前景；预期",
+          "definition_en": "the possibility that something will happen; the chance of future success"
+        },
+        {
+          "pos": "n.",
+          "definition_zh": "（常用复数 prospects）职业前景；发展机会",
+          "definition_en": "chances of success in a particular job or career"
+        }
+      ],
+      "synonyms": [
+        {
+          "term": "likelihood",
+          "pos": "n.",
+          "definition_zh": "可能性",
+          "nuance_zh": "更常用于概率判断，后接 of；prospect 更常指未来可能出现的情况，复数 prospects 常指职业前景。",
+          "collocation": "the likelihood of success（成功的可能性）"
+        },
+        {
+          "term": "outlook",
+          "pos": "n.",
+          "definition_zh": "前景；展望",
+          "nuance_zh": "常指整体未来趋势或态度；prospect 更具体指未来机会或可能性。",
+          "collocation": "economic outlook（经济前景）"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "job prospects",
+          "meaning_zh": "就业前景"
+        },
+        {
+          "phrase": "the prospect of doing sth",
+          "meaning_zh": "做某事的可能性；做某事的前景"
+        }
+      ],
+      "word_forms": [
+        {
+          "form": "prospective",
+          "pos": "adj.",
+          "meaning_zh": "潜在的；未来的"
+        }
+      ],
+      "examples": [
+        {
+          "sentence": "Graduates with strong digital skills tend to have better job prospects.",
+          "translation_zh": "具备较强数字技能的毕业生往往有更好的就业前景。",
+          "note_zh": "听力/口语职业话题高频搭配。"
+        },
+        {
+          "sentence": "The prospect of working abroad appealed to many young professionals.",
+          "translation_zh": "到国外工作的前景吸引了许多年轻专业人士。",
+          "note_zh": "写作中 the prospect of + doing 是常见结构。"
+        }
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "speaker": "A",
+      "text": "How did the meeting about the new staff plan go?"
+    },
+    {
+      "speaker": "B",
+      "text": "Better than expected. We agreed that our main challenge is how to retain younger employees."
+    },
+    {
+      "speaker": "A",
+      "text": "Right. The turnover figures were worrying. Did anyone suggest a solution?"
+    },
+    {
+      "speaker": "B",
+      "text": "Yes—a clearer incentive scheme, especially for people who take on extra training."
+    },
+    {
+      "speaker": "A",
+      "text": "That sounds sensible. And what about the annual appraisal system?"
+    },
+    {
+      "speaker": "B",
+      "text": "Everyone agreed we should streamline it. It currently takes managers hours to complete."
+    },
+    {
+      "speaker": "A",
+      "text": "Did you talk about the prospects of opening the new office?"
+    },
+    {
+      "speaker": "B",
+      "text": "Briefly. The board thinks the long-term prospects are good, as long as we keep costs under control."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "In “a critical appraisal of the proposal”, the word appraisal is closest in meaning to:",
+      "options": [
+        "assessment",
+        "approval",
+        "amendment",
+        "announcement"
+      ],
+      "answer_index": 0,
+      "explanation_zh": "appraisal 表示“评估、评价”，与 assessment 最接近；approval 是“批准”，amendment 是“修订”，announcement 是“公告”。"
+    },
+    {
+      "question": "Which phrase could best replace “job prospects” in “The course improves graduates' job prospects”?",
+      "options": [
+        "career opportunities",
+        "working conditions",
+        "training costs",
+        "job applications"
+      ],
+      "answer_index": 0,
+      "explanation_zh": "job prospects 指“就业前景、职业发展机会”，与 career opportunities 最接近；working conditions 是“工作条件”，training costs 是“培训成本”，job applications 是“求职申请”。"
+    }
+  ],
+  "review": []
+}
