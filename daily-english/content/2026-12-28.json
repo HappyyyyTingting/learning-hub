@@ -1,0 +1,121 @@
+{
+  "mode": "review",
+  "date": "2026-12-28",
+  "task": "english",
+  "level": "IELTS (B2-C1)",
+  "prompt_version": "v3",
+  "review_of": "2026-12-27",
+  "theme": "work and careers",
+  "title": "Review: Work and Careers Vocabulary",
+  "review_words": [
+    {
+      "term": "incentive",
+      "meaning_zh": "激励；鼓励因素",
+      "key_point_zh": "写作常用 incentive scheme、financial incentive；阅读中常与 motivation、reward 做同义替换，但 incentive 多指外部给予的奖励或措施。",
+      "example": "Some companies offer staff the incentive of an extra day off to make up for working on a public holiday.",
+      "translation_zh": "一些公司向员工提供额外假期作为补偿，以弥补他们公共假期的加班。",
+      "note_zh": "the incentive of + 名词 表示“以……作为激励”，是解释 incentive 的常见句型。"
+    },
+    {
+      "term": "retain",
+      "meaning_zh": "保留；留住",
+      "key_point_zh": "写作中 retain staff 是职业话题高频搭配；阅读中与 keep、preserve 同义替换，但注意不要与 remain 混用。",
+      "example": "A mentoring scheme is one way employers can retain new graduates beyond their first year.",
+      "translation_zh": "导师制是雇主让新毕业生在入职第一年后仍留在公司的一种方式。",
+      "note_zh": "retain sb beyond... 表示“把某人留到……之后”，beyond 后接时间点。"
+    },
+    {
+      "term": "appraisal",
+      "meaning_zh": "评估；绩效考核",
+      "key_point_zh": "听力 Section 3 常考 performance appraisal，阅读中常与 assessment、evaluation 同义替换；critical appraisal 是较正式的表达。",
+      "example": "During her appraisal, she asked her manager for feedback on her presentation skills.",
+      "translation_zh": "在绩效考核时，她请经理对她的演讲能力提出反馈。",
+      "note_zh": "at/ during one's appraisal 表示“在考核时”，ask sb for feedback on sth 也是职场必备搭配。"
+    },
+    {
+      "term": "streamline",
+      "meaning_zh": "精简；使简化；使更高效",
+      "key_point_zh": "写作中常表示“精简流程、提高效率”，阅读中与 simplify、cut bureaucracy 对应；注意与只强调减少复杂性的 simplify 区分。",
+      "example": "The company plans to streamline its booking system so that customers need only two clicks to confirm a reservation.",
+      "translation_zh": "公司计划精简预订系统，让顾客只需点击两次就能确认预订。",
+      "note_zh": "streamline + 名词（process/system/operations），so that 引导结果目的从句。"
+    },
+    {
+      "term": "prospect",
+      "meaning_zh": "前景；可能性；职业前景",
+      "key_point_zh": "阅读中常与 likelihood、outlook 同义替换；听力中 job prospects 是职业话题高频搭配，复数 prospects 多指职业前景。",
+      "example": "Many interns accept low pay because the prospect of a permanent contract outweighs the short-term cost.",
+      "translation_zh": "许多实习生接受低薪，因为获得长期合同的 prospects 前景重于短期成本。",
+      "note_zh": "the prospect of + 名词/doing 表示“……的前景”，prospect 作主语时谓语动词常用单数。"
+    }
+  ],
+  "dialogue": [
+    {
+      "speaker": "A",
+      "text": "Our department is losing junior staff faster than we can recruit them. Have you thought about what we could do differently?"
+    },
+    {
+      "speaker": "B",
+      "text": "The obvious answer is money — a financial incentive scheme might help. But I think the bigger issue is what happens after people join."
+    },
+    {
+      "speaker": "A",
+      "text": "You mean the appraisal system? The forms are so long that managers resent filling them in."
+    },
+    {
+      "speaker": "B",
+      "text": "Exactly. People want clear feedback during the appraisal, not paperwork that takes hours. Streamlining the form would help managers give useful comments."
+    },
+    {
+      "speaker": "A",
+      "text": "And what about career development? Young employees often say they have little sense of their prospects here."
+    },
+    {
+      "speaker": "B",
+      "text": "That is a serious concern. We could offer a rotation programme so they can try different roles, which might encourage them to retain their positions for longer."
+    },
+    {
+      "speaker": "A",
+      "text": "So the proposal would be: simplify the appraisal form, add a rotation programme, and offer a small incentive for recently qualified staff."
+    },
+    {
+      "speaker": "B",
+      "text": "Yes — and let's track our staff turnover carefully so we can see whether these changes actually work."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Which word is closest in meaning to 'the chance of future success in a career'?",
+      "options": [
+        "prospects",
+        "appraisal",
+        "incentive",
+        "streamline"
+      ],
+      "answer_index": 0,
+      "explanation_zh": "prospects（复数）指职业前景或发展机会，与题干的“未来成功的可能性”一致。appraisal 是评估，incentive 是激励，streamline 是动词“精简”。"
+    },
+    {
+      "question": "Which sentence uses the correct preposition or collocation?",
+      "options": [
+        "The firm offered an incentive for staff to work overtime.",
+        "The firm offered an incentive of staff to work overtime.",
+        "The firm offered an incentive at staff to work overtime.",
+        "The firm offered an incentive in staff to work overtime."
+      ],
+      "answer_index": 0,
+      "explanation_zh": "常见结构是 offer an incentive for sb to do sth，或 the incentive of + 名词（如 the incentive of a bonus）。表示“促使某人做某事”时常用 for。"
+    },
+    {
+      "question": "Choose the best word: 'The council decided to ________ the planning application process so that small businesses could get a decision within two weeks.'",
+      "options": [
+        "retain",
+        "streamline",
+        "appraise",
+        "incentivise"
+      ],
+      "answer_index": 1,
+      "explanation_zh": "streamline 意为“精简流程、提高效率”，与句子中的“让流程更快”“在两周内得到许可”相呼应。retain 是保留，appraise 是评估，incentivise 是给予激励，都不符合语境。"
+    }
+  ]
+}
