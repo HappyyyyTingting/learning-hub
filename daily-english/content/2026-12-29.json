@@ -1,0 +1,387 @@
+{
+  "date": "2026-12-29",
+  "task": "english",
+  "level": "IELTS (B2-C1)",
+  "prompt_version": "v3",
+  "mode": "lesson",
+  "theme": "travel and tourism",
+  "title": "Planning a Meaningful Trip: Travel and Tourism Vocabulary",
+  "words": [
+    {
+      "term": "itinerary",
+      "ipa_us": "/aɪˈtɪnəreri/",
+      "ipa_uk": "/aɪˈtɪnərəri/",
+      "exam_frequency": "high",
+      "exam_focus_zh": "听力中常出现在旅游咨询和行程安排场景，注意拼写；阅读中也用于替换 plan 或 schedule。",
+      "senses": [
+        {
+          "pos": "n.",
+          "definition_zh": "行程计划；旅行路线安排",
+          "definition_en": "a detailed plan or route for a journey"
+        }
+      ],
+      "synonyms": [
+        {
+          "term": "schedule",
+          "pos": "n.",
+          "definition_zh": "日程安排；时间表",
+          "nuance_zh": "更强调时间安排，不一定包含路线；itinerary 更常用于旅行，包含地点和顺序。",
+          "collocation": "a tight schedule（紧凑的日程）"
+        },
+        {
+          "term": "route",
+          "pos": "n.",
+          "definition_zh": "路线",
+          "nuance_zh": "只指路径，不含时间或活动安排；itinerary 包含整个行程计划。",
+          "collocation": "a scenic route（风景优美的路线）"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "draw up an itinerary",
+          "meaning_zh": "拟定行程"
+        },
+        {
+          "phrase": "a packed itinerary",
+          "meaning_zh": "排得很满的行程"
+        }
+      ],
+      "word_forms": [
+        {
+          "form": "itineraries",
+          "pos": "n.",
+          "meaning_zh": "行程计划（复数）"
+        }
+      ],
+      "examples": [
+        {
+          "sentence": "The tour company sent us a detailed itinerary listing every stop, meal and guided walk.",
+          "translation_zh": "旅行社给我们发了一份详细的行程单，列出了每一站、每顿饭和每次导览步行。",
+          "note_zh": "听力中 itinerary 后常接 listing 或 including，注意听具体地点和时间。"
+        },
+        {
+          "sentence": "Rather than following a fixed itinerary, we preferred to explore the old town at our own pace.",
+          "translation_zh": "比起按固定行程走，我们更喜欢按自己的节奏探索老城。",
+          "note_zh": "写作和口语中可用 rather than following a fixed itinerary 表达偏好。"
+        }
+      ]
+    },
+    {
+      "term": "heritage",
+      "ipa_us": "/ˈherɪtɪdʒ/",
+      "ipa_uk": "/ˈherɪtɪdʒ/",
+      "exam_frequency": "high",
+      "exam_focus_zh": "阅读和写作中常与 cultural heritage、heritage site 搭配，考查文化遗产及保护话题。",
+      "senses": [
+        {
+          "pos": "n.",
+          "definition_zh": "文化遗产；传统",
+          "definition_en": "traditions, buildings or objects of historical importance passed down through generations"
+        }
+      ],
+      "synonyms": [
+        {
+          "term": "legacy",
+          "pos": "n.",
+          "definition_zh": "遗产；遗留影响",
+          "nuance_zh": "legacy 更强调前人留下的影响或结果，可指负面；heritage 更常用于文化传统和建筑。",
+          "collocation": "a lasting legacy（持久的遗产或影响）"
+        },
+        {
+          "term": "tradition",
+          "pos": "n.",
+          "definition_zh": "传统",
+          "nuance_zh": "tradition 指习俗做法；heritage 范围更广，包括建筑、语言和文物。",
+          "collocation": "local tradition（当地传统）"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "cultural heritage",
+          "meaning_zh": "文化遗产"
+        },
+        {
+          "phrase": "heritage site",
+          "meaning_zh": "遗产地；历史遗迹"
+        }
+      ],
+      "word_forms": [],
+      "examples": [
+        {
+          "sentence": "The city's cultural heritage attracts visitors who want to understand its history rather than just take photographs.",
+          "translation_zh": "这座城市的文化遗产吸引着那些想了解其历史、而不只是拍照的游客。",
+          "note_zh": "写作中 cultural heritage 是文化遗产话题的核心搭配。"
+        },
+        {
+          "sentence": "Several heritage sites in the region are at risk from too many tourists during the summer.",
+          "translation_zh": "该地区的几处遗产地在夏季因游客过多而面临风险。",
+          "note_zh": "阅读中 heritage site 常与 at risk from、preserve 等词一起出现。"
+        }
+      ]
+    },
+    {
+      "term": "authentic",
+      "ipa_us": "/ɔːˈθentɪk/",
+      "ipa_uk": "/ɔːˈθentɪk/",
+      "exam_frequency": "high",
+      "exam_focus_zh": "写作和口语中常用来描述真实体验；阅读中常与 genuine 同义替换。",
+      "senses": [
+        {
+          "pos": "adj.",
+          "definition_zh": "真正的；真实的；正宗的",
+          "definition_en": "real and not copied or false"
+        },
+        {
+          "pos": "adj.",
+          "definition_zh": "可靠的；可信的",
+          "definition_en": "based on facts and therefore trustworthy"
+        }
+      ],
+      "synonyms": [
+        {
+          "term": "genuine",
+          "pos": "adj.",
+          "definition_zh": "真正的；真诚的",
+          "nuance_zh": "genuine 可指情感真诚或物品非伪造；authentic 更强调符合原产地或原文化，常见于体验和食物。",
+          "collocation": "a genuine attempt（真诚的尝试）"
+        },
+        {
+          "term": "reliable",
+          "pos": "adj.",
+          "definition_zh": "可靠的",
+          "nuance_zh": "reliable 强调可信赖；authentic 强调真实、非伪造，在“可信的描述”上可替换但语体更学术。",
+          "collocation": "reliable information（可靠信息）"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "an authentic experience",
+          "meaning_zh": "真实的文化体验"
+        },
+        {
+          "phrase": "authentic cuisine",
+          "meaning_zh": "正宗菜肴"
+        }
+      ],
+      "word_forms": [
+        {
+          "form": "authenticity",
+          "pos": "n.",
+          "meaning_zh": "真实性；正宗性"
+        },
+        {
+          "form": "authentically",
+          "pos": "adv.",
+          "meaning_zh": "真实地；正宗地"
+        }
+      ],
+      "examples": [
+        {
+          "sentence": "Many travellers are looking for an authentic experience rather than a carefully staged performance for tourists.",
+          "translation_zh": "许多旅行者想要的是真实的体验，而不是为游客精心安排的表演。",
+          "note_zh": "口语 Part 2 描述旅行时可用 rather than 对比真实体验与游客化表演。"
+        },
+        {
+          "sentence": "Historians questioned whether the diary was an authentic account of life in the port.",
+          "translation_zh": "历史学家质疑这本日记是否真实记录了港口生活。",
+          "note_zh": "阅读中 authentic account 意为“真实可靠的记述”，注意与 genuine 替换。"
+        }
+      ]
+    },
+    {
+      "term": "hospitality",
+      "ipa_us": "/ˌhɑːspɪˈtæləti/",
+      "ipa_uk": "/ˌhɒspɪˈtæləti/",
+      "exam_frequency": "medium",
+      "exam_focus_zh": "常出现在酒店、旅游服务场景；注意 hospitality industry 的固定搭配和拼写。",
+      "senses": [
+        {
+          "pos": "n.",
+          "definition_zh": "好客；殷勤款待",
+          "definition_en": "friendly and generous treatment of guests"
+        },
+        {
+          "pos": "n.",
+          "definition_zh": "酒店与餐饮服务业",
+          "definition_en": "the industry that provides food, drink and accommodation for paying guests"
+        }
+      ],
+      "synonyms": [
+        {
+          "term": "welcome",
+          "pos": "n.",
+          "definition_zh": "欢迎；款待",
+          "nuance_zh": "welcome 更口语、更短暂；hospitality 更正式，可指行业。",
+          "collocation": "a warm welcome（热烈欢迎）"
+        },
+        {
+          "term": "service industry",
+          "pos": "n.",
+          "definition_zh": "服务业",
+          "nuance_zh": "范围更广，包括零售、金融等；hospitality 特指住宿、餐饮和旅游接待。",
+          "collocation": "the service sector（服务业部门）"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "the hospitality industry",
+          "meaning_zh": "酒店餐饮业"
+        },
+        {
+          "phrase": "show hospitality",
+          "meaning_zh": "殷勤款待"
+        }
+      ],
+      "word_forms": [
+        {
+          "form": "hospitable",
+          "pos": "adj.",
+          "meaning_zh": "好客的；热情款待的"
+        }
+      ],
+      "examples": [
+        {
+          "sentence": "The family showed us great hospitality, inviting us to dinner even though we had only just met.",
+          "translation_zh": "这家人对我们非常热情，尽管我们才刚认识就邀请我们吃晚饭。",
+          "note_zh": "口语中 show somebody hospitality 是自然搭配。"
+        },
+        {
+          "sentence": "Jobs in the hospitality industry often involve shift work and long hours.",
+          "translation_zh": "酒店餐饮业的工作往往需要轮班和长时间工作。",
+          "note_zh": "听力和写作中 hospitality industry 指酒店、餐饮和旅游服务业。"
+        }
+      ]
+    },
+    {
+      "term": "excursion",
+      "ipa_us": "/ɪkˈskɜːrʒn/",
+      "ipa_uk": "/ɪkˈskɜːʃn/",
+      "exam_frequency": "high",
+      "exam_focus_zh": "听力旅游场景常考短线行程和集合信息，注意与 trip、outing 替换。",
+      "senses": [
+        {
+          "pos": "n.",
+          "definition_zh": "短途旅行；远足",
+          "definition_en": "a short journey made for pleasure, often as part of a holiday or school trip"
+        }
+      ],
+      "synonyms": [
+        {
+          "term": "outing",
+          "pos": "n.",
+          "definition_zh": "外出游玩；短途旅行",
+          "nuance_zh": "outing 更口语、时间更短，常指一日活动；excursion 更正式，可指有组织的旅游短程。",
+          "collocation": "a day outing（一日游）"
+        },
+        {
+          "term": "trip",
+          "pos": "n.",
+          "definition_zh": "旅行；出行",
+          "nuance_zh": "trip 最通用，可长可短；excursion 强调从主要地点出发的短途往返。",
+          "collocation": "a business trip（商务出行）"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "a day excursion",
+          "meaning_zh": "一日游"
+        },
+        {
+          "phrase": "a guided excursion",
+          "meaning_zh": "有导游的短途游览"
+        }
+      ],
+      "word_forms": [
+        {
+          "form": "excursions",
+          "pos": "n.",
+          "meaning_zh": "短途旅行（复数）"
+        }
+      ],
+      "examples": [
+        {
+          "sentence": "Passengers who book a day excursion should meet the guide at the hotel entrance at eight.",
+          "translation_zh": "预订一日游的乘客应在八点到酒店入口与导游会合。",
+          "note_zh": "听力中 excursion 常与 meet、guide、depart 等词一起出现。"
+        },
+        {
+          "sentence": "The optional excursion to the nearby castle costs twenty pounds and includes lunch.",
+          "translation_zh": "前往附近城堡的自选短途游收费二十英镑，包含午餐。",
+          "note_zh": "阅读和听力中 optional excursion 表示“自选短途游”，注意价格和包含项目。"
+        }
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "speaker": "A",
+      "text": "I'm trying to put together an itinerary for our trip to York next month. Any suggestions?"
+    },
+    {
+      "speaker": "B",
+      "text": "Definitely include the old town. The heritage sites there are amazing, and the guided excursion to the castle is worth booking."
+    },
+    {
+      "speaker": "A",
+      "text": "I've heard the castle tour is quite popular. Is it very touristy, or does it feel authentic?"
+    },
+    {
+      "speaker": "B",
+      "text": "It's busy, but the local guides make it feel authentic. They talk about the city's history rather than just reciting dates."
+    },
+    {
+      "speaker": "A",
+      "text": "That sounds good. What about food? I'd like to try somewhere that doesn't feel like a chain restaurant."
+    },
+    {
+      "speaker": "B",
+      "text": "There's a family-run tea room near the walls. The hospitality is wonderful, and the cakes are homemade."
+    },
+    {
+      "speaker": "A",
+      "text": "Perfect. I'll add it to the itinerary. Maybe we should leave one afternoon free so we're not too rushed."
+    },
+    {
+      "speaker": "B",
+      "text": "Good idea. A packed itinerary can be exhausting, and you need time to wander."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Which word is closest in meaning to 'authentic' in the sentence 'Visitors want an authentic experience of local life'?",
+      "options": [
+        "genuine",
+        "artificial",
+        "temporary",
+        "commercial"
+      ],
+      "answer_index": 0,
+      "explanation_zh": "authentic 在此表示“真实的、正宗的”，与 genuine 最接近；artificial 是“人造的”，意思相反。"
+    },
+    {
+      "question": "Which collocation is correct?",
+      "options": [
+        "do an itinerary",
+        "draw up an itinerary",
+        "make a hospitality",
+        "take an heritage"
+      ],
+      "answer_index": 1,
+      "explanation_zh": "draw up an itinerary 是固定搭配，表示“拟定行程”；hospitality 常用 show/provide hospitality，heritage 常用 cultural heritage。"
+    }
+  ],
+  "review": [
+    {
+      "term": "automate",
+      "first_seen": "2026-12-15",
+      "question": "What does it mean to automate a process, and what is one possible benefit?",
+      "answer": "It means to make a process run by machines or software with little human involvement; one benefit is that it saves time and reduces routine errors."
+    },
+    {
+      "term": "viable",
+      "first_seen": "2026-12-15",
+      "question": "If a plan is described as viable, what does that mean?",
+      "answer": "It means the plan is practical and likely to work successfully."
+    }
+  ]
+}
