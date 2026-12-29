@@ -1,0 +1,121 @@
+{
+  "mode": "review",
+  "date": "2026-12-30",
+  "task": "english",
+  "level": "IELTS (B2-C1)",
+  "prompt_version": "v3",
+  "review_of": "2026-12-29",
+  "theme": "travel and tourism",
+  "title": "Travel and Tourism Vocabulary Review",
+  "review_words": [
+    {
+      "term": "itinerary",
+      "meaning_zh": "行程计划；旅行路线安排",
+      "key_point_zh": "听力旅游咨询中注意拼写；阅读中可替换 plan/schedule，但它强调地点顺序和完整安排，不只是 route 或时间表。",
+      "example": "Once the travel agency has finalised the itinerary, it sends each client a digital map showing the order of the stops, the departure times and the phone number of the local guide.",
+      "translation_zh": "旅行社一旦确定行程，就会给每位客户发送一张电子地图，上面标有各站点的顺序、出发时间以及当地导游的电话号码。",
+      "note_zh": "例句中 finalise the itinerary 和 the order of the stops 体现其“完整路线顺序”的含义。"
+    },
+    {
+      "term": "excursion",
+      "meaning_zh": "短途旅行；远足",
+      "key_point_zh": "听力常考短线行程和集合信息；与 trip/outing 可替换，但强调从主要地点出发的短途往返，更正式。",
+      "example": "Because strong winds made the boat crossing unsafe, the optional afternoon excursion to the coastal village was cancelled at short notice, and every passenger received a full refund.",
+      "translation_zh": "由于大风导致渡船不安全，前往沿海村庄的自选下午短途游在临时通知后取消，每位乘客都获得了全额退款。",
+      "note_zh": "a day excursion / an optional excursion to...；cancelled at short notice 是常见听力表达。"
+    },
+    {
+      "term": "heritage",
+      "meaning_zh": "文化遗产；传统",
+      "key_point_zh": "阅读写作常考文化遗产保护，固定搭配 cultural heritage 和 heritage site；不要与只指习俗的 tradition 混用。",
+      "example": "Local authorities are debating how to protect the town’s architectural heritage while allowing the growing number of visitors to move freely around the historic centre and its narrow streets.",
+      "translation_zh": "地方当局正在讨论如何在允许越来越多的游客在历史中心及其狭窄街道自由活动的同时，保护该镇的建筑遗产。",
+      "note_zh": "protect architectural heritage；heritage 作定语修饰 site/centre 时也常见。"
+    },
+    {
+      "term": "authentic",
+      "meaning_zh": "真正的；正宗的；真实的",
+      "key_point_zh": "口语写作描述真实体验，阅读中常与 genuine 同义替换；强调正宗、非伪造，不单纯等于 reliable。",
+      "example": "Instead of booking a dinner show staged for tourists, the students chose a small family-run restaurant where they could taste authentic regional dishes and chat with the cooks.",
+      "translation_zh": "学生们没有预订为游客安排的晚餐表演，而是选择了一家小型家庭餐馆，在那里品尝正宗的地方菜并与厨师聊天。",
+      "note_zh": "authentic regional dishes 表示“正宗的地方菜”；注意与 genuine 的区别。"
+    },
+    {
+      "term": "hospitality",
+      "meaning_zh": "好客；殷勤款待；酒店餐饮业",
+      "key_point_zh": "酒店旅游场景高频；注意 hospitality industry 固定搭配和拼写，可指好客态度，也可指住宿餐饮行业。",
+      "example": "Although the conference centre had only recently opened, it was the staff’s warm hospitality and their willingness to solve unexpected problems that impressed the international delegates most.",
+      "translation_zh": "尽管会议中心最近才开业，但最让国际代表印象深刻的是员工热情好客以及他们解决突发问题的意愿。",
+      "note_zh": "staff’s warm hospitality 是自然搭配；谈行业时说 the hospitality industry/sector。"
+    }
+  ],
+  "dialogue": [
+    {
+      "speaker": "A",
+      "text": "I’m planning a week in Porto and want to see more than the main tourist sights. Have you got any advice on how to organise the trip so that we don’t spend all our time queueing?"
+    },
+    {
+      "speaker": "B",
+      "text": "Don’t make your itinerary too packed. Leaving a free afternoon or two will give you time to wander through the side streets, discover small cafés and watch daily life rather than rushing from one attraction to the next."
+    },
+    {
+      "speaker": "A",
+      "text": "That sounds sensible. Is a day excursion to the Douro Valley worth the extra cost, or would we see enough by staying in the city and visiting a couple of museums?"
+    },
+    {
+      "speaker": "B",
+      "text": "It’s definitely worth it, especially if the guide takes you to smaller vineyards away from the coach parties. It’s a long day, but the river views make a pleasant change from the city."
+    },
+    {
+      "speaker": "A",
+      "text": "I’d also like an authentic experience rather than a performance arranged just for tourists, but I’m not sure where to look or who to ask."
+    },
+    {
+      "speaker": "B",
+      "text": "Then visit the local market in the morning and eat where residents eat at lunchtime. You’ll get a much better sense of the city’s heritage that way, and the food is usually better value too."
+    },
+    {
+      "speaker": "A",
+      "text": "What about accommodation? I’m torn between a large hotel near the station and a small guesthouse in the old town, and I’d like to make the right choice."
+    },
+    {
+      "speaker": "B",
+      "text": "A family-run guesthouse is likely to offer warmer hospitality, and the owners may recommend places that never appear in guidebooks. However, rooms fill quickly in summer, so book as soon as your dates are fixed."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Which word is closest in meaning to “authentic” in the sentence “The restaurant serves authentic regional dishes”?",
+      "options": [
+        "genuine",
+        "reliable",
+        "traditional",
+        "artificial"
+      ],
+      "answer_index": 0,
+      "explanation_zh": "authentic 强调“正宗、非伪造”，与 genuine 最接近。traditional 只说明传统，不保证正宗；reliable 指可靠；artificial 是人为制造的。"
+    },
+    {
+      "question": "Choose the pair that correctly completes the sentence: “Before the trip, the agency asked us to draw up a detailed ______, and the local council urged tourists to respect the town’s cultural ______.”",
+      "options": [
+        "itinerary / heritage",
+        "excursion / hospitality",
+        "itinerary / hospitality",
+        "excursion / heritage"
+      ],
+      "answer_index": 0,
+      "explanation_zh": "draw up an itinerary 是“制定行程计划”的固定搭配；cultural heritage 是“文化遗产”。hospitality 指好客或酒店餐饮业，excursion 指短途旅行。"
+    },
+    {
+      "question": "Choose the pair that best completes the sentence: “After a guided ______ to the nearby temple, the group returned to the guesthouse, where the owners’ warm ______ made them feel at home.”",
+      "options": [
+        "excursion / hospitality",
+        "itinerary / heritage",
+        "excursion / heritage",
+        "itinerary / hospitality"
+      ],
+      "answer_index": 0,
+      "explanation_zh": "guided excursion 指有导游的短途游览；warm hospitality 指热情款待。itinerary 是行程计划，heritage 是遗产，均不符合语境。"
+    }
+  ]
+}
