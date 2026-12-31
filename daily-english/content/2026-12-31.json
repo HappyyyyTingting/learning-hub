@@ -1,0 +1,403 @@
+{
+  "date": "2026-12-31",
+  "task": "english",
+  "level": "IELTS (B2-C1)",
+  "prompt_version": "v3",
+  "mode": "lesson",
+  "theme": "health",
+  "title": "Health: Small Daily Habits, Long-Term Well-being",
+  "words": [
+    {
+      "term": "sedentary",
+      "ipa_us": "/ˈsedənteri/",
+      "ipa_uk": "/ˈsedəntri/",
+      "exam_frequency": "high",
+      "exam_focus_zh": "在雅思听力、阅读的健康话题中常用来描述现代人的生活方式，并常与 active 构成反义替换；写作中常搭配 lifestyle 或 occupation。",
+      "senses": [
+        {
+          "pos": "adj.",
+          "definition_zh": "（人）惯于久坐的，缺乏身体活动的",
+          "definition_en": "spending too much time sitting down and not moving enough"
+        },
+        {
+          "pos": "adj.",
+          "definition_zh": "定居的，不迁徙的",
+          "definition_en": "settled in one place rather than moving from place to place"
+        }
+      ],
+      "synonyms": [
+        {
+          "term": "inactive",
+          "pos": "adj.",
+          "definition_zh": "不活动的，缺乏运动的",
+          "nuance_zh": "泛指身体活动量不足，也可指不活跃；sedentary 更强调长时间坐着不动。",
+          "collocation": "physically inactive（缺乏身体活动的）"
+        },
+        {
+          "term": "desk-bound",
+          "pos": "adj.",
+          "definition_zh": "伏案的，久坐办公室的",
+          "nuance_zh": "专指因工作性质长时间坐在办公桌前；sedentary 可用于任何久坐情境。",
+          "collocation": "desk-bound employees（伏案工作的员工）"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "a sedentary lifestyle",
+          "meaning_zh": "久坐不动的生活方式"
+        },
+        {
+          "phrase": "a sedentary occupation",
+          "meaning_zh": "久坐的职业"
+        }
+      ],
+      "word_forms": [],
+      "examples": [
+        {
+          "sentence": "Health experts warn that a sedentary lifestyle is closely linked to an increased risk of heart disease.",
+          "translation_zh": "健康专家警告，久坐不动的生活方式与心脏病风险增加密切相关。",
+          "note_zh": "阅读和写作中的高频搭配；注意它常与 active lifestyle 形成对比替换。"
+        },
+        {
+          "sentence": "Early farming communities were largely sedentary, which allowed them to build permanent villages.",
+          "translation_zh": "早期农业社区大多定居下来，这使他们能够建造永久性的村落。",
+          "note_zh": "该义项常见于考古或历史类阅读，表示“定居的”。"
+        }
+      ]
+    },
+    {
+      "term": "chronic",
+      "ipa_us": "/ˈkrɑːnɪk/",
+      "ipa_uk": "/ˈkrɒnɪk/",
+      "exam_frequency": "high",
+      "exam_focus_zh": "在健康类阅读中修饰疾病，在经济、社会类文章中修饰问题，常被 persistent 或 long-standing 同义替换；写作中需准确区分它表示“长期的”这一含义。",
+      "senses": [
+        {
+          "pos": "adj.",
+          "definition_zh": "（疾病）慢性的，持续很久的",
+          "definition_en": "lasting for a long time and difficult to cure"
+        },
+        {
+          "pos": "adj.",
+          "definition_zh": "（问题）长期的、顽固的、难以解决的",
+          "definition_en": "continuing for a long time and difficult to solve"
+        }
+      ],
+      "synonyms": [
+        {
+          "term": "persistent",
+          "pos": "adj.",
+          "definition_zh": "持续存在的，反复出现的",
+          "nuance_zh": "语义中性，泛指持续不断；chronic 用于疾病或长期问题，负面色彩更明显。",
+          "collocation": "a persistent problem（长期存在的问题）"
+        },
+        {
+          "term": "long-standing",
+          "pos": "adj.",
+          "definition_zh": "存在已久的",
+          "nuance_zh": "强调时间久，语义中性，常用于争议、习俗或关系；修饰疾病时不如 chronic 常见。",
+          "collocation": "a long-standing dispute（长期争议）"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "chronic illness",
+          "meaning_zh": "慢性病"
+        },
+        {
+          "phrase": "a chronic shortage of",
+          "meaning_zh": "长期严重短缺"
+        }
+      ],
+      "word_forms": [
+        {
+          "form": "chronically",
+          "pos": "adv.",
+          "meaning_zh": "长期地；慢性地"
+        }
+      ],
+      "examples": [
+        {
+          "sentence": "Millions of people live with chronic conditions such as diabetes and asthma.",
+          "translation_zh": "数百万人患有糖尿病和哮喘等慢性疾病。",
+          "note_zh": "写作健康类话题可用 chronic conditions 替换 long-term illnesses，避免重复。"
+        },
+        {
+          "sentence": "The region suffers from a chronic shortage of clean water, particularly in the dry season.",
+          "translation_zh": "该地区长期严重缺乏清洁用水，旱季尤为突出。",
+          "note_zh": "chronic 修饰 shortage 或 problem 时表示“长期严重的”，阅读中常被 persistent 替换。"
+        }
+      ]
+    },
+    {
+      "term": "preventive",
+      "ipa_us": "/prɪˈventɪv/",
+      "ipa_uk": "/prɪˈventɪv/",
+      "exam_frequency": "medium",
+      "exam_focus_zh": "在写作和听力中常与 measures、healthcare 搭配出现，并且常与 treatment 或 cure 对举；需要区分它表示“预防性的”这一含义。",
+      "senses": [
+        {
+          "pos": "adj.",
+          "definition_zh": "预防性的，防止（疾病或问题）发生的",
+          "definition_en": "intended to stop something bad, especially disease, from happening"
+        },
+        {
+          "pos": "n.",
+          "definition_zh": "预防措施；预防药（多用于医学语境，较少用）",
+          "definition_en": "something, especially a medicine or measure, that prevents disease"
+        }
+      ],
+      "synonyms": [
+        {
+          "term": "precautionary",
+          "pos": "adj.",
+          "definition_zh": "预防性的，防患于未然的",
+          "nuance_zh": "强调为防患未然而提前做某事，多修饰措施、步骤；preventive 更常用于医学和健康。",
+          "collocation": "precautionary steps（预防步骤）"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "preventive measures",
+          "meaning_zh": "预防措施"
+        },
+        {
+          "phrase": "preventive healthcare",
+          "meaning_zh": "预防性医疗保健"
+        }
+      ],
+      "word_forms": [
+        {
+          "form": "prevention",
+          "pos": "n.",
+          "meaning_zh": "预防，防止"
+        },
+        {
+          "form": "prevent",
+          "pos": "v.",
+          "meaning_zh": "防止，阻止"
+        },
+        {
+          "form": "preventable",
+          "pos": "adj.",
+          "meaning_zh": "可预防的"
+        }
+      ],
+      "examples": [
+        {
+          "sentence": "Schools have introduced preventive measures such as regular handwashing to reduce the spread of infection.",
+          "translation_zh": "学校采取了定期洗手等预防措施，以减少感染传播。",
+          "note_zh": "写作教育或健康类话题的高频搭配，注意 measure 用复数。"
+        },
+        {
+          "sentence": "Spending on preventive healthcare is often seen as a wise long-term investment.",
+          "translation_zh": "预防性医疗保健的支出常被视为明智的长期投资。",
+          "note_zh": "听力与阅读中 preventive care 常与 treatment 相对出现，注意二者辨析。"
+        }
+      ]
+    },
+    {
+      "term": "well-being",
+      "ipa_us": "/ˈwelˌbiːɪŋ/",
+      "ipa_uk": "/ˌwelˈbiːɪŋ/",
+      "exam_frequency": "high",
+      "exam_focus_zh": "在写作的健康、社会和工作类话题中，常用来替代 health 与 happiness；阅读中常与 welfare、quality of life 同义替换。",
+      "senses": [
+        {
+          "pos": "n.",
+          "definition_zh": "健康与幸福（个人身心状态良好）",
+          "definition_en": "the state of feeling healthy and happy"
+        },
+        {
+          "pos": "n.",
+          "definition_zh": "（群体或社会的）福祉，福利",
+          "definition_en": "the general welfare of a group or society"
+        }
+      ],
+      "synonyms": [
+        {
+          "term": "welfare",
+          "pos": "n.",
+          "definition_zh": "福祉，福利",
+          "nuance_zh": "更偏向社会或经济层面的福利与保障；well-being 更强调个人的身心幸福。",
+          "collocation": "social welfare（社会福利）"
+        },
+        {
+          "term": "wellness",
+          "pos": "n.",
+          "definition_zh": "健康状态，健康生活",
+          "nuance_zh": "偏商业或健康产业语体，常指健身养生行业；well-being 更学术、更通用。",
+          "collocation": "a wellness programme（健康养生项目）"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "mental well-being",
+          "meaning_zh": "心理健康，心理幸福感"
+        },
+        {
+          "phrase": "promote well-being",
+          "meaning_zh": "促进幸福感或福祉"
+        }
+      ],
+      "word_forms": [
+        {
+          "form": "wellbeing",
+          "pos": "n.",
+          "meaning_zh": "well-being 的另一种拼写（英式常见）"
+        }
+      ],
+      "examples": [
+        {
+          "sentence": "Regular exercise and adequate sleep are essential for both physical and mental well-being.",
+          "translation_zh": "规律运动和充足睡眠对身体健康和心理健康都至关重要。",
+          "note_zh": "该词为不可数名词，写作中常与 physical、mental 或 emotional 搭配。"
+        },
+        {
+          "sentence": "Governments are increasingly measuring national well-being rather than relying only on GDP.",
+          "translation_zh": "各国政府越来越多地衡量国民福祉，而不是只依赖国内生产总值。",
+          "note_zh": "阅读经济类文章中常与 GDP、welfare 等词同现。"
+        }
+      ]
+    },
+    {
+      "term": "epidemic",
+      "ipa_us": "/ˌepɪˈdemɪk/",
+      "ipa_uk": "/ˌepɪˈdemɪk/",
+      "exam_frequency": "high",
+      "exam_focus_zh": "在健康类阅读和听力新闻中常考“流行病”义，在写作中常用其比喻义描述肥胖等社会问题的蔓延；需要与 outbreak、pandemic 辨析。",
+      "senses": [
+        {
+          "pos": "n.",
+          "definition_zh": "流行病，传染病",
+          "definition_en": "a disease that spreads quickly among many people in a particular area"
+        },
+        {
+          "pos": "n.",
+          "definition_zh": "（坏事的）迅速蔓延，泛滥",
+          "definition_en": "a sudden increase in something bad that affects many people"
+        },
+        {
+          "pos": "adj.",
+          "definition_zh": "流行性的，蔓延迅速的（较正式）",
+          "definition_en": "spreading quickly and affecting many people"
+        }
+      ],
+      "synonyms": [
+        {
+          "term": "outbreak",
+          "pos": "n.",
+          "definition_zh": "爆发，暴发（疾病或暴力等）",
+          "nuance_zh": "指疾病等在特定地区短时间内的暴发，规模通常小于 epidemic；epidemic 强调传播范围广。",
+          "collocation": "an outbreak of flu（流感暴发）"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "the obesity epidemic",
+          "meaning_zh": "肥胖症流行"
+        },
+        {
+          "phrase": "tackle an epidemic",
+          "meaning_zh": "应对流行病"
+        }
+      ],
+      "word_forms": [
+        {
+          "form": "pandemic",
+          "pos": "n.",
+          "meaning_zh": "大流行病（跨国家或全球流行）"
+        },
+        {
+          "form": "endemic",
+          "pos": "adj.",
+          "meaning_zh": "地方性的（疾病在某地区长期存在）"
+        }
+      ],
+      "examples": [
+        {
+          "sentence": "Health authorities were criticised for failing to contain the epidemic before it reached the capital.",
+          "translation_zh": "卫生部门因未能在疫情蔓延到首都之前将其控制住而受到批评。",
+          "note_zh": "听力新闻类常考动词搭配 contain/control an epidemic（控制流行病）。"
+        },
+        {
+          "sentence": "Some researchers describe the rise in childhood obesity as an epidemic that requires action at every level of society.",
+          "translation_zh": "一些研究者把儿童肥胖率上升描述为一场需要社会各层面采取行动的流行病。",
+          "note_zh": "写作中常用 obesity epidemic 这一比喻式搭配，注意使用冠词 an。"
+        }
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "speaker": "A",
+      "text": "Ever since the exams started, I've been almost completely sedentary — eight hours at my desk, then straight to bed."
+    },
+    {
+      "speaker": "B",
+      "text": "That sounds familiar. My flatmate developed chronic back pain that way, and he's only twenty-two."
+    },
+    {
+      "speaker": "A",
+      "text": "Really? I thought back problems were something you got much later in life."
+    },
+    {
+      "speaker": "B",
+      "text": "That's the worrying part. Doctors say sitting all day is becoming an epidemic among students and office workers."
+    },
+    {
+      "speaker": "A",
+      "text": "So what did he do about it?"
+    },
+    {
+      "speaker": "B",
+      "text": "Nothing preventive at first, which made it worse. Then he started standing up for five minutes every hour and walking to campus instead of taking the bus."
+    },
+    {
+      "speaker": "A",
+      "text": "Did that help?"
+    },
+    {
+      "speaker": "B",
+      "text": "Quite a lot, actually. He says the short breaks have done more for his well-being than any painkiller — and he's far less tired in the afternoon."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Choose the best word to complete the sentence: \"Poor posture has become a ______ problem among young people who spend most of the day at a desk.\"",
+      "options": [
+        "chronic",
+        "sedentary",
+        "preventive",
+        "well-being"
+      ],
+      "answer_index": 0,
+      "explanation_zh": "chronic 修饰 problem 表示“长期的、顽固的”；sedentary 修饰生活方式或职业，不修饰 problem；preventive 指“预防性的”，语义不通；well-being 是名词，不能作定语修饰 problem。"
+    },
+    {
+      "question": "In the sentence \"Many students now lead a sedentary lifestyle,\" which phrase best replaces \"sedentary\"?",
+      "options": [
+        "an inactive, desk-based way of living",
+        "a well-balanced daily routine",
+        "a preventive health routine",
+        "a long-standing medical condition"
+      ],
+      "answer_index": 0,
+      "explanation_zh": "sedentary 指久坐、缺乏身体活动，与 inactive、desk-based 语义相符；其余选项分别是“均衡的日常”“预防性保健流程”“长期疾病”，都无法替换。"
+    }
+  ],
+  "review": [
+    {
+      "term": "cohesion",
+      "first_seen": "2026-12-17",
+      "question": "Rewrite this sentence using \"cohesion\": \"The programme aims to bring residents from very different backgrounds closer together.\"",
+      "answer": "The programme aims to strengthen social cohesion among residents from very different backgrounds."
+    },
+    {
+      "term": "disparity",
+      "first_seen": "2026-12-17",
+      "question": "The passage says that the gap between men's and women's earnings remains wide. Express this idea using \"disparity\".",
+      "answer": "There is still a considerable disparity between men's and women's earnings."
+    }
+  ]
+}
