@@ -1,0 +1,117 @@
+{
+  "mode": "review",
+  "date": "2027-01-01",
+  "task": "english",
+  "level": "IELTS (B2-C1)",
+  "prompt_version": "v3",
+  "review_of": "2026-12-31",
+  "theme": "health",
+  "title": "Review: Five Words for Talking About Health",
+  "review_words": [
+    {
+      "term": "sedentary",
+      "meaning_zh": "久坐的；缺乏身体活动的",
+      "key_point_zh": "强调长时间坐着不动，阅读中常与 active 构成反义替换；多搭配 lifestyle、occupation，而 inactive 只是泛指活动量不足。",
+      "example": "Office workers who spend most of the day at a desk often slip into a sedentary routine unless they deliberately build short walks into their day.",
+      "translation_zh": "大部分时间坐在办公桌前的上班族，如果不刻意在日常安排短时散步，就容易陷入久坐的生活节奏。",
+      "note_zh": "slip into a sedentary routine 中 routine 是常见搭配；unless 引导条件，表示“除非”，是写作中常用的逻辑连接。"
+    },
+    {
+      "term": "chronic",
+      "meaning_zh": "慢性的；长期难以解决的",
+      "key_point_zh": "修饰疾病或长期问题，负面色彩明显；阅读中常被 persistent 或 long-standing 同义替换，但修饰疾病首选 chronic。",
+      "example": "For over two decades the city has struggled with a chronic shortage of affordable housing, especially near the centre.",
+      "translation_zh": "二十多年来，这座城市一直难以解决经济适用住房长期短缺的问题，市中心附近尤其严重。",
+      "note_zh": "a chronic shortage of + 名词 是高频搭配，of 不可换成 in 或 for；struggle with 表示“苦苦应对”。"
+    },
+    {
+      "term": "preventive",
+      "meaning_zh": "预防性的；预防措施",
+      "key_point_zh": "常与 measures、healthcare 搭配，写作中常与 treatment、cure 对举；核心含义是“防止问题发生”，不是“事后治疗”。",
+      "example": "Rather than expanding hospital wards, the government chose to put more money into preventive screening programmes for adults over fifty.",
+      "translation_zh": "政府没有扩建医院病房，而是选择为五十岁以上成年人投入更多资金开展预防性筛查项目。",
+      "note_zh": "preventive 作定语修饰 screening programmes；rather than doing sth 表示“而不是做某事”，写作中优于 instead of 后接动词。"
+    },
+    {
+      "term": "well-being",
+      "meaning_zh": "健康与幸福；福祉",
+      "key_point_zh": "学术写作中可替代 health 与 happiness；阅读中常与 welfare、quality of life 同义替换，比偏商业健身语的 wellness 更正式通用。",
+      "example": "Employers are beginning to recognise that flexible working hours can have a positive effect on staff well-being.",
+      "translation_zh": "雇主们开始意识到，弹性工作时间可以对员工的身心健康产生积极影响。",
+      "note_zh": "have an effect on sth 是固定搭配；well-being 有连字符，且作不可数名词使用。"
+    },
+    {
+      "term": "epidemic",
+      "meaning_zh": "流行病；（坏事的）泛滥",
+      "key_point_zh": "强调传播范围广、影响人数多；outbreak 指局部短时暴发，规模通常更小；写作中常用 the obesity epidemic 这类比喻义。",
+      "example": "Some public health experts argue that the epidemic of loneliness among older people deserves as much attention as any infectious disease.",
+      "translation_zh": "一些公共卫生专家认为，老年人中的孤独感“流行”值得获得与任何传染病同等的关注。",
+      "note_zh": "an epidemic of + 名词 是比喻用法，指某件坏事迅速蔓延；deserve as much attention as 表示“值得同等关注”。"
+    }
+  ],
+  "dialogue": [
+    {
+      "speaker": "A",
+      "text": "I've just read a report on workplace health. It claims that people with a sedentary job are far more likely to develop back problems."
+    },
+    {
+      "speaker": "B",
+      "text": "That doesn't surprise me. Most of us sit at a desk for eight hours and then sit on the sofa all evening."
+    },
+    {
+      "speaker": "A",
+      "text": "The authors argue that employers should treat this as a chronic issue rather than something to fix once it becomes painful."
+    },
+    {
+      "speaker": "B",
+      "text": "So what do they suggest? Free gym membership for everyone?"
+    },
+    {
+      "speaker": "A",
+      "text": "Nothing that expensive. They recommend simple preventive steps: a five-minute walk every hour, standing meetings, that sort of thing."
+    },
+    {
+      "speaker": "B",
+      "text": "That sounds realistic. And honestly, staff well-being improves when people feel the company cares about how they work, not just how much they produce."
+    },
+    {
+      "speaker": "A",
+      "text": "Exactly. The report even uses the word \"epidemic\" to describe how little exercise the average office worker gets."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "In the sentence \"The hospital faces a chronic shortage of nurses\", which word could best replace \"chronic\" without changing the meaning?",
+      "options": [
+        "persistent",
+        "preventive",
+        "temporary",
+        "sedentary"
+      ],
+      "answer_index": 0,
+      "explanation_zh": "chronic 指“长期存在且难以解决”，persistent 语义最接近。temporary 表示“暂时的”，意思相反；preventive 意为“预防性的”；sedentary 意为“久坐的”，都不表示持续时间长。"
+    },
+    {
+      "question": "Which sentence uses the correct preposition with \"well-being\"?",
+      "options": [
+        "Flexible hours can have a positive effect for staff well-being.",
+        "Flexible hours can have a positive effect on staff well-being.",
+        "Flexible hours can have a positive effect to staff well-being.",
+        "Flexible hours can have a positive effect of staff well-being."
+      ],
+      "answer_index": 1,
+      "explanation_zh": "固定搭配是 have an effect on something，介词只能用 on；well-being 作介词宾语，表示“员工的身心健康”。"
+    },
+    {
+      "question": "Some doctors now describe the rapid rise in childhood obesity as an ______ that demands action at every level of society.",
+      "options": [
+        "epidemic",
+        "outbreak",
+        "infection",
+        "remedy"
+      ],
+      "answer_index": 0,
+      "explanation_zh": "此处用 epidemic 的比喻义，指肥胖问题像流行病一样迅速蔓延。outbreak 指疾病在局部短时间内的暴发，规模较小且多用于具体疾病；infection 指“感染”；remedy 指“治疗方法”，与语境不符。"
+    }
+  ]
+}
