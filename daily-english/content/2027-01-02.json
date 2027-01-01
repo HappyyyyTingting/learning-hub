@@ -1,0 +1,381 @@
+{
+  "date": "2027-01-02",
+  "task": "english",
+  "level": "IELTS (B2-C1)",
+  "prompt_version": "v3",
+  "mode": "lesson",
+  "theme": "technology and innovation",
+  "title": "Technology and Innovation: Living with Smart Machines",
+  "words": [
+    {
+      "term": "obsolete",
+      "ipa_us": "/ˌɑːbsəˈliːt/",
+      "ipa_uk": "/ˌɒbsəˈliːt/",
+      "exam_frequency": "high",
+      "exam_focus_zh": "阅读中常与 out of date、no longer in use、replaced by 构成同义替换，写作讨论技术更新和职业培训时也常用来描述技能过时。",
+      "senses": [
+        {
+          "pos": "adj.",
+          "definition_zh": "过时的；已被淘汰不再使用的",
+          "definition_en": "no longer used because something newer has replaced it"
+        }
+      ],
+      "synonyms": [
+        {
+          "term": "outdated",
+          "pos": "adj.",
+          "definition_zh": "过时的",
+          "nuance_zh": "语气比 obsolete 轻，指不再流行或落后于时代，但事物未必完全废弃；obsolete 强调已被取代、不再投入使用。",
+          "collocation": "outdated equipment（过时的设备）"
+        },
+        {
+          "term": "outmoded",
+          "pos": "adj.",
+          "definition_zh": "陈旧过时的",
+          "nuance_zh": "较书面，常指观念、制度或方法不合时宜；obsolete 更常用于具体技术、设备和技能。",
+          "collocation": "outmoded working practices（陈旧的工作方式）"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "become obsolete",
+          "meaning_zh": "变得过时、被淘汰"
+        },
+        {
+          "phrase": "obsolete technology",
+          "meaning_zh": "被淘汰的技术"
+        }
+      ],
+      "word_forms": [
+        {
+          "form": "obsolescence",
+          "pos": "n.",
+          "meaning_zh": "过时；淘汰（如 planned obsolescence 计划性报废）"
+        }
+      ],
+      "examples": [
+        {
+          "sentence": "Many people worry that the technical skills they learn at college will become obsolete within a decade.",
+          "translation_zh": "很多人担心，他们在大学学到的技术技能十年之内就会过时。",
+          "note_zh": "写作中 become obsolete 是描述技能与就业关系的高频搭配。"
+        },
+        {
+          "sentence": "In the museum, visitors can still operate several obsolete machines that were replaced by electric models in the 1950s.",
+          "translation_zh": "在博物馆里，参观者仍可操作几台 20 世纪 50 年代被电动型号取代的旧机器。",
+          "note_zh": "阅读和听力中 obsolete 常与 replaced by、no longer used 形成同义替换。"
+        }
+      ]
+    },
+    {
+      "term": "proliferate",
+      "ipa_us": "/prəˈlɪfəreɪt/",
+      "ipa_uk": "/prəˈlɪfəreɪt/",
+      "exam_frequency": "high",
+      "exam_focus_zh": "阅读科技类文章中常表示新事物数量迅速增加，写作里可替换 increase rapidly 或 grow in number，注意它是不及物动词，不能直接带宾语。",
+      "senses": [
+        {
+          "pos": "v.",
+          "definition_zh": "激增；迅速扩散（数量或种类迅速增多）",
+          "definition_en": "to increase rapidly in number or spread widely"
+        },
+        {
+          "pos": "v.",
+          "definition_zh": "（细胞、微生物）增殖",
+          "definition_en": "to reproduce or increase rapidly, used about cells or micro-organisms"
+        }
+      ],
+      "synonyms": [
+        {
+          "term": "multiply",
+          "pos": "v.",
+          "definition_zh": "成倍增加；繁殖",
+          "nuance_zh": "强调数量成倍增长，可用于细胞、细菌繁殖，也可用于问题、机会；proliferate 更强调新事物大量涌现、迅速扩散。",
+          "collocation": "multiply rapidly（迅速成倍增长）"
+        },
+        {
+          "term": "burgeon",
+          "pos": "v.",
+          "definition_zh": "迅速成长、蓬勃发展",
+          "nuance_zh": "较书面，多指新兴行业、市场或需求快速壮大，带积极或中性色彩；proliferate 只是强调数量多而快。",
+          "collocation": "a burgeoning market（迅速壮大的市场）"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "proliferate rapidly",
+          "meaning_zh": "迅速激增、迅速扩散"
+        },
+        {
+          "phrase": "the proliferation of new apps",
+          "meaning_zh": "新应用的大量涌现"
+        }
+      ],
+      "word_forms": [
+        {
+          "form": "proliferation",
+          "pos": "n.",
+          "meaning_zh": "激增；扩散"
+        }
+      ],
+      "examples": [
+        {
+          "sentence": "Online courses have proliferated in recent years, offering students far more flexibility than traditional classrooms.",
+          "translation_zh": "近年来在线课程大量涌现，为学生提供了比传统课堂多得多的灵活性。",
+          "note_zh": "写作中可用 have proliferated 替换 have increased rapidly，避免重复 increase。"
+        },
+        {
+          "sentence": "Researchers noted that the bacteria proliferate rapidly in warm, moist conditions.",
+          "translation_zh": "研究人员指出，这种细菌在温暖潮湿的环境中会迅速增殖。",
+          "note_zh": "阅读科学类文章中 proliferate 可指生物体“增殖”，不只是数量增加。"
+        }
+      ]
+    },
+    {
+      "term": "seamless",
+      "ipa_us": "/ˈsiːmləs/",
+      "ipa_uk": "/ˈsiːmləs/",
+      "exam_frequency": "medium",
+      "exam_focus_zh": "多用于描述服务、流程或系统衔接顺畅，阅读中常与 smooth、without interruption 对应，口语 Part 2/3 评价体验时也用得上。",
+      "senses": [
+        {
+          "pos": "adj.",
+          "definition_zh": "无缝的；顺畅衔接的（过程或系统之间没有明显中断）",
+          "definition_en": "happening smoothly with no gaps or interruptions between stages"
+        }
+      ],
+      "synonyms": [
+        {
+          "term": "smooth",
+          "pos": "adj.",
+          "definition_zh": "顺利的；流畅的",
+          "nuance_zh": "最通用的词，指过程顺利、没有阻碍；seamless 更强调不同环节或系统之间衔接自然、看不出转换。",
+          "collocation": "a smooth transition（顺利的过渡）"
+        },
+        {
+          "term": "uninterrupted",
+          "pos": "adj.",
+          "definition_zh": "不中断的；连续不断的",
+          "nuance_zh": "只强调时间上不被打断；seamless 还可强调不同部分配合得天衣无缝。",
+          "collocation": "uninterrupted access to the internet（不间断的网络连接）"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "seamless integration",
+          "meaning_zh": "无缝整合"
+        },
+        {
+          "phrase": "a seamless transition",
+          "meaning_zh": "顺畅的过渡"
+        }
+      ],
+      "word_forms": [
+        {
+          "form": "seamlessly",
+          "pos": "adv.",
+          "meaning_zh": "顺畅地；无缝地"
+        },
+        {
+          "form": "seamlessness",
+          "pos": "n.",
+          "meaning_zh": "无缝衔接；连贯性"
+        }
+      ],
+      "examples": [
+        {
+          "sentence": "The city's new transport app is designed to make the transition between bus and rail services seamless.",
+          "translation_zh": "这座城市新推出的交通应用旨在让公交换乘铁路的过程无缝衔接。",
+          "note_zh": "描述系统或服务时，seamless 常与 transition、integration、experience 搭配。"
+        },
+        {
+          "sentence": "What impressed me most was the seamless way the team moved from planning to implementation.",
+          "translation_zh": "最让我印象深刻的是，这个团队从规划到实施过渡得非常顺畅。",
+          "note_zh": "口语 Part 2/3 中可用 seamless 评价流程、合作或项目。"
+        }
+      ]
+    },
+    {
+      "term": "reliance",
+      "ipa_us": "/rɪˈlaɪəns/",
+      "ipa_uk": "/rɪˈlaɪəns/",
+      "exam_frequency": "high",
+      "exam_focus_zh": "写作中 reliance on 是名词化的高分表达，能避免动不动就用 use；阅读中常与 dependence on、depend heavily on 互为同义替换。",
+      "senses": [
+        {
+          "pos": "n.",
+          "definition_zh": "依赖；依靠（对某人或某物的依赖）",
+          "definition_en": "the state of depending on someone or something"
+        }
+      ],
+      "synonyms": [
+        {
+          "term": "dependence",
+          "pos": "n.",
+          "definition_zh": "依赖；依存",
+          "nuance_zh": "字体更学术中性，常描述一种客观的依存状态；reliance 更强调主动把某物当作依靠，heavy reliance on 搭配尤其常见。",
+          "collocation": "economic dependence on tourism（经济上对旅游业的依赖）"
+        },
+        {
+          "term": "dependency",
+          "pos": "n.",
+          "definition_zh": "依赖性；依赖关系",
+          "nuance_zh": "常指带有负面色彩或制度性的依赖，如 drug dependency、dependency ratio（抚养比）；reliance 为较中性的“依靠”。",
+          "collocation": "drug dependency（药物依赖）"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "heavy reliance on",
+          "meaning_zh": "对……的严重依赖"
+        },
+        {
+          "phrase": "reduce reliance on fossil fuels",
+          "meaning_zh": "减少对化石燃料的依赖"
+        }
+      ],
+      "word_forms": [
+        {
+          "form": "rely",
+          "pos": "v.",
+          "meaning_zh": "依靠；依赖（rely on）"
+        },
+        {
+          "form": "reliant",
+          "pos": "adj.",
+          "meaning_zh": "依赖的；依靠的"
+        }
+      ],
+      "examples": [
+        {
+          "sentence": "Excessive reliance on private cars has contributed to congestion and poor air quality in many cities.",
+          "translation_zh": "对私家车的过度依赖加剧了许多城市的拥堵和空气质量问题。",
+          "note_zh": "写作中 reliance on 是名词化表达，比 people use too many cars 更符合学术语体。"
+        },
+        {
+          "sentence": "The survey reveals a growing reliance on digital devices among teenagers for both study and entertainment.",
+          "translation_zh": "调查显示，青少年在学习和娱乐上都越来越依赖电子设备。",
+          "note_zh": "阅读中 reliance on 常与 dependence on 构成同义替换考点。"
+        }
+      ]
+    },
+    {
+      "term": "automate",
+      "ipa_us": "/ˈɑːtəmeɪt/",
+      "ipa_uk": "/ˈɔːtəmeɪt/",
+      "exam_frequency": "medium",
+      "exam_focus_zh": "写作和口语讨论人工智能与就业时的高频动词，听力中 fully automated 常与 manual 形成对比信息。",
+      "senses": [
+        {
+          "pos": "v.",
+          "definition_zh": "使自动化（用机器或软件代替人工操作）",
+          "definition_en": "to make a process or task operate automatically using machines or software"
+        }
+      ],
+      "synonyms": [
+        {
+          "term": "mechanise",
+          "pos": "v.",
+          "definition_zh": "使机械化",
+          "nuance_zh": "侧重用机器代替人力，多用于农业和工业生产；automate 还可指借助软件或系统让流程自动运行。",
+          "collocation": "mechanise farming（使农业机械化）"
+        },
+        {
+          "term": "computerise",
+          "pos": "v.",
+          "definition_zh": "使计算机化；用电脑管理",
+          "nuance_zh": "专指改用计算机系统处理，范围比 automate 窄；automate 强调减少人工干预。",
+          "collocation": "computerise the records（使记录计算机化）"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "automate a process",
+          "meaning_zh": "使流程自动化"
+        },
+        {
+          "phrase": "fully automated",
+          "meaning_zh": "全自动的"
+        }
+      ],
+      "word_forms": [
+        {
+          "form": "automation",
+          "pos": "n.",
+          "meaning_zh": "自动化"
+        },
+        {
+          "form": "automated",
+          "pos": "adj.",
+          "meaning_zh": "自动化的"
+        }
+      ],
+      "examples": [
+        {
+          "sentence": "A number of firms have automated their customer service, replacing hotline staff with chatbots.",
+          "translation_zh": "不少公司已将其客服自动化，用聊天机器人取代了热线员工。",
+          "note_zh": "写作和口语讨论就业时，automate 可与 job losses、redundancy 一起使用。"
+        },
+        {
+          "sentence": "Once the booking system was fully automated, staff were able to focus on more complex enquiries.",
+          "translation_zh": "预订系统完全自动化之后，员工得以专注于更复杂的咨询。",
+          "note_zh": "听力中 fully automated 是高频搭配，常与 manual 形成对比。"
+        }
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "speaker": "Nadia",
+      "text": "I read an article this morning saying that half the smart-home gadgets people buy are obsolete within two or three years."
+    },
+    {
+      "speaker": "Ben",
+      "text": "That doesn't surprise me at all. The pace of change means anything with a chip inside seems to become outdated almost immediately."
+    },
+    {
+      "speaker": "Nadia",
+      "text": "Exactly. And the article argued that our reliance on these devices is growing faster than our ability to repair them."
+    },
+    {
+      "speaker": "Ben",
+      "text": "That's the part that bothers me. If companies automate more and more household tasks, people may lose basic practical skills."
+    },
+    {
+      "speaker": "Nadia",
+      "text": "Maybe, but I think the appeal is convenience. Everything is meant to be seamless — your lights, heating and music all connected."
+    },
+    {
+      "speaker": "Ben",
+      "text": "True, and once you're used to it, going back feels clumsy. Still, I'd rather have appliances that can be fixed than ones that get thrown away."
+    },
+    {
+      "speaker": "Nadia",
+      "text": "So would I. There's a repair café near my flat where volunteers help you mend things, and apparently similar schemes have proliferated across the city."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Which option is closest in meaning to \"obsolete\" in the sentence \"Many of these machines are now obsolete\"?",
+      "options": [
+        "out of order",
+        "out of date",
+        "out of reach",
+        "out of stock"
+      ],
+      "answer_index": 1,
+      "explanation_zh": "obsolete 指因被更新的技术取代而不再使用，与 out of date（过时的）最接近。out of order 指机器出故障，out of reach 指够不到，out of stock 指没有库存。"
+    },
+    {
+      "question": "Complete the sentence: \"The new ticketing system lets passengers move from the underground to the bus network without buying another ticket — a ______ transition.\"",
+      "options": [
+        "seamless",
+        "obsolete",
+        "reliant",
+        "proliferate"
+      ],
+      "answer_index": 0,
+      "explanation_zh": "seamless transition 指衔接顺畅、没有中断的过渡，符合“不用再买票”的语境。obsolete 是“过时的”，reliant 是形容词“依赖的”，proliferate 是动词“激增”，都不能修饰 transition。"
+    }
+  ],
+  "review": []
+}
